@@ -1,5 +1,40 @@
 # 高中三赛道智能教与学系统
 
+**Languages / 语言:** [简体中文](#中文) | [English](#english)
+
+
+---
+
+## English
+
+### Project overview
+
+K12 is an AI-assisted teaching and learning platform for Chinese K–12 education, with an emphasis on senior high school and Gaokao preparation. It helps learners identify knowledge gaps and continue with focused, point-by-point study. The repository contains the web application, data contracts, database migrations, operational scripts, and project documentation.
+
+**Current status:** this is a local Stage 0.5 validation build. It is not a production-ready public education service. Demonstration cards, practice items, and assessment questions are synthetic platform examples marked `demo_only`. The current tests use anonymous local sessions and local D1/R2 resources; they do not use real student accounts or real exam papers.
+
+### Quick start
+
+1. Install Node.js `22.13` or later.
+2. In `apps/web/`, copy `.env.example` to `.env.local` and configure any required model credentials locally. Never commit `.env.local`, `.dev.vars`, secrets, or real user data.
+3. In `apps/web/`, run `npm ci`, then `npm run dev -- --host 127.0.0.1 --port 8788`.
+4. Keep the terminal running and open <http://127.0.0.1:8788/product/> in your browser. The startup script applies local migrations automatically.
+
+Before submitting code changes, run `npm run lint`, `npm run build`, and `npm test` from `apps/web/`. Real-model validation, academic review of production question banks, regional scoring evidence, and public-production release gates require separate completion.
+
+### Privacy and release boundaries
+
+The public repository must not contain local `.env.local` files, credentials, D1/R2 databases, Wrangler state, logs, caches, backups, or real student data. Check Git ignore status before publishing changes. Do not describe the local validation build as a publicly launched or production-approved service.
+
+### Project documentation
+
+The Chinese README below remains the detailed source of truth for current architecture, workflows, data and privacy boundaries, validation status, and outstanding release requirements. Use the repository's `docs/`, `reports/`, and `HANDOFF.md` files for implementation details and the latest project checkpoint.
+
+[简体中文版本 / Chinese version](#中文)
+
+---
+
+<a id="中文"></a>
 > **最新项目说明（2026-12-11）**：本仓库包含面向中国 K–12、重点服务高中与高考的 AI 教与学平台源码、数据合同、迁移、测试和项目文档。当前可运行的是本地阶段 0.5 验证版；不要把它描述成已通过生产验收的公网教育服务。最近完成补弱清单到逐点学习的空间向量匹配修复，以及综合测评题池补齐；新卡、练习、测评均为 `demo_only` 平台合成内容。测试用匿名本机会话与本地 D1/R2，不包含真实学生账号或真实试卷文件。
 
 ## 快速启动
