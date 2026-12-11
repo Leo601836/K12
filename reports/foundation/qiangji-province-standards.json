@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-07-19T16:22:25.534159+00:00",
+  "mapping_path": "data/foundation/mappings/qiangji-province-standards.jsonl",
+  "rows": 143,
+  "source_documents": 4,
+  "source_rows": {
+    "qiangji-10699-2022-province_admission_standard": 46,
+    "qiangji-10699-2023-province_admission_standard": 43,
+    "qiangji-10532-2024-province_admission_standard": 8,
+    "qiangji-10699-2024-province_admission_standard": 46
+  },
+  "institution_count": 2,
+  "distinct_provinces": 16,
+  "province_year_groups": 44,
+  "standard_types": {
+    "admission_minimum_composite_score": 143
+  },
+  "review_statuses": {
+    "source_text_verified": 143
+  },
+  "score_min": 80.9,
+  "score_max": 88.86,
+  "audit": {
+    "orphaned_source_records": 0,
+    "source_sha256_mismatches": 0,
+    "invalid_page_numbers": 0,
+    "duplicate_logical_keys": 0,
+    "invalid_numeric_values": 0
+  },
+  "notes": "仅包含4份已下载高校官方PDF中可逐行追溯的录取最低综合成绩；未把39校×5年×31省占位槽当作真实分数。"
+}

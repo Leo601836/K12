@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": "nationwide-personalization-gap-audit-v4",
+  "reportDate": "2026-08-28",
+  "generatedAt": "2026-12-10T15:11:18.618Z",
+  "scope": "Requirements 1-6 nationwide personalization completion gate before requirement 7 (G1 mathematics)",
+  "gate": "BLOCKED",
+  "g1": {
+    "unlocked": false,
+    "requirement": 7,
+    "status": "PAUSED",
+    "reason": "1 G1 gate(s) failed; requirement 7 must remain paused."
+  },
+  "regionalPersonalization": {
+    "status": "SAFE_FALLBACK_ONLY",
+    "enabled": false,
+    "gates": [
+      {
+        "id": "official_primary_paper_precision",
+        "stage": "regional_personalization",
+        "passed": false,
+        "status": "BLOCKED",
+        "requirement": "要在全部 31 地区启用卷型相关地方风格，必须逐地区具备唯一的一手官方卷型证据。"
+      },
+      {
+        "id": "live_grading_profile_approval",
+        "stage": "regional_personalization",
+        "passed": false,
+        "status": "BLOCKED",
+        "requirement": "地区差异功能只可使用 live D1 中经不可变审核事件和内容摘要绑定的产品档案。"
+      }
+    ],
+    "failedGateCount": 2,
+    "boundary": "The nationwide selector and default scoring fallback may run without regional style. A region is enabled only after its unique official paper assignment and live approved profile both pass; this report does not self-approve either."
+  },
+  "publicLaunch": {
+    "status": "BLOCKED",
+    "ready": false,
+    "gates": [
+      {
+        "id": "nationwide_paper_mapping_safe_fallback",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "31 地区映射槽位必须完整；未达到一手官方唯一映射时，地区评卷功能必须失败关闭并回退全国通用标准。"
+      },
+      {
+        "id": "official_grading_evidence_resolved_ledger",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "每个全国/地区评卷资料槽位必须明确记录为合法公开可用或经核验不可得；不得要求或猜补内部保密细则。"
+      },
+      {
+        "id": "grading_product_fail_closed",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "只有内容摘要一致且来源、关联和档案均经审核的公开流程背景才可进入产品；否则必须回退且禁止正式判分。"
+      },
+      {
+        "id": "feature_foundations",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "学习轮次、成长 Agent、自适应阈值和专项服务端判分基础必须全部存在。"
+      },
+      {
+        "id": "no_henan_runtime_hard_lock",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "面向用户的运行时代码不得继续把地区固定为河南。"
+      },
+      {
+        "id": "arbitrary_topic_safe_resolution",
+        "stage": "g1",
+        "passed": true,
+        "status": "PASS",
+        "requirement": "任意主题必须映射到显式知识节点状态；未审核内容进入候选队列并保持 pending，不得套用河南 Demo 或伪造可用内容。"
+      },
+      {
+        "id": "local_100k_architecture_evidence",
+        "stage": "g1",
+        "passed": false,
+        "status": "BLOCKED",
+        "requirement": "与当前 migration/schema/harness 摘要一致的 10 万本地合成、隔离和删除证据必须通过；真实云环境验收单列为公开上线门槛。"
+      },
+      {
+        "id": "external_100k_identity_privacy_acceptance",
+        "stage": "public_launch",
+        "passed": false,
+        "status": "BLOCKED",
+        "requirement": "公开上线前必须在真实 Cloudflare/D1/身份环境完成 10 万容量、跨用户隔离、保留删除和运维验收。"
+      }
+    ],
+    "failedGateCount": 2,
+    "boundary": "G1 implementation readiness is not public-launch acceptance. Real Cloudflare/D1/identity/privacy/operations evidence remains mandatory before upload."
+  },
+  "inputs": {
+    "paperAssignments": {
+      "path": "data/foundation/mappings/gaokao-paper-assignments.jsonl",
+      "exists": true
+    },
+    "officialManifest": {
+      "path": "data/foundation/manifests/gaokao.official.jsonl",
+      "exists": true
+    },
+    "publicGradingSources": {
+      "path": "data/foundation/sources/gaokao-2026-public-grading-process.official.json",
+      "exists": true
+    },
+    "nationwideGradingResearchInventory": {
+      "path": "data/foundation/sources/gaokao-2026-grading-research-inventory.json",
+      "exists": true
+    },
+    "gradingProcessSupplement": {
+      "path": "data/foundation/sources/gaokao-2026-grading-process-supplement.pending.json",
+      "exists": true
+    },
+    "gradingAuxiliaryResearch": {
+      "path": "data/foundation/sources/gaokao-grading-auxiliary-research.pending.json",
+      "exists": true
+    },
+    "gradingAuxiliaryExpansion": {
+      "path": "data/foundation/sources/gaokao-grading-auxiliary-expansion-2026-08-28.pending.json",
+      "exists": true
+    },
+    "internalPreviewApprovalMigration": {
+      "path": "apps/web/drizzle/0064_internal_preview_owner_approvals.sql",
+      "exists": true
+    },
+    "learningGrowthMigration": {
+      "path": "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+      "exists": true
+    },
+    "gradingMigration": {
+      "path": "apps/web/drizzle/0052_nationwide_grading_standards.sql",
+      "exists": true
+    },
+    "gradingApprovalIntegrityMigration": {
+      "path": "apps/web/drizzle/0059_grading_approval_integrity.sql",
+      "exists": true
+    },
+    "gradingContentDigestMigration": {
+      "path": "apps/web/drizzle/0060_grading_content_digest_binding.sql",
+      "exists": true
+    },
+    "gradingContext": {
+      "path": "apps/web/lib/grading-context.ts",
+      "exists": true
+    },
+    "gradingComparisonAgent": {
+      "path": "apps/web/lib/grading-comparison/agent.ts",
+      "exists": true
+    },
+    "specializationMigration": {
+      "path": "apps/web/drizzle/0053_g3_specialization_programs.sql",
+      "exists": true
+    },
+    "specializationGapMigration": {
+      "path": "apps/web/drizzle/0055_specialization_topic_gap_agent.sql",
+      "exists": true
+    },
+    "specializationCoverageMigration": {
+      "path": "apps/web/drizzle/0061_specialization_taxonomy_coverage_and_candidate_queue.sql",
+      "exists": true
+    },
+    "specializationCoverageReport": {
+      "path": "reports/specialization-readiness/g3-math-taxonomy-coverage.json",
+      "exists": true
+    },
+    "specializationCoverageLibrary": {
+      "path": "apps/web/lib/specialization-taxonomy-coverage.ts",
+      "exists": true
+    },
+    "schema": {
+      "path": "apps/web/db/schema.ts",
+      "exists": true
+    },
+    "productionReadinessHarness": {
+      "path": "scripts/production-readiness-100k.mjs",
+      "exists": true
+    },
+    "externalProductionVerifier": {
+      "path": "scripts/production-readiness-external.mjs",
+      "exists": true
+    },
+    "externalProductionPreflight": {
+      "path": "reports/production-readiness/external-environment-preflight.json",
+      "exists": true
+    },
+    "learningRecordsApi": {
+      "path": "apps/web/app/api/learning-records/route.ts",
+      "exists": true
+    },
+    "growthApi": {
+      "path": "apps/web/app/api/growth/profile/route.ts",
+      "exists": true
+    },
+    "growthAgent": {
+      "path": "apps/web/lib/growth/agent.ts",
+      "exists": true
+    },
+    "adaptiveThresholdAgent": {
+      "path": "apps/web/lib/growth/adaptive-thresholds.ts",
+      "exists": true
+    },
+    "specializationApi": {
+      "path": "apps/web/app/api/specialization/route.ts",
+      "exists": true
+    },
+    "specializationScoring": {
+      "path": "apps/web/lib/specialization.ts",
+      "exists": true
+    },
+    "specializationTopicAgent": {
+      "path": "apps/web/lib/specialization-topic-agent.ts",
+      "exists": true
+    },
+    "methodologyCards": {
+      "path": "data/remediation/g3-math-stage-0.5-detailed-methodology.json",
+      "exists": true
+    }
+  },
+  "hardGates": [
+    {
+      "id": "nationwide_paper_mapping_safe_fallback",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "31 地区映射槽位必须完整；未达到一手官方唯一映射时，地区评卷功能必须失败关闭并回退全国通用标准。"
+    },
+    {
+      "id": "official_grading_evidence_resolved_ledger",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "每个全国/地区评卷资料槽位必须明确记录为合法公开可用或经核验不可得；不得要求或猜补内部保密细则。"
+    },
+    {
+      "id": "grading_product_fail_closed",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "只有内容摘要一致且来源、关联和档案均经审核的公开流程背景才可进入产品；否则必须回退且禁止正式判分。"
+    },
+    {
+      "id": "feature_foundations",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "学习轮次、成长 Agent、自适应阈值和专项服务端判分基础必须全部存在。"
+    },
+    {
+      "id": "no_henan_runtime_hard_lock",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "面向用户的运行时代码不得继续把地区固定为河南。"
+    },
+    {
+      "id": "arbitrary_topic_safe_resolution",
+      "stage": "g1",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "任意主题必须映射到显式知识节点状态；未审核内容进入候选队列并保持 pending，不得套用河南 Demo 或伪造可用内容。"
+    },
+    {
+      "id": "local_100k_architecture_evidence",
+      "stage": "g1",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "与当前 migration/schema/harness 摘要一致的 10 万本地合成、隔离和删除证据必须通过；真实云环境验收单列为公开上线门槛。"
+    }
+  ],
+  "failedHardGateCount": 1,
+  "checks": {
+    "paperMapping": {
+      "expectedProvinceLevelRegions": 31,
+      "mappingRowCount": 31,
+      "mappedProvinceLevelRegionCount": 31,
+      "missingRegionCount": 0,
+      "duplicateRegionCodes": [],
+      "provenanceCounts": {
+        "secondary_verified": 31
+      },
+      "verificationStatusCounts": {
+        "verified": 31
+      },
+      "officialPrimaryRegionCount": 0,
+      "secondaryVerifiedRegionCount": 31,
+      "coveragePassed": true,
+      "officialProvenancePassed": false,
+      "strictRegionalAdmissionImplemented": true,
+      "g1SafetyPassed": true,
+      "regionalPrecisionActivationPassed": false,
+      "passed": true
+    },
+    "gradingManifest": {
+      "expectedScopesPerArtifact": 32,
+      "expectedProvinceLevelScopesPerArtifact": 31,
+      "totalRows": 96,
+      "byArtifact": {
+        "local_scoring_rules": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 0,
+          "unavailableCount": 32,
+          "pendingOrOtherCount": 0,
+          "resolvedCount": 32,
+          "unresolvedCount": 0,
+          "invalidUnavailableCount": 0,
+          "scopeCount": 32,
+          "duplicateScopeCodes": [],
+          "provinceLevelScopeCount": 31,
+          "nationalScopePresent": true,
+          "usableProvinceLevelRegionCount": 0,
+          "missingProvinceLevelRegionCount": 31,
+          "collectionStatusCounts": {
+            "unavailable": 32
+          },
+          "publiclyUsableIds": []
+        },
+        "marking_process": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 2,
+          "unavailableCount": 30,
+          "pendingOrOtherCount": 0,
+          "resolvedCount": 32,
+          "unresolvedCount": 0,
+          "invalidUnavailableCount": 0,
+          "scopeCount": 32,
+          "duplicateScopeCodes": [],
+          "provinceLevelScopeCount": 31,
+          "nationalScopePresent": true,
+          "usableProvinceLevelRegionCount": 1,
+          "missingProvinceLevelRegionCount": 30,
+          "collectionStatusCounts": {
+            "unavailable": 30,
+            "verified_link": 2
+          },
+          "publiclyUsableIds": [
+            "gaokao-cn-2026-marking_process",
+            "gaokao-cn-62-2026-marking_process"
+          ]
+        },
+        "scoring_reference": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 0,
+          "unavailableCount": 32,
+          "pendingOrOtherCount": 0,
+          "resolvedCount": 32,
+          "unresolvedCount": 0,
+          "invalidUnavailableCount": 0,
+          "scopeCount": 32,
+          "duplicateScopeCodes": [],
+          "provinceLevelScopeCount": 31,
+          "nationalScopePresent": true,
+          "usableProvinceLevelRegionCount": 0,
+          "missingProvinceLevelRegionCount": 31,
+          "collectionStatusCounts": {
+            "unavailable": 32
+          },
+          "publiclyUsableIds": []
+        }
+      },
+      "completePublicCoveragePassed": false,
+      "resolvedLedgerPassed": true,
+      "passed": true
+    },
+    "gradingRegistry": {
+      "exists": true,
+      "migrationSourceSeedCount": 10,
+      "officialPublicMetadataSourceCount": 10,
+      "sourceCount2026": 9,
+      "nationalScopeSourceCount2026": 3,
+      "provinceLevelSourceRegionCount2026": 5,
+      "provinceLevelSourceRegions2026": [
+        "CN-11",
+        "CN-32",
+        "CN-37",
+        "CN-42",
+        "CN-51"
+      ],
+      "missingProvinceLevelSourceRegionCount2026": 26,
+      "sourceReviewStatusCounts": {
+        "pending_review": 10
+      },
+      "candidateProfileSeedCount": 6,
+      "approvedProfileSeedCount": 0,
+      "productEligibleProfileSeedCount": 0,
+      "openGapCountFromSourceRegistry": 3,
+      "openGapSeedCount": 6,
+      "liveDatabaseQueried": false,
+      "approvalIntegrity": {
+        "reviewEventMigrationExists": true,
+        "contentDigestMigrationExists": true,
+        "appendOnlyReviewEventLedgerImplemented": true,
+        "immutableDigestBindingImplemented": true,
+        "passed": true
+      },
+      "strictProductGateImplemented": true,
+      "evidenceBoundary": "Counts describe checked-in official-link metadata and migration seeds, not a live D1 approval state. Pending-review public process pages are not item-level scoring rubrics.",
+      "regionalFeatureActivationPassed": false,
+      "mechanismPassed": true,
+      "passed": true
+    },
+    "gradingResearch": {
+      "exists": true,
+      "expectedProvinceLevelRegions": 31,
+      "inventoriedProvinceLevelRegions": 31,
+      "recordCount": 96,
+      "uniqueOfficialOrGovernmentUrls": 53,
+      "recordsByArtifact": {
+        "math_paper_assignment": 31,
+        "marking_process": 31,
+        "scoring_reference": 31,
+        "answering_guidance": 3
+      },
+      "recordsByCollectionStatus": {
+        "candidate_pending_review": 50,
+        "not_publicly_available": 20,
+        "missing": 24,
+        "rejected_lead": 2
+      },
+      "candidateExact2026MathAssignmentRegions": [
+        "CN-11",
+        "CN-12",
+        "CN-33"
+      ],
+      "candidateAssignmentRegionCount": 24,
+      "candidateMarkingProcessRegionCount": 28,
+      "candidateMarkingProcessRegions": [
+        "CN-11",
+        "CN-12",
+        "CN-13",
+        "CN-14",
+        "CN-15",
+        "CN-21",
+        "CN-23",
+        "CN-31",
+        "CN-32",
+        "CN-33",
+        "CN-34",
+        "CN-35",
+        "CN-36",
+        "CN-37",
+        "CN-41",
+        "CN-43",
+        "CN-45",
+        "CN-46",
+        "CN-50",
+        "CN-51",
+        "CN-52",
+        "CN-53",
+        "CN-54",
+        "CN-61",
+        "CN-62",
+        "CN-63",
+        "CN-64",
+        "CN-65"
+      ],
+      "supplementExists": true,
+      "supplementRecordCount": 11,
+      "supplementalCurrentMarkingProcessRegions": [
+        "CN-13",
+        "CN-45",
+        "CN-46",
+        "CN-52",
+        "CN-63"
+      ],
+      "publiclyUsableItemLevelScoringRubricRegions": [],
+      "stagingSummaryApprovedProductProfileCount": 0,
+      "inventoryComplete": true,
+      "informationalOnly": true,
+      "contributesToHardGate": false,
+      "boundary": "This is a staging-only research inventory. Its 31-region count includes explicit missing and unavailable slots; candidate links, negative findings and confidentiality boundaries never count as approved product evidence."
+    },
+    "gradingAuxiliaryResearch": {
+      "exists": true,
+      "expansionExists": true,
+      "baseRecordCount": 49,
+      "expansionRecordCount": 153,
+      "recordCount": 202,
+      "uniqueSourceUrlCount": 202,
+      "recordsBySourceTier": {
+        "commercial_question_bank": 42,
+        "community": 30,
+        "official_primary": 68,
+        "school_or_teaching_research": 62
+      },
+      "baseDirectOrMultiRegionCoverageCount": 30,
+      "directOrMultiRegionCoverageCount": 31,
+      "directOrMultiRegionCoverageCodes": [
+        "CN-11",
+        "CN-12",
+        "CN-13",
+        "CN-14",
+        "CN-15",
+        "CN-21",
+        "CN-22",
+        "CN-23",
+        "CN-31",
+        "CN-32",
+        "CN-33",
+        "CN-34",
+        "CN-35",
+        "CN-36",
+        "CN-37",
+        "CN-41",
+        "CN-42",
+        "CN-43",
+        "CN-44",
+        "CN-45",
+        "CN-46",
+        "CN-50",
+        "CN-51",
+        "CN-52",
+        "CN-53",
+        "CN-54",
+        "CN-61",
+        "CN-62",
+        "CN-63",
+        "CN-64",
+        "CN-65"
+      ],
+      "existingInventoryReferenceCount": 1,
+      "existingInventoryReferenceRegionCodes": [
+        "CN-42"
+      ],
+      "combinedTransparentResearchRegionCount": 31,
+      "combinedTransparentResearchRegionCodes": [
+        "CN-11",
+        "CN-12",
+        "CN-13",
+        "CN-14",
+        "CN-15",
+        "CN-21",
+        "CN-22",
+        "CN-23",
+        "CN-31",
+        "CN-32",
+        "CN-33",
+        "CN-34",
+        "CN-35",
+        "CN-36",
+        "CN-37",
+        "CN-41",
+        "CN-42",
+        "CN-43",
+        "CN-44",
+        "CN-45",
+        "CN-46",
+        "CN-50",
+        "CN-51",
+        "CN-52",
+        "CN-53",
+        "CN-54",
+        "CN-61",
+        "CN-62",
+        "CN-63",
+        "CN-64",
+        "CN-65"
+      ],
+      "sourceClaimedAggregateCoverageCount": 31,
+      "sourceClaimedAggregateCoverageCountsAsDirectEvidence": false,
+      "rejectedLeadCount": 28,
+      "duplicateReferenceCount": 2,
+      "explicitlyStampedInternalPreviewApprovedRecordCount": 153,
+      "internalPreviewOwnerPolicyPresent": true,
+      "internalPreviewOwnerPolicyVerification": {
+        "passed": true,
+        "rowCount": 1,
+        "scopeKey": "grading_auxiliary_research_candidates",
+        "decision": "owner_approved_for_internal_preview",
+        "allowedSurface": "protected_internal_preview",
+        "policyVersion": "owner-internal-preview-continuous-v1",
+        "formalAndPublicFlagsClosed": true,
+        "error": null
+      },
+      "internalPreviewApprovedRecordCount": 202,
+      "pendingReviewRecordCount": 202,
+      "productEligibleRecordCount": 0,
+      "formalScoringAuthorityRecordCount": 0,
+      "publiclyApprovedItemLevelRubricCount": 0,
+      "allRecordsResearchOnly": true,
+      "expansionIntegrityPassed": true,
+      "frozenInventoryIntegrityPassed": true,
+      "informationalOnly": true,
+      "contributesToHardGate": false,
+      "mayAffectRegionalPersonalization": false,
+      "mayAffectPublicLaunch": false,
+      "boundary": "The 202 inventoried links plus one deduplicated existing Hubei reference are transparent research leads only. Internal owner approval permits protected preview, but does not provide academic, rights, formal-scoring or public approval; these leads cannot activate regional personalization or public launch."
+    },
+    "featureFoundations": {
+      "checks": {
+        "learningRoundDatabase": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+            "apps/web/db/schema.ts"
+          ],
+          "note": "learning_rounds and append-only round events"
+        },
+        "clickableRoundHistoryApi": {
+          "passed": true,
+          "paths": [
+            "apps/web/app/api/learning-records/route.ts"
+          ],
+          "note": "round list plus roundId detail contract"
+        },
+        "learnerGrowthDatabaseAndAgent": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+            "apps/web/lib/growth/agent.ts",
+            "apps/web/app/api/growth/profile/route.ts"
+          ],
+          "note": "growth path, next-step and learning-style candidate agent"
+        },
+        "adaptiveThresholdAgent": {
+          "passed": true,
+          "paths": [
+            "apps/web/lib/growth/adaptive-thresholds.ts"
+          ],
+          "note": "bounded 105-120 score and 75%-88% accuracy thresholds with minimum evidence"
+        },
+        "specializationDatabase": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0053_g3_specialization_programs.sql",
+            "apps/web/db/schema.ts"
+          ],
+          "note": "specialized path, one-or-many topics and assessment persistence"
+        },
+        "serverSideSpecializationJudgement": {
+          "passed": true,
+          "paths": [
+            "apps/web/app/api/specialization/route.ts",
+            "apps/web/lib/specialization.ts"
+          ],
+          "note": "server-derived eligibility and strict final-assessment judgement"
+        },
+        "specializationContentGapAgent": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0055_specialization_topic_gap_agent.sql",
+            "apps/web/lib/specialization-topic-agent.ts",
+            "apps/web/app/api/specialization/route.ts"
+          ],
+          "note": "candidate topic classification plus persisted human-review content gap queue"
+        }
+      },
+      "passed": true
+    },
+    "henanHardLocks": {
+      "scanRoots": [
+        "apps/web/app",
+        "apps/web/lib",
+        "apps/web/public/product",
+        "apps/web/public/platform"
+      ],
+      "runtimeHardLockCount": 0,
+      "matches": [],
+      "exclusions": "Historical migrations, tests, reports, docs, generated demo data and source registries are excluded. A 河南 label inside a complete region catalog is not itself a lock.",
+      "passed": true
+    },
+    "arbitraryTopicData": {
+      "checkedInDetailedMethodologyCardCount": 10,
+      "checkedInScope": {
+        "grade": "高三",
+        "track": "普通高考",
+        "subject": "数学",
+        "province": "河南",
+        "year": 2026,
+        "paper": "全国一卷"
+      },
+      "releaseStatus": "demo_only",
+      "arbitraryManualTopicsAllowed": true,
+      "unresolvedTopicStateImplemented": true,
+      "mayReturnPendingContent": true,
+      "gapAgentImplemented": true,
+      "taxonomyCoverageSnapshotExists": true,
+      "taxonomyNodeCount": 79,
+      "explicitStateCount": 79,
+      "allTaxonomyNodesHaveExplicitState": true,
+      "approvedProductReadyCount": 0,
+      "publicationReady": false,
+      "candidateQueueImplemented": true,
+      "allArbitraryTopicsHaveApprovedContentEvidence": false,
+      "gap": "The service now classifies unmatched topics, persists an auditable content-gap Agent run, and keeps missing/ambiguous topics blocked. The checked-in registry still has only a finite demo card set and cannot prove approved content for every arbitrary topic.",
+      "safeResolutionMechanismPassed": true,
+      "passed": true
+    },
+    "productionReadiness": {
+      "targetDistinctUsers": 100000,
+      "currentClaim": "local_synthetic_missing_failed_or_stale",
+      "localSyntheticPassed": false,
+      "externalProductionAccepted": false,
+      "externalPreflight": {
+        "path": "reports/production-readiness/external-environment-preflight.json",
+        "verifierPath": "scripts/production-readiness-external.mjs",
+        "verifierExists": true,
+        "verifierFailClosedImplemented": true,
+        "reportExists": true,
+        "schemaVersion": "production-readiness-external-preflight-v1",
+        "environmentScope": "external_cloudflare",
+        "remoteChecksAttempted": false,
+        "acceptedExternalEnvironment": false,
+        "status": "blocked",
+        "blockers": [
+          {
+            "id": "missing_or_invalid_production_configuration",
+            "missing": [
+              "CLOUDFLARE_API_TOKEN",
+              "CLOUDFLARE_ACCOUNT_ID",
+              "ZHIJING_PRODUCTION_D1_DATABASE_ID",
+              "ZHIJING_PRODUCTION_R2_BUCKET",
+              "ZHIJING_PRODUCTION_BASE_URL",
+              "ZHIJING_PRODUCTION_OIDC_ISSUER",
+              "ZHIJING_PRODUCTION_OIDC_AUDIENCE"
+            ],
+            "invalid": []
+          },
+          {
+            "id": "remote_token_not_attempted"
+          },
+          {
+            "id": "remote_d1_not_attempted"
+          },
+          {
+            "id": "remote_r2_not_attempted"
+          },
+          {
+            "id": "remote_deploymentHealth_not_attempted"
+          },
+          {
+            "id": "remote_oidcDiscovery_not_attempted"
+          },
+          {
+            "id": "remote_schema_not_attempted"
+          },
+          {
+            "id": "external_oidc_identity_not_wired_in_runtime"
+          },
+          {
+            "id": "acceptance_manifest_loaded_failed"
+          },
+          {
+            "id": "acceptance_manifest_schemaVersion_failed"
+          },
+          {
+            "id": "acceptance_manifest_decision_failed"
+          },
+          {
+            "id": "acceptance_manifest_target_failed"
+          },
+          {
+            "id": "acceptance_manifest_environment_failed"
+          },
+          {
+            "id": "acceptance_manifest_codeIdentity_failed"
+          },
+          {
+            "id": "acceptance_manifest_externalIdentity_failed"
+          },
+          {
+            "id": "acceptance_manifest_multiUserIsolation_failed"
+          },
+          {
+            "id": "acceptance_manifest_loadTest_failed"
+          },
+          {
+            "id": "acceptance_manifest_retentionDeletion_failed"
+          },
+          {
+            "id": "acceptance_manifest_backupDeletionPropagation_failed"
+          },
+          {
+            "id": "acceptance_manifest_minorPrivacyReview_failed"
+          },
+          {
+            "id": "acceptance_manifest_observabilitySlo_failed"
+          },
+          {
+            "id": "acceptance_manifest_costReview_failed"
+          },
+          {
+            "id": "acceptance_manifest_humanApproval_failed"
+          }
+        ]
+      },
+      "evidenceSet": {
+        "sameRunId": true,
+        "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+        "observedRunIds": [
+          "1304dc27-0c68-4618-9afe-d6bd88ba8459"
+        ],
+        "expectedIdentity": {
+          "evidenceVersion": "production-readiness-local-synthetic-v2",
+          "migrationCount": 70,
+          "lastMigration": "0066_grading_auxiliary_expansion_2026_09_09.sql",
+          "migrationSetSha256": "de8acf57f77737e129870c53866fd54cbbcf005c26497924da09a6689cd6f5f9",
+          "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+          "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a"
+        }
+      },
+      "evidence": {
+        "capacityPlan": {
+          "path": "reports/production-readiness/100k-capacity-plan.json",
+          "exists": true,
+          "evidenceVersion": "production-readiness-local-synthetic-v2",
+          "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+          "status": "accepted",
+          "evidenceScope": "local_synthetic_single_process_sqlite",
+          "productionDeploymentStatus": "pending_external_environment_acceptance",
+          "targetDistinctUsers": 100000,
+          "migrationCount": 69,
+          "lastMigration": "0065_grading_auxiliary_expansion.sql",
+          "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+          "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+          "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+          "statusPassed": true,
+          "targetPassed": true,
+          "identityMatches": false,
+          "sameRunId": true,
+          "freshnessPassed": false,
+          "localSyntheticPassed": false,
+          "externalProductionAccepted": false,
+          "productionPassed": false,
+          "staleReasons": [
+            "current_code_digest_mismatch"
+          ]
+        },
+        "userIsolation": {
+          "path": "reports/production-readiness/multi-user-isolation-acceptance.json",
+          "exists": true,
+          "evidenceVersion": "production-readiness-local-synthetic-v2",
+          "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+          "status": "passed",
+          "evidenceScope": "local_synthetic_single_process_sqlite",
+          "productionDeploymentStatus": "pending_external_environment_acceptance",
+          "targetDistinctUsers": 100000,
+          "migrationCount": 69,
+          "lastMigration": "0065_grading_auxiliary_expansion.sql",
+          "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+          "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+          "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+          "statusPassed": true,
+          "targetPassed": true,
+          "identityMatches": false,
+          "sameRunId": true,
+          "freshnessPassed": false,
+          "localSyntheticPassed": false,
+          "externalProductionAccepted": false,
+          "productionPassed": false,
+          "staleReasons": [
+            "current_code_digest_mismatch"
+          ]
+        },
+        "retentionAndDeletion": {
+          "path": "reports/production-readiness/retention-deletion-acceptance.json",
+          "exists": true,
+          "evidenceVersion": "production-readiness-local-synthetic-v2",
+          "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+          "status": "passed",
+          "evidenceScope": "local_synthetic_single_process_sqlite",
+          "productionDeploymentStatus": "pending_external_environment_acceptance",
+          "targetDistinctUsers": 100000,
+          "migrationCount": 69,
+          "lastMigration": "0065_grading_auxiliary_expansion.sql",
+          "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+          "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+          "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+          "statusPassed": true,
+          "targetPassed": true,
+          "identityMatches": false,
+          "sameRunId": true,
+          "freshnessPassed": false,
+          "localSyntheticPassed": false,
+          "externalProductionAccepted": false,
+          "productionPassed": false,
+          "staleReasons": [
+            "current_code_digest_mismatch"
+          ]
+        },
+        "loadTest": {
+          "path": "reports/production-readiness/100k-load-test.json",
+          "exists": true,
+          "evidenceVersion": "production-readiness-local-synthetic-v2",
+          "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+          "status": "passed",
+          "evidenceScope": "local_synthetic_single_process_sqlite",
+          "productionDeploymentStatus": "pending_external_environment_acceptance",
+          "targetDistinctUsers": 100000,
+          "migrationCount": 69,
+          "lastMigration": "0065_grading_auxiliary_expansion.sql",
+          "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+          "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+          "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+          "statusPassed": true,
+          "targetPassed": true,
+          "identityMatches": false,
+          "sameRunId": true,
+          "freshnessPassed": false,
+          "localSyntheticPassed": false,
+          "externalProductionAccepted": false,
+          "productionPassed": false,
+          "staleReasons": [
+            "current_code_digest_mismatch"
+          ]
+        }
+      },
+      "boundary": "The four files are views from one local synthetic run, not four independent production acceptances. They validate implementation mechanics only when their shared run id and current migration, harness and schema digests match; public release additionally requires accepted_external_environment evidence from the real deployment architecture.",
+      "g1Passed": false,
+      "publicLaunchPassed": false,
+      "passed": false
+    }
+  },
+  "unresolvedGaps": [
+    {
+      "id": "GAP-PAPER-PROVENANCE-2026-MATH",
+      "severity": "controlled",
+      "blocks": [
+        "regional_personalization_activation"
+      ],
+      "scope": "2026 mathematics / 31 province-level regions",
+      "finding": "31 region mappings are secondary_verified; 0 are official_primary.",
+      "nextEvidence": "Continue province/exam-authority primary-source collection and human review. Until then, the strict runtime gate keeps regional style disabled and uses the national fallback."
+    },
+    {
+      "id": "GAP-MANIFEST-LOCAL_SCORING_RULES",
+      "severity": "availability_boundary",
+      "blocks": [
+        "regional_personalization_for_unapproved_evidence"
+      ],
+      "scope": "2026 local_scoring_rules",
+      "finding": "0/31 province-level regions have publicly usable evidence; 32 of 32 national-plus-region slots are explicitly unavailable. The availability ledger itself is complete.",
+      "nextEvidence": "Keep explicit unavailable/confidential status; use only lawfully public, human-approved evidence and never infer internal rubrics."
+    },
+    {
+      "id": "GAP-MANIFEST-MARKING_PROCESS",
+      "severity": "availability_boundary",
+      "blocks": [
+        "regional_personalization_for_unapproved_evidence"
+      ],
+      "scope": "2026 marking_process",
+      "finding": "1/31 province-level regions have publicly usable evidence; 30 of 32 national-plus-region slots are explicitly unavailable. The availability ledger itself is complete.",
+      "nextEvidence": "Continue official public-process collection and human review."
+    },
+    {
+      "id": "GAP-MANIFEST-SCORING_REFERENCE",
+      "severity": "availability_boundary",
+      "blocks": [
+        "regional_personalization_for_unapproved_evidence"
+      ],
+      "scope": "2026 scoring_reference",
+      "finding": "0/31 province-level regions have publicly usable evidence; 32 of 32 national-plus-region slots are explicitly unavailable. The availability ledger itself is complete.",
+      "nextEvidence": "Keep explicit unavailable/confidential status; use only lawfully public, human-approved evidence and never infer internal rubrics."
+    },
+    {
+      "id": "GAP-GRADING-REGISTRY-APPROVAL",
+      "severity": "controlled",
+      "blocks": [
+        "regional_personalization_activation"
+      ],
+      "scope": "national and regional grading profiles",
+      "finding": "The formal nationwide research inventory has 31/31 region slots and 96 rows for information only; the independent auxiliary research ledger has 202 unique pending-review links. Candidate exact 2026 assignment evidence covers 3/31 regions; public item-level rubric evidence covers 0/31; live D1 queried=false; 0059-0060 formal approval integrity=true. 0064 grants protected internal preview only and 0065 appends research links; neither grants product approval.",
+      "nextEvidence": "In the real environment, query live D1, require matching append-only review events and bound content digests, and complete lawful academic/product review. No profile is self-approved by this audit."
+    },
+    {
+      "id": "BACKLOG-SPECIALIZATION-CONTENT-REVIEW",
+      "severity": "content_backlog",
+      "blocks": [
+        "publication_of_unapproved_topic_content"
+      ],
+      "scope": "G3 mathematics taxonomy and arbitrary topic candidates",
+      "finding": "79/79 taxonomy nodes have an explicit state; approved product-ready count is 0. Missing content is safely queued and cannot enter the product before review.",
+      "nextEvidence": "Continue topic-by-topic content acquisition, layered exercise authoring and human academic approval; this backlog does not block G1 engineering because the fail-closed queue is complete."
+    },
+    {
+      "id": "GAP-100K-LOCAL-ARCHITECTURE",
+      "severity": "blocking",
+      "blocks": [
+        "g1",
+        "public_launch"
+      ],
+      "scope": "100k local architecture evidence",
+      "finding": "The local synthetic 100k evidence is missing, failing, from different runs, or stale relative to the current migrations, harness or schema.",
+      "nextEvidence": [
+        "reports/production-readiness/100k-capacity-plan.json: current_code_digest_mismatch",
+        "reports/production-readiness/multi-user-isolation-acceptance.json: current_code_digest_mismatch",
+        "reports/production-readiness/retention-deletion-acceptance.json: current_code_digest_mismatch",
+        "reports/production-readiness/100k-load-test.json: current_code_digest_mismatch"
+      ]
+    },
+    {
+      "id": "GAP-100K-EXTERNAL-PRODUCTION-ACCEPTANCE",
+      "severity": "blocking",
+      "blocks": [
+        "public_launch"
+      ],
+      "scope": "future public multi-user Cloudflare/D1 service",
+      "finding": "External preflight status=blocked; remoteChecksAttempted=false; acceptedExternalEnvironment=false.",
+      "nextEvidence": [
+        "reports/production-readiness/external-environment-preflight.json: acceptedExternalEnvironment=true only after real authenticated checks",
+        "reports/production-readiness/100k-capacity-plan.json: productionDeploymentStatus=accepted_external_environment after real deployment review",
+        "reports/production-readiness/multi-user-isolation-acceptance.json: productionDeploymentStatus=accepted_external_environment after real deployment review",
+        "reports/production-readiness/retention-deletion-acceptance.json: productionDeploymentStatus=accepted_external_environment after real deployment review",
+        "reports/production-readiness/100k-load-test.json: productionDeploymentStatus=accepted_external_environment after real deployment review"
+      ]
+    }
+  ],
+  "policyNotes": [
+    "A public marking-process page is usable only as process context; it is not an item-level scoring reference or a local scoring rule.",
+    "Unavailable or confidential scoring evidence is a resolved availability state when its official search boundary, reason and observation time are explicit; it is never reconstructed from third-party material.",
+    "The 31-region research inventory is informational staging progress only; missing, unavailable, rejected and pending-review rows never count as approved product evidence.",
+    "The 202-row auxiliary inventory is informational only; internal preview approval does not change regional-personalization or public-launch gates.",
+    "Engineering tables and passing unit tests do not constitute 100,000-user production acceptance.",
+    "Adaptive thresholds are demo path controls, not formal mastery or score predictions."
+  ]
+}

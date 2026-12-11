@@ -1,0 +1,710 @@
+{
+  "version": "methodology-teacher-video-inventory-v1",
+  "generated_at": "2026-07-24T02:47:21.215292Z",
+  "window_start": "2016-07-24T00:00:00+08:00",
+  "window_end": "2026-07-24T23:59:59.999+08:00",
+  "collection_scope": "all_publicly_enumerable_high_school_teaching_videos",
+  "grading_mode": "none",
+  "acquisition_priority": "highest",
+  "freshness_policy": "newer_publication_year_and_date_higher_within_same_topic",
+  "teacher_names": 22,
+  "unique_public_accounts": 21,
+  "inventory_events": 10894,
+  "unique_native_content_ids": 10876,
+  "duplicate_native_content_groups": 15,
+  "cross_account_association_events": 18,
+  "unique_inventory_rows": 10894,
+  "duplicate_alias_rows_merged": 0,
+  "classification_counts": {
+    "high_school_teaching": 10894
+  },
+  "topic_mapped_rows": 4899,
+  "recency_ranked_rows": 4899,
+  "pagination_complete_accounts": 11,
+  "pagination_incomplete_accounts": 10,
+  "teachers": [
+    {
+      "collection_run_id": "methodology-teacher-video-run-16dd8f40b826faa39bce",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-39737405-20160724-20260724",
+      "supplied_name": "石油",
+      "supplied_names": [
+        "石油"
+      ],
+      "subjects": [
+        "chinese"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "39737405",
+      "resolved_display_name": "学过石油的语文老师",
+      "reported_public_upload_total": 540,
+      "pages_examined": 11,
+      "uploads_examined": 540,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 537,
+      "classification_counts": {
+        "high_school_teaching": 537
+      },
+      "newest_seen_at": "2026-07-16T12:00:00Z",
+      "oldest_seen_at": "2019-09-14T06:58:08Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.455741Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-8c838fba8f2b11e243ce",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-169935605-20160724-20260724",
+      "supplied_name": "董腾",
+      "supplied_names": [
+        "董腾"
+      ],
+      "subjects": [
+        "chinese"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "169935605",
+      "resolved_display_name": "董腾语文",
+      "reported_public_upload_total": 204,
+      "pages_examined": 5,
+      "uploads_examined": 204,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 204,
+      "classification_counts": {
+        "high_school_teaching": 204
+      },
+      "newest_seen_at": "2024-11-05T10:00:07Z",
+      "oldest_seen_at": "2017-08-05T11:30:25Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.473559Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-40475a24bfcdd4a9881b",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-1429201958-20160724-20260724",
+      "supplied_name": "陈焕文",
+      "supplied_names": [
+        "陈焕文"
+      ],
+      "subjects": [
+        "chinese"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "1429201958",
+      "resolved_display_name": "陈焕文-理性语文陈sir",
+      "reported_public_upload_total": 38,
+      "pages_examined": 1,
+      "uploads_examined": 38,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 38,
+      "classification_counts": {
+        "high_school_teaching": 38
+      },
+      "newest_seen_at": "2026-06-10T12:00:00Z",
+      "oldest_seen_at": "2022-10-22T10:00:00Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.475564Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-c18ae0687116f5f34b1f",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-14229967-20160724-20260724",
+      "supplied_name": "一数",
+      "supplied_names": [
+        "一数"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "14229967",
+      "resolved_display_name": "一数",
+      "reported_public_upload_total": 853,
+      "pages_examined": 45,
+      "uploads_examined": 853,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 696,
+      "classification_counts": {
+        "high_school_teaching": 696
+      },
+      "newest_seen_at": "2026-07-18T02:35:39Z",
+      "oldest_seen_at": "2019-07-24T05:37:44Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.527699Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-209ed5552d7ac4cf799e",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-488738478-20160724-20260724",
+      "supplied_name": "赵礼显",
+      "supplied_names": [
+        "赵礼显"
+      ],
+      "subjects": [
+        "math"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "488738478",
+      "resolved_display_name": "赵礼显老师",
+      "reported_public_upload_total": 727,
+      "pages_examined": 40,
+      "uploads_examined": 657,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 642,
+      "classification_counts": {
+        "high_school_teaching": 642
+      },
+      "newest_seen_at": "2026-07-22T11:00:00Z",
+      "oldest_seen_at": "2020-05-17T17:21:06Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "公开列表页在索引末端停止前进；平台报告总数与可枚举唯一条目相差 70 条，未将缺口伪装为完整。; known_public_archive_gap:70",
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.571171Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-7b68491a5a26c247021c",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-2742391-20160724-20260724",
+      "supplied_name": "free",
+      "supplied_names": [
+        "free"
+      ],
+      "subjects": [
+        "english"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "2742391",
+      "resolved_display_name": "FREE高考英语",
+      "reported_public_upload_total": 1223,
+      "pages_examined": 25,
+      "uploads_examined": 1223,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 1223,
+      "classification_counts": {
+        "high_school_teaching": 1223
+      },
+      "newest_seen_at": "2026-07-08T14:00:00Z",
+      "oldest_seen_at": "2020-01-27T04:50:23Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.630557Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-b06920db9991fb8a3d12",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-73507313-20160724-20260724",
+      "supplied_name": "李辉",
+      "supplied_names": [
+        "李辉"
+      ],
+      "subjects": [
+        "english"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "73507313",
+      "resolved_display_name": "英语李辉老师",
+      "reported_public_upload_total": 39,
+      "pages_examined": 1,
+      "uploads_examined": 39,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 33,
+      "classification_counts": {
+        "high_school_teaching": 33
+      },
+      "newest_seen_at": "2024-07-09T07:22:19Z",
+      "oldest_seen_at": "2018-07-04T03:30:53Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.630557Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-ab78a1b5c1a28e2dea46",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-3546377808251014-20160724-20260724",
+      "supplied_name": "高东辉",
+      "supplied_names": [
+        "高东辉"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "3546377808251014",
+      "resolved_display_name": "高东辉化学20年",
+      "reported_public_upload_total": 886,
+      "pages_examined": 47,
+      "uploads_examined": 886,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 796,
+      "classification_counts": {
+        "high_school_teaching": 796
+      },
+      "newest_seen_at": "2026-07-22T12:05:00Z",
+      "oldest_seen_at": "2023-08-28T10:01:37Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.695083Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-a4d919315e5c6913d4bb",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-1526560679-20160724-20260724",
+      "supplied_name": "一化",
+      "supplied_names": [
+        "一化",
+        "杰哥"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "1526560679",
+      "resolved_display_name": "一化儿",
+      "reported_public_upload_total": 559,
+      "pages_examined": 31,
+      "uploads_examined": 558,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 527,
+      "classification_counts": {
+        "high_school_teaching": 527
+      },
+      "newest_seen_at": "2026-07-22T08:00:00Z",
+      "oldest_seen_at": "2021-09-20T12:40:03Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "公开列表页在索引末端停止前进；平台报告总数与可枚举唯一条目相差 1 条，未将缺口伪装为完整。; known_public_archive_gap:1",
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.727198Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-d8a5b0857089888d88d6",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-476738879-20160724-20260724",
+      "supplied_name": "李政",
+      "supplied_names": [
+        "李政"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "476738879",
+      "resolved_display_name": "化学老师李政",
+      "reported_public_upload_total": 589,
+      "pages_examined": 31,
+      "uploads_examined": 589,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 545,
+      "classification_counts": {
+        "high_school_teaching": 545
+      },
+      "newest_seen_at": "2026-07-23T12:00:00Z",
+      "oldest_seen_at": "2019-10-23T09:09:03Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.767707Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-60140e007e0ee0bb2845",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-1407319999-20160724-20260724",
+      "supplied_name": "清越",
+      "supplied_names": [
+        "清越"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "1407319999",
+      "resolved_display_name": "清越高中化学课",
+      "reported_public_upload_total": 359,
+      "pages_examined": 19,
+      "uploads_examined": 359,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 321,
+      "classification_counts": {
+        "high_school_teaching": 321
+      },
+      "newest_seen_at": "2026-07-17T13:00:00Z",
+      "oldest_seen_at": "2020-11-21T12:14:09Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.784341Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-3c0ba5477ee724538c3a",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-23630128-20160724-20260724",
+      "supplied_name": "黄夫人",
+      "supplied_names": [
+        "黄夫人"
+      ],
+      "subjects": [
+        "physics"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "23630128",
+      "resolved_display_name": "HuangFuRen",
+      "reported_public_upload_total": 679,
+      "pages_examined": 37,
+      "uploads_examined": 670,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 605,
+      "classification_counts": {
+        "high_school_teaching": 605
+      },
+      "newest_seen_at": "2026-06-02T10:30:00Z",
+      "oldest_seen_at": "2018-10-17T05:47:53Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "公开列表页在索引末端停止前进；平台报告总数与可枚举唯一条目相差 9 条，未将缺口伪装为完整。; known_public_archive_gap:9",
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.818100Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-95db133a81fb31edeabc",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-439177375-20160724-20260724",
+      "supplied_name": "北大跳跳",
+      "supplied_names": [
+        "北大跳跳"
+      ],
+      "subjects": [
+        "physics"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "439177375",
+      "resolved_display_name": "北大学长跳跳",
+      "reported_public_upload_total": 784,
+      "pages_examined": 43,
+      "uploads_examined": 781,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 744,
+      "classification_counts": {
+        "high_school_teaching": 744
+      },
+      "newest_seen_at": "2026-07-14T13:00:00Z",
+      "oldest_seen_at": "2020-01-15T16:15:20Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "公开列表页在索引末端停止前进；平台报告总数与可枚举唯一条目相差 3 条，未将缺口伪装为完整。; known_public_archive_gap:3",
+      "source_group": "stem",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.865911Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-57cf4532841eff7df9e4",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-387800295-20160724-20260724",
+      "supplied_name": "万猛",
+      "supplied_names": [
+        "万猛"
+      ],
+      "subjects": [
+        "biology"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "387800295",
+      "resolved_display_name": "万猛生物",
+      "reported_public_upload_total": 524,
+      "pages_examined": 20,
+      "uploads_examined": 517,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 515,
+      "classification_counts": {
+        "high_school_teaching": 515
+      },
+      "newest_seen_at": "2026-07-24T02:00:00Z",
+      "oldest_seen_at": "2022-04-13T02:04:17Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "official space API blocked; exact-author search index returned 517/524 current archive items; at least 7 uploads not enumerated; known_public_archive_gap:7; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.959454Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-249ec952a0ffa7d047c7",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-13891364-20160724-20260724",
+      "supplied_name": "张鹏",
+      "supplied_names": [
+        "张鹏"
+      ],
+      "subjects": [
+        "biology"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "13891364",
+      "resolved_display_name": "生物老师张鹏",
+      "reported_public_upload_total": 232,
+      "pages_examined": 7,
+      "uploads_examined": 228,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 223,
+      "classification_counts": {
+        "high_school_teaching": 223
+      },
+      "newest_seen_at": "2026-05-06T11:00:00Z",
+      "oldest_seen_at": "2020-09-30T04:13:18Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "official space API blocked; exact-author search index returned 228/232 current archive items; at least 4 uploads not enumerated; known_public_archive_gap:4; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.961222Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-ca1e4eb887508aef0023",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-80398123-20160724-20260724",
+      "supplied_name": "金晶",
+      "supplied_names": [
+        "金晶"
+      ],
+      "subjects": [
+        "biology"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "80398123",
+      "resolved_display_name": "金晶生物",
+      "reported_public_upload_total": 205,
+      "pages_examined": 6,
+      "uploads_examined": 205,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 205,
+      "classification_counts": {
+        "high_school_teaching": 205
+      },
+      "newest_seen_at": "2026-07-16T11:13:46Z",
+      "oldest_seen_at": "2019-10-31T08:15:16Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": true,
+      "gap_reason": "official space API blocked; exact-author search count matches current public archive total, but deleted/private/deindexed items cannot be observed; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:20.977076Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-90b1f11128160346d3ec",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-229823308-20160724-20260724",
+      "supplied_name": "李林",
+      "supplied_names": [
+        "李林"
+      ],
+      "subjects": [
+        "biology"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "229823308",
+      "resolved_display_name": "李林生物",
+      "reported_public_upload_total": 1186,
+      "pages_examined": 20,
+      "uploads_examined": 659,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 657,
+      "classification_counts": {
+        "high_school_teaching": 657
+      },
+      "newest_seen_at": "2026-07-23T07:41:18Z",
+      "oldest_seen_at": "2024-02-01T11:00:00Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "official space API blocked; exact-author search index returned 659/1186 current archive items; at least 527 uploads not enumerated; known_public_archive_gap:527; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:21.009081Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-113bc4f62edff5ba0461",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-321084528-20160724-20260724",
+      "supplied_name": "定哥",
+      "supplied_names": [
+        "定哥"
+      ],
+      "subjects": [
+        "history"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "321084528",
+      "resolved_display_name": "历史老师定哥",
+      "reported_public_upload_total": 1061,
+      "pages_examined": 22,
+      "uploads_examined": 1061,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 984,
+      "classification_counts": {
+        "high_school_teaching": 984
+      },
+      "newest_seen_at": "2026-07-10T13:00:00Z",
+      "oldest_seen_at": "2018-09-17T04:27:56Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:21.072235Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-92da04bceb8c52d5d84e",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-471009583-20160724-20260724",
+      "supplied_name": "羊羊的地理教室",
+      "supplied_names": [
+        "羊羊的地理教室"
+      ],
+      "subjects": [
+        "geography"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "471009583",
+      "resolved_display_name": "羊羊的地理教室",
+      "reported_public_upload_total": 843,
+      "pages_examined": 17,
+      "uploads_examined": 841,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 817,
+      "classification_counts": {
+        "high_school_teaching": 817
+      },
+      "newest_seen_at": "2026-07-19T10:00:00Z",
+      "oldest_seen_at": "2019-08-29T11:00:11Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": false,
+      "gap_reason": "official space API blocked; exact-author search index returned 841/843 current archive items; at least 2 uploads not enumerated; known_public_archive_gap:2; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:21.135945Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-fff996e0740f75fabde2",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-492547140-20160724-20260724",
+      "supplied_name": "安迎老师",
+      "supplied_names": [
+        "安迎老师"
+      ],
+      "subjects": [
+        "geography"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "492547140",
+      "resolved_display_name": "地理安迎老师",
+      "reported_public_upload_total": 136,
+      "pages_examined": 5,
+      "uploads_examined": 136,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 131,
+      "classification_counts": {
+        "high_school_teaching": 131
+      },
+      "newest_seen_at": "2026-07-23T11:00:00Z",
+      "oldest_seen_at": "2021-04-07T13:03:02Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "source_surface_pagination_complete": true,
+      "gap_reason": "official space API blocked; exact-author search count matches current public archive total, but deleted/private/deindexed items cannot be observed; exact_author_search_fallback_not_authoritative_account_archive",
+      "source_group": "bio_geo",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:21.135945Z"
+    },
+    {
+      "collection_run_id": "methodology-teacher-video-run-178dbf4c1837fe9db3ef",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-341071568-20160724-20260724",
+      "supplied_name": "刘勖文老师",
+      "supplied_names": [
+        "刘勖文老师"
+      ],
+      "subjects": [
+        "politics",
+        "history",
+        "geography"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "341071568",
+      "resolved_display_name": "刘勖雯政史地",
+      "reported_public_upload_total": 451,
+      "pages_examined": 10,
+      "uploads_examined": 451,
+      "date_unknown_uploads": 0,
+      "window_inventory_rows": 451,
+      "classification_counts": {
+        "high_school_teaching": 451
+      },
+      "newest_seen_at": "2026-07-22T11:30:00Z",
+      "oldest_seen_at": "2019-08-01T14:04:47Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": true,
+      "source_surface_pagination_complete": true,
+      "gap_reason": null,
+      "source_group": "humanities",
+      "started_at": "2026-07-24T02:47:20.114374Z",
+      "completed_at": "2026-07-24T02:47:21.199592Z"
+    }
+  ],
+  "source_research_groups": [
+    "humanities_direct_account_api",
+    "stem_public_list_surface",
+    "biology_geography_exact_author_search_fallback"
+  ],
+  "surface_count_audit": {
+    "account_reported_upload_total": 12118,
+    "uploads_examined": 11495,
+    "account_reported_vs_examined_gap": 623,
+    "cross_surface_additional_count_discrepancy": 222,
+    "cross_surface_details": [
+      {
+        "supplied_name": "定哥",
+        "resolved_display_name": "历史老师定哥",
+        "exact_author_search_vs_direct_archive_gap": 130
+      },
+      {
+        "supplied_name": "刘勖文老师",
+        "resolved_display_name": "刘勖雯政史地",
+        "exact_author_search_vs_direct_archive_gap": 92
+      }
+    ],
+    "known_surface_count_discrepancy_total": 845,
+    "examined_not_in_inventory_events": 601,
+    "exclusion_audit_status": "aggregate_only_row_level_ledger_pending",
+    "interpretation": "Count discrepancies may include non-high-school, deleted, hidden, restricted, deindexed, duplicate, or platform-statistics differences and are not a count of missing high-school videos."
+  },
+  "exhaustive_claim": false,
+  "exhaustive_boundary": "Covered only public videos enumerable from the resolved Bilibili account/list/search surfaces used in this run. Private, deleted, hidden, region-restricted, paid-only, deindexed, risk-control-blocked, and other-platform videos are not claimed as collected."
+}

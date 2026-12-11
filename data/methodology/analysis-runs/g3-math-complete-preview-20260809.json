@@ -1,0 +1,3600 @@
+{
+  "schemaVersion": "g3-math-complete-internal-preview-v1",
+  "generatedAt": "2026-08-09T00:00:00+08:00",
+  "scope": {
+    "grade": "g3",
+    "track": "gaokao",
+    "subject": "mathematics",
+    "region": "河南",
+    "year": 2026,
+    "paper": "全国一卷"
+  },
+  "status": {
+    "content": "candidate_academic_review_required",
+    "recommendation": "pending_review",
+    "productGate": "internal_preview",
+    "studentFacingEligible": false,
+    "publicationEligible": false
+  },
+  "agents": [
+    {
+      "role": "knowledge_method_analyst",
+      "coverage": "12父域、66子知识点",
+      "contribution": "把知识节点转换为识别信号、首选方法、步骤、自检、易错和适用边界。"
+    },
+    {
+      "role": "paper_structure_analyst",
+      "coverage": "2026全国I卷19题",
+      "contribution": "按题号标记题型、分值、模块、能力和难度；不复制未授权题干。"
+    },
+    {
+      "role": "scoring_boundary_reviewer",
+      "coverage": "整卷评分表达",
+      "contribution": "区分官方评分依据、公开评析与平台候选规则，阻止把推断写成官方阅卷细则。"
+    }
+  ],
+  "coverage": {
+    "rootNodes": 1,
+    "parentDomains": 12,
+    "knowledgePoints": 66,
+    "paperQuestions": 19,
+    "officialQuestionTexts": 0,
+    "officialAnswerKeys": 0,
+    "officialQuestionRubrics": 0
+  },
+  "paperProfile": {
+    "durationMinutes": 120,
+    "totalScore": 150,
+    "questionCount": 19,
+    "sections": [
+      {
+        "type": "单项选择",
+        "range": "1-8",
+        "score": 40
+      },
+      {
+        "type": "多项选择",
+        "range": "9-11",
+        "score": 18
+      },
+      {
+        "type": "填空",
+        "range": "12-14",
+        "score": 15
+      },
+      {
+        "type": "解答",
+        "range": "15-19",
+        "score": 77
+      }
+    ],
+    "style": [
+      "回归课程标准和教材主干",
+      "反套路、反机械刷题",
+      "强调多想少算与概念本质",
+      "强化数学语言翻译、现场思考和开放探究"
+    ],
+    "evidenceBoundary": "结构与逐题标签来自公开权威评析及二级原卷结构核对；不是官方答案或评分细则。"
+  },
+  "scoringStyle": {
+    "officialRubricAvailable": false,
+    "publicOfficialFact": "数学主观题参考答案并非唯一解法；正式评卷通过试评完善评分细则并识别等价正确解法。",
+    "safePrinciples": [
+      "客观题只展示题型和分值，不推断多选少选给分规则。",
+      "解答题把条件转译、关键定理或公式、核心推导、分类边界、结论回扣拆成可观察训练证据，但不写官方步骤分。",
+      "等价解法只在前提、逐步逻辑、定义域或参数范围和结论均经人工教研复核后列为可接受变体。",
+      "步骤跳跃、定义域遗漏、分类不全、符号或单位错误记录为诊断标签，不自动冒充正式扣分。"
+    ],
+    "perQuestionFields": [
+      "score_points_candidate",
+      "required_conditions",
+      "accepted_variants_pending_review",
+      "error_codes",
+      "partial_credit_candidate",
+      "expression_requirements",
+      "checks"
+    ],
+    "boundary": "以下为平台依据公开评卷流程构建的训练性评分建议，不是河南省2026年高考官方评分细则；官方试题、参考答案和评分参考依法按国家秘密管理，平台不能采集或推断内部细则。"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "type": "单项选择",
+      "score": 5,
+      "module": "统计",
+      "focus": "中位数",
+      "competencies": [
+        "数据分析",
+        "数学运算"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 2,
+      "type": "单项选择",
+      "score": 5,
+      "module": "平面向量",
+      "focus": "线性表示",
+      "competencies": [
+        "数学运算",
+        "符号转换"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 3,
+      "type": "单项选择",
+      "score": 5,
+      "module": "集合",
+      "focus": "交集",
+      "competencies": [
+        "抽象概括",
+        "符号转换"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 4,
+      "type": "单项选择",
+      "score": 5,
+      "module": "函数与导数",
+      "focus": "曲线切线",
+      "competencies": [
+        "数学运算",
+        "导数基本应用"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 5,
+      "type": "单项选择",
+      "score": 5,
+      "module": "解析几何",
+      "focus": "两抛物线焦点距离",
+      "competencies": [
+        "数学运算",
+        "坐标表示"
+      ],
+      "difficulty": "easy_medium",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 6,
+      "type": "单项选择",
+      "score": 5,
+      "module": "函数与导数",
+      "focus": "利用导数求含参最值",
+      "competencies": [
+        "逻辑推理",
+        "数学运算"
+      ],
+      "difficulty": "medium",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 7,
+      "type": "单项选择",
+      "score": 5,
+      "module": "数列",
+      "focus": "等差数列与一百零八塔情境",
+      "competencies": [
+        "数学建模",
+        "信息提取",
+        "开放探究"
+      ],
+      "difficulty": "challenging",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 8,
+      "type": "单项选择",
+      "score": 5,
+      "module": "概率统计",
+      "focus": "离散随机变量、期望与空间点集",
+      "competencies": [
+        "数据分析",
+        "对称性",
+        "抽象理解"
+      ],
+      "difficulty": "challenging",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 9,
+      "type": "多项选择",
+      "score": 6,
+      "module": "复数",
+      "focus": "模、共轭与运算",
+      "competencies": [
+        "数学运算"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 10,
+      "type": "多项选择",
+      "score": 6,
+      "module": "立体几何",
+      "focus": "二面角与空间位置关系",
+      "competencies": [
+        "直观想象",
+        "逻辑推理"
+      ],
+      "difficulty": "medium_high",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 11,
+      "type": "多项选择",
+      "score": 6,
+      "module": "解析几何",
+      "focus": "直线与三个圆的位置关系、弦长",
+      "competencies": [
+        "直观想象",
+        "代数运算"
+      ],
+      "difficulty": "challenging",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 12,
+      "type": "填空",
+      "score": 5,
+      "module": "解析几何",
+      "focus": "双曲线标准方程与离心率",
+      "competencies": [
+        "数学运算"
+      ],
+      "difficulty": "easy",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 13,
+      "type": "填空",
+      "score": 5,
+      "module": "三角函数",
+      "focus": "周期性与单调性",
+      "competencies": [
+        "数学运算",
+        "逻辑推理"
+      ],
+      "difficulty": "medium",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary_pending_detail_review",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 14,
+      "type": "填空",
+      "score": 5,
+      "module": "数列",
+      "focus": "等比数列性质与最值",
+      "competencies": [
+        "构造转化",
+        "逻辑推理"
+      ],
+      "difficulty": "challenging",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 15,
+      "type": "解答",
+      "score": 13,
+      "module": "立体几何",
+      "focus": "线面平行证明、点到平面距离",
+      "competencies": [
+        "空间想象",
+        "几何推理"
+      ],
+      "difficulty": "medium",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 16,
+      "type": "解答",
+      "score": 15,
+      "module": "解三角形",
+      "focus": "正余弦定理与几何分析",
+      "competencies": [
+        "数学运算",
+        "转化"
+      ],
+      "difficulty": "medium",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 17,
+      "type": "解答",
+      "score": 15,
+      "module": "概率统计",
+      "focus": "离散随机变量与概率生活情境",
+      "competencies": [
+        "数学建模",
+        "概率语言",
+        "论证"
+      ],
+      "difficulty": "medium_high",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary_pending_detail_review",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 18,
+      "type": "解答",
+      "score": 17,
+      "module": "解析几何",
+      "focus": "椭圆综合",
+      "competencies": [
+        "坐标法",
+        "几何转化",
+        "三角化简"
+      ],
+      "difficulty": "medium_high",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    },
+    {
+      "number": 19,
+      "type": "解答",
+      "score": 17,
+      "module": "函数与集合",
+      "focus": "函数性质与集合新定义",
+      "competencies": [
+        "信息解读",
+        "分类讨论",
+        "探究论证"
+      ],
+      "difficulty": "high",
+      "content_status": "topic_level_analysis_only",
+      "prompt": null,
+      "official_answer": null,
+      "official_scoring_points": null,
+      "evidence_level": "expert_secondary",
+      "boundary": "未收录可授权题干、官方答案或官方逐题评分细则；不得据此自动判卷。"
+    }
+  ],
+  "domains": [
+    {
+      "id": "g3-math-sets-logic-inequality",
+      "title": "集合、逻辑与不等式",
+      "phase": "基础语言与代数",
+      "summary": "先统一集合、命题和不等式语言，再进入函数、导数及参数问题。",
+      "questionTypes": [
+        "单项选择",
+        "多项选择",
+        "填空",
+        "参数解答"
+      ],
+      "workflow": [
+        "翻译对象与限定条件",
+        "选择集合、逻辑或代数表示",
+        "检查等号、端点与参数范围"
+      ],
+      "pitfalls": [
+        "忽略空集与定义域",
+        "把充分条件和必要条件倒置",
+        "基本不等式漏写取等条件"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-set-relations",
+          "title": "集合关系与运算",
+          "objective": "熟练处理交、并、补、包含及集合语言互译。",
+          "aliases": [
+            "集合运算",
+            "交集",
+            "并集",
+            "补集",
+            "子集"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先化简每个集合，再在数轴或韦恩图上完成运算。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "集合运算",
+              "交集",
+              "并集",
+              "补集",
+              "子集"
+            ],
+            "targetAndConstraints": "先明确“熟练处理交、并、补、包含及集合语言互译。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先化简每个集合，再在数轴或韦恩图上完成运算。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "忽略空集与定义域",
+              "把充分条件和必要条件倒置",
+              "基本不等式漏写取等条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-proposition-quantifier",
+          "title": "命题、量词与否定",
+          "objective": "识别全称、存在量词并正确写出命题的否定。",
+          "aliases": [
+            "命题",
+            "量词",
+            "全称命题",
+            "特称命题",
+            "命题否定"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先保留对象范围，再交换量词并否定结论。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "命题",
+              "量词",
+              "全称命题",
+              "特称命题",
+              "命题否定"
+            ],
+            "targetAndConstraints": "先明确“识别全称、存在量词并正确写出命题的否定。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先保留对象范围，再交换量词并否定结论。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "忽略空集与定义域",
+              "把充分条件和必要条件倒置",
+              "基本不等式漏写取等条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sufficient-necessary",
+          "title": "充分与必要条件",
+          "objective": "判断条件之间的推出关系及等价关系。",
+          "aliases": [
+            "充分条件",
+            "必要条件",
+            "充要条件"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "分别检验 p⇒q 与 q⇒p，必要时用反例否定。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "充分条件",
+              "必要条件",
+              "充要条件"
+            ],
+            "targetAndConstraints": "先明确“判断条件之间的推出关系及等价关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "分别检验 p⇒q 与 q⇒p，必要时用反例否定。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "忽略空集与定义域",
+              "把充分条件和必要条件倒置",
+              "基本不等式漏写取等条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-inequality-solution",
+          "title": "常见不等式解法",
+          "objective": "解决一元二次、分式、绝对值及简单高次不等式。",
+          "aliases": [
+            "一元二次不等式",
+            "分式不等式",
+            "绝对值不等式",
+            "高次不等式"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "移项同侧、因式分解或分类讨论，再用数轴确定符号。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "一元二次不等式",
+              "分式不等式",
+              "绝对值不等式",
+              "高次不等式"
+            ],
+            "targetAndConstraints": "先明确“解决一元二次、分式、绝对值及简单高次不等式。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "移项同侧、因式分解或分类讨论，再用数轴确定符号。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "约去可能为零的因式"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-basic-inequality",
+          "title": "基本不等式与最值",
+          "objective": "识别正数条件、定值结构与取等条件。",
+          "aliases": [
+            "基本不等式",
+            "均值不等式",
+            "取等条件"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先验证正值，再构造和或积为定值，最后核对能否取等。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "基本不等式",
+              "均值不等式",
+              "取等条件"
+            ],
+            "targetAndConstraints": "先明确“识别正数条件、定值结构与取等条件。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先验证正值，再构造和或积为定值，最后核对能否取等。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "忽略空集与定义域",
+              "把充分条件和必要条件倒置",
+              "基本不等式漏写取等条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-inequality-parameter",
+          "title": "恒成立与参数范围",
+          "objective": "把恒成立、能成立、恰成立转化为最值或集合包含问题。",
+          "aliases": [
+            "恒成立",
+            "能成立",
+            "参数范围",
+            "有解问题"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "先翻译量词，再选分离参数、判别式或最值方法。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "恒成立",
+              "能成立",
+              "参数范围",
+              "有解问题"
+            ],
+            "targetAndConstraints": "先明确“把恒成立、能成立、恰成立转化为最值或集合包含问题。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先翻译量词，再选分离参数、判别式或最值方法。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "忽略空集与定义域",
+              "把充分条件和必要条件倒置",
+              "基本不等式漏写取等条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-functions",
+      "title": "函数",
+      "phase": "基础语言与代数",
+      "summary": "函数是高考数学的主干语言，连接方程、不等式、导数和建模。",
+      "questionTypes": [
+        "单项选择",
+        "多项选择",
+        "填空",
+        "综合解答"
+      ],
+      "workflow": [
+        "先看定义域和对应关系",
+        "再识别性质或图像结构",
+        "最后把结论回写到原变量范围"
+      ],
+      "pitfalls": [
+        "脱离定义域谈性质",
+        "把局部单调当作整体单调",
+        "图像变换顺序错误"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-function-concept",
+          "title": "概念、定义域与值域",
+          "objective": "理解对应关系并求常见函数的定义域和值域。",
+          "aliases": [
+            "定义域",
+            "值域",
+            "函数概念",
+            "对应关系"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "定义域先看式子限制，值域再用图像、换元或单调性。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "定义域",
+              "值域",
+              "函数概念",
+              "对应关系"
+            ],
+            "targetAndConstraints": "先明确“理解对应关系并求常见函数的定义域和值域。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "定义域先看式子限制，值域再用图像、换元或单调性。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-function-properties",
+          "title": "单调、奇偶、周期与对称",
+          "objective": "综合判断函数性质及性质之间的联系。",
+          "aliases": [
+            "单调性",
+            "奇偶性",
+            "周期性",
+            "函数对称",
+            "对称中心",
+            "对称轴"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "从定义域、代数关系和图像三条证据相互验证。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "单调性",
+              "奇偶性",
+              "周期性",
+              "函数对称",
+              "对称中心",
+              "对称轴"
+            ],
+            "targetAndConstraints": "先明确“综合判断函数性质及性质之间的联系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "从定义域、代数关系和图像三条证据相互验证。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-elementary-functions",
+          "title": "幂、指、对函数",
+          "objective": "掌握幂函数、指数函数和对数函数的图像与性质。",
+          "aliases": [
+            "幂函数",
+            "指数函数",
+            "对数函数",
+            "指数对数"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "统一到底数、定义域和单调方向后再比较大小。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "幂函数",
+              "指数函数",
+              "对数函数",
+              "指数对数"
+            ],
+            "targetAndConstraints": "先明确“掌握幂函数、指数函数和对数函数的图像与性质。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "统一到底数、定义域和单调方向后再比较大小。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-piecewise-composite",
+          "title": "分段、复合与抽象函数",
+          "objective": "处理分段定义、复合结构和抽象性质。",
+          "aliases": [
+            "分段函数",
+            "复合函数",
+            "抽象函数",
+            "函数迭代"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "按输入所在区间逐层代入，抽象关系先选特殊值建立结构。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "分段函数",
+              "复合函数",
+              "抽象函数",
+              "函数迭代"
+            ],
+            "targetAndConstraints": "先明确“处理分段定义、复合结构和抽象性质。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "按输入所在区间逐层代入，抽象关系先选特殊值建立结构。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-function-image",
+          "title": "图像变换与数形结合",
+          "objective": "用平移、伸缩、翻折和对称理解函数关系。",
+          "aliases": [
+            "函数图像",
+            "图象变换",
+            "数形结合",
+            "零点图像"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "先抓关键点和渐近趋势，再按内外变量分别执行变换。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "函数图像",
+              "图象变换",
+              "数形结合",
+              "零点图像"
+            ],
+            "targetAndConstraints": "先明确“用平移、伸缩、翻折和对称理解函数关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先抓关键点和渐近趋势，再按内外变量分别执行变换。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-function-zero",
+          "title": "零点、方程与交点",
+          "objective": "把方程根、函数零点和图像交点互相转化。",
+          "aliases": [
+            "函数零点",
+            "方程根",
+            "交点个数",
+            "根的个数"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "构造两函数之差，结合连续性、单调性或图像判断根。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "函数零点",
+              "方程根",
+              "交点个数",
+              "根的个数"
+            ],
+            "targetAndConstraints": "先明确“把方程根、函数零点和图像交点互相转化。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "构造两函数之差，结合连续性、单调性或图像判断根。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-function-range",
+          "title": "比较、最值与范围",
+          "objective": "综合使用单调、换元、判别式和数形结合求范围。",
+          "aliases": [
+            "函数最值",
+            "值域",
+            "值域题",
+            "取值范围",
+            "比较大小"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先明确自变量范围，再选择最能保留结构的最值工具。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "函数最值",
+              "值域",
+              "值域题",
+              "取值范围",
+              "比较大小"
+            ],
+            "targetAndConstraints": "先明确“综合使用单调、换元、判别式和数形结合求范围。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先明确自变量范围，再选择最能保留结构的最值工具。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "脱离定义域谈性质",
+              "把局部单调当作整体单调",
+              "图像变换顺序错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-derivatives",
+      "title": "导数",
+      "phase": "基础语言与代数",
+      "summary": "用变化率统一研究切线、单调、极值、零点、不等式和参数。",
+      "questionTypes": [
+        "填空",
+        "函数解答",
+        "证明",
+        "参数分类"
+      ],
+      "workflow": [
+        "确定定义域并求导",
+        "用导数符号组织区间",
+        "把极值、零点或参数结论写完整"
+      ],
+      "pitfalls": [
+        "漏写定义域",
+        "导数为零处直接断言极值",
+        "参数分类不互斥或不完备"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-derivative-concept",
+          "title": "概念、运算与切线",
+          "objective": "理解导数几何意义并熟练完成基本求导和切线计算。",
+          "aliases": [
+            "导数定义",
+            "求导",
+            "切线方程",
+            "导数几何意义"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先确认切点，再用导数值确定斜率，最后写点斜式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "导数定义",
+              "求导",
+              "切线方程",
+              "导数几何意义"
+            ],
+            "targetAndConstraints": "先明确“理解导数几何意义并熟练完成基本求导和切线计算。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先确认切点，再用导数值确定斜率，最后写点斜式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "漏写定义域",
+              "导数为零处直接断言极值",
+              "参数分类不互斥或不完备"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-derivative-monotonic",
+          "title": "单调、极值与最值",
+          "objective": "利用导数符号表研究函数变化。",
+          "aliases": [
+            "导数单调性",
+            "极值",
+            "最值",
+            "单调区间"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "解 f′(x) 的符号并画变化表，区分极值与区间最值。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "导数单调性",
+              "极值",
+              "最值",
+              "单调区间"
+            ],
+            "targetAndConstraints": "先明确“利用导数符号表研究函数变化。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "解 f′(x) 的符号并画变化表，区分极值与区间最值。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "漏写定义域",
+              "导数为零处直接断言极值",
+              "参数分类不互斥或不完备"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-derivative-zero",
+          "title": "零点与隐零点",
+          "objective": "判断零点个数并处理不能显式求出的根。",
+          "aliases": [
+            "导数零点",
+            "隐零点",
+            "零点问题",
+            "根的个数"
+          ],
+          "questionTypes": [
+            "解答"
+          ],
+          "method": "先证明零点存在唯一，再用零点关系替换难处理的表达式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "导数零点",
+              "隐零点",
+              "零点问题",
+              "根的个数"
+            ],
+            "targetAndConstraints": "先明确“判断零点个数并处理不能显式求出的根。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先证明零点存在唯一，再用零点关系替换难处理的表达式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "漏写定义域",
+              "导数为零处直接断言极值",
+              "参数分类不互斥或不完备"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-derivative-parameter",
+          "title": "含参分类讨论",
+          "objective": "按临界值完整讨论含参函数的单调和极值结构。",
+          "aliases": [
+            "导数参数",
+            "分类讨论",
+            "含参函数",
+            "参数取值"
+          ],
+          "questionTypes": [
+            "解答"
+          ],
+          "method": "把导数因式和定义域中的临界位置排序，按顺序变化分区。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "导数参数",
+              "分类讨论",
+              "含参函数",
+              "参数取值"
+            ],
+            "targetAndConstraints": "先明确“按临界值完整讨论含参函数的单调和极值结构。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "把导数因式和定义域中的临界位置排序，按顺序变化分区。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "漏写定义域",
+              "导数为零处直接断言极值",
+              "参数分类不互斥或不完备"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-derivative-inequality",
+          "title": "不等式证明与最值放缩",
+          "objective": "通过构造函数、切线和单调性证明不等式。",
+          "aliases": [
+            "导数不等式",
+            "构造函数",
+            "切线放缩",
+            "同构"
+          ],
+          "questionTypes": [
+            "证明",
+            "解答"
+          ],
+          "method": "移项构造差函数，寻找等号点，再用单调或最值证明符号。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "导数不等式",
+              "构造函数",
+              "切线放缩",
+              "同构"
+            ],
+            "targetAndConstraints": "先明确“通过构造函数、切线和单调性证明不等式。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "移项构造差函数，寻找等号点，再用单调或最值证明符号。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "漏写定义域",
+              "导数为零处直接断言极值",
+              "参数分类不互斥或不完备"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-trigonometry",
+      "title": "三角函数与解三角形",
+      "phase": "结构与运算",
+      "summary": "把角、函数图像、恒等变换和三角形几何统一到同一结构中。",
+      "questionTypes": [
+        "选择",
+        "填空",
+        "三角解答",
+        "最值范围"
+      ],
+      "workflow": [
+        "统一角与函数形式",
+        "完成化简或建立三角形关系",
+        "结合角的范围检查多解和最值"
+      ],
+      "pitfalls": [
+        "诱导公式符号错误",
+        "忽略角的范围",
+        "正弦定理解边时漏解"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-trig-concept",
+          "title": "角、弧度与任意角三角函数",
+          "objective": "掌握单位圆定义、弧度制和三角函数符号。",
+          "aliases": [
+            "弧度制",
+            "任意角",
+            "单位圆",
+            "三角函数定义"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "把角放回单位圆，用坐标判断函数值与符号。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "弧度制",
+              "任意角",
+              "单位圆",
+              "三角函数定义"
+            ],
+            "targetAndConstraints": "先明确“掌握单位圆定义、弧度制和三角函数符号。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "把角放回单位圆，用坐标判断函数值与符号。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-trig-identity",
+          "title": "诱导公式与恒等变换",
+          "objective": "熟练运用和差角、倍角及降幂公式。",
+          "aliases": [
+            "诱导公式",
+            "恒等变换",
+            "和差角",
+            "二倍角",
+            "降幂"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先定目标形式，再决定拆角、升降幂或辅助角。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "诱导公式",
+              "恒等变换",
+              "和差角",
+              "二倍角",
+              "降幂"
+            ],
+            "targetAndConstraints": "先明确“熟练运用和差角、倍角及降幂公式。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先定目标形式，再决定拆角、升降幂或辅助角。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-trig-image",
+          "title": "图像、性质与参数 ωφ",
+          "objective": "研究三角函数的周期、单调、对称和图像变换。",
+          "aliases": [
+            "三角函数图像",
+            "周期",
+            "单调区间",
+            "对称轴",
+            "五点作图",
+            "ω",
+            "φ"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "先还原基本正弦曲线，再读取周期、相位和对称信息。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "三角函数图像",
+              "周期",
+              "单调区间",
+              "对称轴",
+              "五点作图",
+              "ω",
+              "φ"
+            ],
+            "targetAndConstraints": "先明确“研究三角函数的周期、单调、对称和图像变换。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先还原基本正弦曲线，再读取周期、相位和对称信息。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-trig-equation-range",
+          "title": "三角方程、最值与范围",
+          "objective": "利用统一角、换元和有界性解决三角方程及范围。",
+          "aliases": [
+            "三角方程",
+            "三角函数最值",
+            "三角函数范围",
+            "辅助角"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "化为单一三角函数后，结合角范围求解或取最值。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "三角方程",
+              "三角函数最值",
+              "三角函数范围",
+              "辅助角"
+            ],
+            "targetAndConstraints": "先明确“利用统一角、换元和有界性解决三角方程及范围。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "化为单一三角函数后，结合角范围求解或取最值。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sine-cosine-law",
+          "title": "正弦定理与余弦定理",
+          "objective": "按已知边角结构选择定理并完成解三角形。",
+          "aliases": [
+            "正弦定理",
+            "余弦定理",
+            "解三角形"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先判断已知类型，再选择能直接连通未知量的定理。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "正弦定理",
+              "余弦定理",
+              "解三角形"
+            ],
+            "targetAndConstraints": "先明确“按已知边角结构选择定理并完成解三角形。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先判断已知类型，再选择能直接连通未知量的定理。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-triangle-comprehensive",
+          "title": "三角形面积、范围与综合",
+          "objective": "综合边角、面积、周长和向量处理三角形问题。",
+          "aliases": [
+            "三角形面积",
+            "三角形最值",
+            "三角形范围",
+            "解三角形综合"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "用面积公式或余弦定理消元，再结合三角形边角限制求范围。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "三角形面积",
+              "三角形最值",
+              "三角形范围",
+              "解三角形综合"
+            ],
+            "targetAndConstraints": "先明确“综合边角、面积、周长和向量处理三角形问题。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "用面积公式或余弦定理消元，再结合三角形边角限制求范围。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "诱导公式符号错误",
+              "忽略角的范围",
+              "正弦定理解边时漏解"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-plane-vectors",
+      "title": "平面向量",
+      "phase": "结构与运算",
+      "summary": "用向量的线性与度量结构连接代数、三角和几何。",
+      "questionTypes": [
+        "选择",
+        "填空",
+        "向量综合"
+      ],
+      "workflow": [
+        "选择合适基底或坐标系",
+        "把几何关系翻译为向量关系",
+        "用线性运算或数量积求结论"
+      ],
+      "pitfalls": [
+        "基底不共面或不独立",
+        "向量与长度混用",
+        "夹角范围判断错误"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-vector-linear",
+          "title": "概念、线性运算与基底",
+          "objective": "理解向量、共线和基本定理并完成线性表示。",
+          "aliases": [
+            "向量概念",
+            "线性运算",
+            "平面向量基本定理",
+            "基底"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "选两个不共线向量作基底，比较对应系数。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "向量概念",
+              "线性运算",
+              "平面向量基本定理",
+              "基底"
+            ],
+            "targetAndConstraints": "先明确“理解向量、共线和基本定理并完成线性表示。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "选两个不共线向量作基底，比较对应系数。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "基底不共面或不独立",
+              "向量与长度混用",
+              "夹角范围判断错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-vector-coordinate",
+          "title": "坐标表示与共线",
+          "objective": "用坐标运算判断平行、分点和轨迹关系。",
+          "aliases": [
+            "向量坐标",
+            "共线向量",
+            "分点公式"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "建立坐标后把共线转化为行列式或比例关系。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "向量坐标",
+              "共线向量",
+              "分点公式"
+            ],
+            "targetAndConstraints": "先明确“用坐标运算判断平行、分点和轨迹关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "建立坐标后把共线转化为行列式或比例关系。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "基底不共面或不独立",
+              "向量与长度混用",
+              "夹角范围判断错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-vector-dot",
+          "title": "数量积、垂直与夹角",
+          "objective": "用数量积处理长度、垂直和夹角。",
+          "aliases": [
+            "向量数量积",
+            "向量夹角",
+            "向量垂直",
+            "向量模"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先列数量积，再结合模长和夹角范围判断。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "向量数量积",
+              "向量夹角",
+              "向量垂直",
+              "向量模"
+            ],
+            "targetAndConstraints": "先明确“用数量积处理长度、垂直和夹角。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先列数量积，再结合模长和夹角范围判断。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "基底不共面或不独立",
+              "向量与长度混用",
+              "夹角范围判断错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-vector-geometry",
+          "title": "几何关系与证明",
+          "objective": "用向量证明中点、共线、平行及面积关系。",
+          "aliases": [
+            "向量几何",
+            "向量证明",
+            "共线证明"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "把目标关系写成向量等式，沿已知点拆分并比较系数。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "向量几何",
+              "向量证明",
+              "共线证明"
+            ],
+            "targetAndConstraints": "先明确“用向量证明中点、共线、平行及面积关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "把目标关系写成向量等式，沿已知点拆分并比较系数。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "基底不共面或不独立",
+              "向量与长度混用",
+              "夹角范围判断错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-vector-trig",
+          "title": "向量与三角综合",
+          "objective": "在三角形中结合向量、数量积和解三角形。",
+          "aliases": [
+            "向量三角综合",
+            "向量最值",
+            "向量范围"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "在基底法与坐标法中择简，再把模和夹角条件转为三角关系。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "向量三角综合",
+              "向量最值",
+              "向量范围"
+            ],
+            "targetAndConstraints": "先明确“在三角形中结合向量、数量积和解三角形。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "在基底法与坐标法中择简，再把模和夹角条件转为三角关系。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "基底不共面或不独立",
+              "向量与长度混用",
+              "夹角范围判断错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-sequences",
+      "title": "数列",
+      "phase": "结构与运算",
+      "summary": "识别离散变化规律，形成递推、通项、求和、证明的完整链条。",
+      "questionTypes": [
+        "选择",
+        "填空",
+        "数列解答",
+        "证明"
+      ],
+      "workflow": [
+        "先判断数列结构",
+        "求通项或建立新数列",
+        "按结构选择求和并检查首项边界"
+      ],
+      "pitfalls": [
+        "递推下标错位",
+        "求和公式适用范围错误",
+        "裂项后漏写首尾项"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-sequence-recurrence",
+          "title": "概念、递推与通项",
+          "objective": "从递推关系、前 n 项和或结构关系求通项。",
+          "aliases": [
+            "数列递推",
+            "数列通项",
+            "an与Sn",
+            "递推公式"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先用 Sn−S(n−1) 或递推变形，再验证首项。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "数列递推",
+              "数列通项",
+              "an与Sn",
+              "递推公式"
+            ],
+            "targetAndConstraints": "先明确“从递推关系、前 n 项和或结构关系求通项。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先用 Sn−S(n−1) 或递推变形，再验证首项。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "递推下标错位",
+              "求和公式适用范围错误",
+              "裂项后漏写首尾项"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-arithmetic-geometric",
+          "title": "等差与等比数列",
+          "objective": "熟练使用通项、前 n 项和及性质。",
+          "aliases": [
+            "等差数列",
+            "等比数列",
+            "前n项和"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "用基本量法统一到首项、公差或公比。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "等差数列",
+              "等比数列",
+              "前n项和"
+            ],
+            "targetAndConstraints": "先明确“熟练使用通项、前 n 项和及性质。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "用基本量法统一到首项、公差或公比。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "递推下标错位",
+              "求和公式适用范围错误",
+              "裂项后漏写首尾项"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sequence-transformation",
+          "title": "构造新数列与特征结构",
+          "objective": "通过取倒数、取对数、配系数等方式转化递推。",
+          "aliases": [
+            "构造数列",
+            "递推变形",
+            "特征根",
+            "数列取倒数"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "观察递推中可保持的线性或乘法结构，构造等差或等比新数列。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "构造数列",
+              "递推变形",
+              "特征根",
+              "数列取倒数"
+            ],
+            "targetAndConstraints": "先明确“通过取倒数、取对数、配系数等方式转化递推。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "观察递推中可保持的线性或乘法结构，构造等差或等比新数列。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "递推下标错位",
+              "求和公式适用范围错误",
+              "裂项后漏写首尾项"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sequence-sum",
+          "title": "错位、裂项与分组求和",
+          "objective": "按通项结构选择错位相减、裂项相消或分组。",
+          "aliases": [
+            "错位相减",
+            "裂项相消",
+            "分组求和",
+            "数列求和"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "先识别乘积、分式或周期结构，再完整写出首尾项。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "错位相减",
+              "裂项相消",
+              "分组求和",
+              "数列求和"
+            ],
+            "targetAndConstraints": "先明确“按通项结构选择错位相减、裂项相消或分组。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先识别乘积、分式或周期结构，再完整写出首尾项。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "递推下标错位",
+              "求和公式适用范围错误",
+              "裂项后漏写首尾项"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sequence-proof",
+          "title": "单调、最值与不等式证明",
+          "objective": "研究数列的单调、有界、最值及相关证明。",
+          "aliases": [
+            "数列单调性",
+            "数列最值",
+            "数列不等式",
+            "数学归纳法"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答",
+            "证明"
+          ],
+          "method": "比较相邻项或构造差值，证明时明确归纳起点和递推步骤。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "数列单调性",
+              "数列最值",
+              "数列不等式",
+              "数学归纳法"
+            ],
+            "targetAndConstraints": "先明确“研究数列的单调、有界、最值及相关证明。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "比较相邻项或构造差值，证明时明确归纳起点和递推步骤。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "递推下标错位",
+              "求和公式适用范围错误",
+              "裂项后漏写首尾项"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-solid-geometry",
+      "title": "立体几何与空间向量",
+      "phase": "几何与随机",
+      "summary": "先建立空间位置关系，再用几何法或空间向量计算角与距离。",
+      "questionTypes": [
+        "选择",
+        "多选",
+        "填空",
+        "立体几何解答"
+      ],
+      "workflow": [
+        "识别空间对象和目标",
+        "选择传统几何或建系向量",
+        "写出证明链或角距离计算"
+      ],
+      "pitfalls": [
+        "把图形直观当作证明",
+        "建系后坐标不一致",
+        "二面角正负与范围错误"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-solid-basic",
+          "title": "空间点线面与位置关系",
+          "objective": "准确识别异面、相交、平行和垂直关系。",
+          "aliases": [
+            "空间点线面",
+            "异面直线",
+            "位置关系"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选"
+          ],
+          "method": "回到定义和判定定理，不依赖示意图外观。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "空间点线面",
+              "异面直线",
+              "位置关系"
+            ],
+            "targetAndConstraints": "先明确“准确识别异面、相交、平行和垂直关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "回到定义和判定定理，不依赖示意图外观。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-solid-parallel-perpendicular",
+          "title": "平行、垂直的判定与性质",
+          "objective": "完成线线、线面、面面平行或垂直证明。",
+          "aliases": [
+            "线面平行",
+            "面面平行",
+            "线面垂直",
+            "面面垂直"
+          ],
+          "questionTypes": [
+            "选择",
+            "解答",
+            "证明"
+          ],
+          "method": "从目标定理倒推所需条件，再在图中逐条找到并写出。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "线面平行",
+              "面面平行",
+              "线面垂直",
+              "面面垂直"
+            ],
+            "targetAndConstraints": "先明确“完成线线、线面、面面平行或垂直证明。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "从目标定理倒推所需条件，再在图中逐条找到并写出。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-solid-volume-section",
+          "title": "体积、表面积、截面与球",
+          "objective": "处理多面体、旋转体、截面和外接内切球。",
+          "aliases": [
+            "体积",
+            "表面积",
+            "截面",
+            "外接球",
+            "内切球"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先还原基本几何体，体积优先等积或分割，球问题找球心与半径。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "体积",
+              "表面积",
+              "截面",
+              "外接球",
+              "内切球"
+            ],
+            "targetAndConstraints": "先明确“处理多面体、旋转体、截面和外接内切球。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先还原基本几何体，体积优先等积或分割，球问题找球心与半径。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-space-vector",
+          "title": "空间向量与坐标建系",
+          "objective": "建立空间直角坐标系并表示直线、平面方向。",
+          "aliases": [
+            "空间向量",
+            "空间坐标系",
+            "法向量",
+            "方向向量"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "选择互相垂直且长度易得的轴，逐点确定坐标。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "空间向量",
+              "空间坐标系",
+              "法向量",
+              "方向向量"
+            ],
+            "targetAndConstraints": "先明确“建立空间直角坐标系并表示直线、平面方向。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "选择互相垂直且长度易得的轴，逐点确定坐标。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-space-angle",
+          "title": "空间角与二面角",
+          "objective": "计算异面直线角、线面角和二面角。",
+          "aliases": [
+            "异面直线角",
+            "线面角",
+            "二面角",
+            "空间角"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "用方向向量或法向量求余弦，再按题意还原锐角或二面角。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "异面直线角",
+              "线面角",
+              "二面角",
+              "空间角"
+            ],
+            "targetAndConstraints": "先明确“计算异面直线角、线面角和二面角。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "用方向向量或法向量求余弦，再按题意还原锐角或二面角。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-space-distance",
+          "title": "空间距离与动态最值",
+          "objective": "处理点面、线面距离及空间运动最值。",
+          "aliases": [
+            "点面距离",
+            "空间距离",
+            "立体几何最值",
+            "动态立体几何"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "用投影、体积或法向量表达距离，再在约束范围内求最值。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "点面距离",
+              "空间距离",
+              "立体几何最值",
+              "动态立体几何"
+            ],
+            "targetAndConstraints": "先明确“处理点面、线面距离及空间运动最值。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "用投影、体积或法向量表达距离，再在约束范围内求最值。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把图形直观当作证明",
+              "建系后坐标不一致",
+              "二面角正负与范围错误"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-analytic-geometry",
+      "title": "平面解析几何",
+      "phase": "几何与随机",
+      "summary": "用坐标和方程研究直线、圆、圆锥曲线及动态位置关系。",
+      "questionTypes": [
+        "选择",
+        "填空",
+        "解析几何解答"
+      ],
+      "workflow": [
+        "建立坐标与方程",
+        "联立并保留几何约束",
+        "用韦达、向量或斜率表达目标"
+      ],
+      "pitfalls": [
+        "联立后漏判判别式",
+        "斜率不存在时失分",
+        "计算结果未回到几何条件"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-line-circle",
+          "title": "直线、圆与位置关系",
+          "objective": "掌握直线方程、圆方程、距离和相交相切。",
+          "aliases": [
+            "直线与圆",
+            "直线方程",
+            "圆的方程",
+            "圆相切"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "根据已知选择方程形式，再用距离或联立判断位置关系。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "直线与圆",
+              "直线方程",
+              "圆的方程",
+              "圆相切"
+            ],
+            "targetAndConstraints": "先明确“掌握直线方程、圆方程、距离和相交相切。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "根据已知选择方程形式，再用距离或联立判断位置关系。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-conic-definition",
+          "title": "圆锥曲线定义、方程与性质",
+          "objective": "掌握椭圆、双曲线、抛物线的定义和基本量。",
+          "aliases": [
+            "椭圆",
+            "双曲线",
+            "抛物线",
+            "离心率",
+            "圆锥曲线定义"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "先由定义或标准方程定位焦点、顶点和离心率关系。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "椭圆",
+              "双曲线",
+              "抛物线",
+              "离心率",
+              "圆锥曲线定义"
+            ],
+            "targetAndConstraints": "先明确“掌握椭圆、双曲线、抛物线的定义和基本量。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先由定义或标准方程定位焦点、顶点和离心率关系。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-line-conic",
+          "title": "直线与圆锥曲线联立",
+          "objective": "规范处理交点、弦长和相交条件。",
+          "aliases": [
+            "直线与圆锥曲线",
+            "弦长",
+            "联立韦达",
+            "判别式"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "设直线后联立二次方程，先写判别式，再用韦达保留根。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "直线与圆锥曲线",
+              "弦长",
+              "联立韦达",
+              "判别式"
+            ],
+            "targetAndConstraints": "先明确“规范处理交点、弦长和相交条件。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "设直线后联立二次方程，先写判别式，再用韦达保留根。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-conic-chord",
+          "title": "弦、中点、切线与斜率关系",
+          "objective": "处理弦中点、切线、共线和角度关系。",
+          "aliases": [
+            "中点弦",
+            "圆锥曲线切线",
+            "斜率关系",
+            "点差法"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "根据是否需要交点坐标选择韦达、点差法或切线公式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "中点弦",
+              "圆锥曲线切线",
+              "斜率关系",
+              "点差法"
+            ],
+            "targetAndConstraints": "先明确“处理弦中点、切线、共线和角度关系。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "根据是否需要交点坐标选择韦达、点差法或切线公式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-conic-fixed",
+          "title": "定点、定值与定直线",
+          "objective": "证明动态对象经过定点或某量保持不变。",
+          "aliases": [
+            "圆锥曲线定点",
+            "定值",
+            "定直线"
+          ],
+          "questionTypes": [
+            "解答",
+            "证明"
+          ],
+          "method": "把动态参数集中到同一表达式，消参后寻找不变量。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "圆锥曲线定点",
+              "定值",
+              "定直线"
+            ],
+            "targetAndConstraints": "先明确“证明动态对象经过定点或某量保持不变。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "把动态参数集中到同一表达式，消参后寻找不变量。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-conic-range",
+          "title": "范围、最值与存在性",
+          "objective": "解决斜率、面积、距离等取值范围和存在问题。",
+          "aliases": [
+            "圆锥曲线范围",
+            "面积最值",
+            "存在性问题"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "先列几何量，再结合判别式、参数范围或基本不等式求界。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "圆锥曲线范围",
+              "面积最值",
+              "存在性问题"
+            ],
+            "targetAndConstraints": "先明确“解决斜率、面积、距离等取值范围和存在问题。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先列几何量，再结合判别式、参数范围或基本不等式求界。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-locus",
+          "title": "轨迹与新定义综合",
+          "objective": "通过直接法、定义法或参数法求动点轨迹。",
+          "aliases": [
+            "轨迹方程",
+            "动点轨迹",
+            "新定义解析几何"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "设动点坐标，翻译约束并消去参数，最后注明轨迹范围。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "轨迹方程",
+              "动点轨迹",
+              "新定义解析几何"
+            ],
+            "targetAndConstraints": "先明确“通过直接法、定义法或参数法求动点轨迹。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "设动点坐标，翻译约束并消去参数，最后注明轨迹范围。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "联立后漏判判别式",
+              "斜率不存在时失分",
+              "计算结果未回到几何条件"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-counting",
+      "title": "计数原理",
+      "phase": "几何与随机",
+      "summary": "在进入复杂概率前，先建立分类、分步、排列组合和二项式的计数底盘。",
+      "questionTypes": [
+        "选择",
+        "多选",
+        "填空"
+      ],
+      "workflow": [
+        "明确计数对象",
+        "判断分类还是分步",
+        "处理顺序、重复和限制条件"
+      ],
+      "pitfalls": [
+        "分类有重有漏",
+        "排列组合选择错误",
+        "相同元素重复计数"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-counting-principles",
+          "title": "分类与分步计数",
+          "objective": "建立互斥分类和连续分步的计数模型。",
+          "aliases": [
+            "分类计数",
+            "分步计数",
+            "计数原理"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先画决策树，终点相同走法相加、连续步骤相乘。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "分类计数",
+              "分步计数",
+              "计数原理"
+            ],
+            "targetAndConstraints": "先明确“建立互斥分类和连续分步的计数模型。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先画决策树，终点相同走法相加、连续步骤相乘。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "分类有重有漏",
+              "排列组合选择错误",
+              "相同元素重复计数"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-permutation-combination",
+          "title": "排列、组合与限制条件",
+          "objective": "处理相邻、不相邻、分组和分配问题。",
+          "aliases": [
+            "排列组合",
+            "捆绑法",
+            "插空法",
+            "分组分配"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先选后排，按限制选择捆绑、插空、隔板或间接计数。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "排列组合",
+              "捆绑法",
+              "插空法",
+              "分组分配"
+            ],
+            "targetAndConstraints": "先明确“处理相邻、不相邻、分组和分配问题。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先选后排，按限制选择捆绑、插空、隔板或间接计数。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "分类有重有漏",
+              "排列组合选择错误",
+              "相同元素重复计数"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-binomial",
+          "title": "二项式定理",
+          "objective": "求通项、特定项、系数和及最值。",
+          "aliases": [
+            "二项式定理",
+            "二项式通项",
+            "系数和"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "先写通项，再由指数或赋值条件定位项和系数。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "二项式定理",
+              "二项式通项",
+              "系数和"
+            ],
+            "targetAndConstraints": "先明确“求通项、特定项、系数和及最值。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先写通项，再由指数或赋值条件定位项和系数。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "分类有重有漏",
+              "排列组合选择错误",
+              "相同元素重复计数"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-probability-statistics",
+      "title": "概率与统计",
+      "phase": "几何与随机",
+      "summary": "从随机事件出发，连接概率模型、随机变量、统计估计与数据决策。",
+      "questionTypes": [
+        "选择",
+        "多选",
+        "填空",
+        "概率统计解答"
+      ],
+      "workflow": [
+        "识别样本空间和随机机制",
+        "选择概率或统计模型",
+        "解释数值结论的实际含义"
+      ],
+      "pitfalls": [
+        "把互斥当独立",
+        "条件概率分母错误",
+        "统计相关冒充因果"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-classical-probability",
+          "title": "随机事件与古典概率",
+          "objective": "列举等可能结果并正确构造事件。",
+          "aliases": [
+            "古典概型",
+            "随机事件",
+            "样本空间"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "先确定等可能基本事件，再用计数求有利结果比例。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "古典概型",
+              "随机事件",
+              "样本空间"
+            ],
+            "targetAndConstraints": "先明确“列举等可能结果并正确构造事件。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先确定等可能基本事件，再用计数求有利结果比例。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-conditional-probability",
+          "title": "条件概率、独立性与全概率",
+          "objective": "处理条件概率、独立事件和全概率分解。",
+          "aliases": [
+            "条件概率",
+            "相互独立",
+            "全概率公式",
+            "贝叶斯"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "解答"
+          ],
+          "method": "用树状图或事件分解明确条件，再代公式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "条件概率",
+              "相互独立",
+              "全概率公式",
+              "贝叶斯"
+            ],
+            "targetAndConstraints": "先明确“处理条件概率、独立事件和全概率分解。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "用树状图或事件分解明确条件，再代公式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-random-variable",
+          "title": "随机变量、分布列、期望与方差",
+          "objective": "建立离散随机变量分布并计算数字特征。",
+          "aliases": [
+            "随机变量",
+            "分布列",
+            "数学期望",
+            "方差"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "先列所有可能取值和概率，再检查概率和为 1。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "随机变量",
+              "分布列",
+              "数学期望",
+              "方差"
+            ],
+            "targetAndConstraints": "先明确“建立离散随机变量分布并计算数字特征。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先列所有可能取值和概率，再检查概率和为 1。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-common-distributions",
+          "title": "二项、超几何与正态分布",
+          "objective": "根据抽取和重复试验机制选择分布模型。",
+          "aliases": [
+            "二项分布",
+            "超几何分布",
+            "正态分布"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "解答"
+          ],
+          "method": "判断是否独立重复、有无放回及总体有限，再选模型。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "二项分布",
+              "超几何分布",
+              "正态分布"
+            ],
+            "targetAndConstraints": "先明确“根据抽取和重复试验机制选择分布模型。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "判断是否独立重复、有无放回及总体有限，再选模型。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sampling-estimation",
+          "title": "抽样、频率分布与估计",
+          "objective": "读懂样本数据并估计总体特征。",
+          "aliases": [
+            "抽样方法",
+            "频率分布直方图",
+            "样本均值",
+            "方差估计"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "先核对抽样方式和图表单位，再计算并说明估计对象。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "抽样方法",
+              "频率分布直方图",
+              "样本均值",
+              "方差估计"
+            ],
+            "targetAndConstraints": "先明确“读懂样本数据并估计总体特征。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先核对抽样方式和图表单位，再计算并说明估计对象。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-regression",
+          "title": "相关、回归与预测",
+          "objective": "计算或解释相关关系、回归模型和残差。",
+          "aliases": [
+            "相关系数",
+            "线性回归",
+            "回归方程",
+            "残差"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "解答"
+          ],
+          "method": "先判断相关方向和强度，再在样本范围内使用模型预测。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "相关系数",
+              "线性回归",
+              "回归方程",
+              "残差"
+            ],
+            "targetAndConstraints": "先明确“计算或解释相关关系、回归模型和残差。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "先判断相关方向和强度，再在样本范围内使用模型预测。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-independence-test",
+          "title": "列联表与独立性检验",
+          "objective": "用列联表证据判断分类变量是否相关。",
+          "aliases": [
+            "独立性检验",
+            "列联表",
+            "卡方"
+          ],
+          "questionTypes": [
+            "选择",
+            "解答"
+          ],
+          "method": "提出原假设、计算或读取统计量，再按临界值作有限结论。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "独立性检验",
+              "列联表",
+              "卡方"
+            ],
+            "targetAndConstraints": "先明确“用列联表证据判断分类变量是否相关。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "提出原假设、计算或读取统计量，再按临界值作有限结论。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "把互斥当独立",
+              "条件概率分母错误",
+              "统计相关冒充因果"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-complex",
+      "title": "复数",
+      "phase": "综合与表达",
+      "summary": "掌握复数的代数运算、几何意义以及与方程和轨迹的联系。",
+      "questionTypes": [
+        "选择",
+        "多选",
+        "填空"
+      ],
+      "workflow": [
+        "化为 a+bi 标准形式",
+        "分别处理实部和虚部",
+        "需要时转到复平面解释"
+      ],
+      "pitfalls": [
+        "混淆 i 的幂周期",
+        "分母未实数化",
+        "复数不能直接比较大小"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-complex-concept",
+          "title": "概念与四则运算",
+          "objective": "理解复数、实部虚部并熟练完成运算。",
+          "aliases": [
+            "复数运算",
+            "实部",
+            "虚部",
+            "i的幂"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "利用 i²=-1 化简，再整理成标准形式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "复数运算",
+              "实部",
+              "虚部",
+              "i的幂"
+            ],
+            "targetAndConstraints": "先明确“理解复数、实部虚部并熟练完成运算。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "利用 i²=-1 化简，再整理成标准形式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "混淆 i 的幂周期",
+              "分母未实数化",
+              "复数不能直接比较大小"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-complex-conjugate",
+          "title": "共轭、模与除法",
+          "objective": "用共轭复数处理模、乘积和除法。",
+          "aliases": [
+            "共轭复数",
+            "复数的模",
+            "复数除法"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "分子分母同乘分母共轭，并用 z·z̄=|z|²。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "共轭复数",
+              "复数的模",
+              "复数除法"
+            ],
+            "targetAndConstraints": "先明确“用共轭复数处理模、乘积和除法。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "分子分母同乘分母共轭，并用 z·z̄=|z|²。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "混淆 i 的幂周期",
+              "分母未实数化",
+              "复数不能直接比较大小"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-complex-plane",
+          "title": "复平面与几何意义",
+          "objective": "把复数对应为点或向量，解释距离和轨迹。",
+          "aliases": [
+            "复平面",
+            "复数几何意义",
+            "复数轨迹"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "填空"
+          ],
+          "method": "把实部虚部作为坐标，将模转化为距离。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "复平面",
+              "复数几何意义",
+              "复数轨迹"
+            ],
+            "targetAndConstraints": "先明确“把复数对应为点或向量，解释距离和轨迹。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "把实部虚部作为坐标，将模转化为距离。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "混淆 i 的幂周期",
+              "分母未实数化",
+              "复数不能直接比较大小"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-complex-equation",
+          "title": "复数方程与综合",
+          "objective": "通过实虚部相等解决复数方程和参数问题。",
+          "aliases": [
+            "复数方程",
+            "复数参数"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空"
+          ],
+          "method": "化为标准形式后令实部、虚部分别相等。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "复数方程",
+              "复数参数"
+            ],
+            "targetAndConstraints": "先明确“通过实虚部相等解决复数方程和参数问题。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "化为标准形式后令实部、虚部分别相等。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "混淆 i 的幂周期",
+              "分母未实数化",
+              "复数不能直接比较大小"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-math-modeling",
+      "title": "数学建模与综合应用",
+      "phase": "综合与表达",
+      "summary": "把真实情境翻译为函数、数列、几何或概率统计模型，并检验答案合理性。",
+      "questionTypes": [
+        "选择",
+        "多选",
+        "填空",
+        "应用解答",
+        "开放探究"
+      ],
+      "workflow": [
+        "提取变量、单位和约束",
+        "选择并求解合适模型",
+        "解释结果并检查边界与误差"
+      ],
+      "pitfalls": [
+        "只算式不解释变量",
+        "忽略单位和取整",
+        "模型结论超出适用范围"
+      ],
+      "knowledgePoints": [
+        {
+          "id": "g3-math-function-model",
+          "title": "函数、方程与不等式模型",
+          "objective": "用函数关系描述增长、成本、收益和优化。",
+          "aliases": [
+            "函数模型",
+            "增长模型",
+            "成本利润",
+            "优化模型"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "定义变量并列函数，在实际范围内求最值或解不等式。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "函数模型",
+              "增长模型",
+              "成本利润",
+              "优化模型"
+            ],
+            "targetAndConstraints": "先明确“用函数关系描述增长、成本、收益和优化。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "定义变量并列函数，在实际范围内求最值或解不等式。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "只算式不解释变量",
+              "忽略单位和取整",
+              "模型结论超出适用范围"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-sequence-model",
+          "title": "数列与递推模型",
+          "objective": "用离散时间和递推描述分期、增长或迭代过程。",
+          "aliases": [
+            "数列模型",
+            "递推模型",
+            "分期模型"
+          ],
+          "questionTypes": [
+            "填空",
+            "解答"
+          ],
+          "method": "明确第 n 期含义，建立递推或通项并解释初值。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "数列模型",
+              "递推模型",
+              "分期模型"
+            ],
+            "targetAndConstraints": "先明确“用离散时间和递推描述分期、增长或迭代过程。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "明确第 n 期含义，建立递推或通项并解释初值。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "只算式不解释变量",
+              "忽略单位和取整",
+              "模型结论超出适用范围"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-geometry-model",
+          "title": "几何测量与优化模型",
+          "objective": "用平面或空间几何完成测量、设计和最优化。",
+          "aliases": [
+            "几何建模",
+            "测量问题",
+            "空间优化"
+          ],
+          "questionTypes": [
+            "选择",
+            "填空",
+            "解答"
+          ],
+          "method": "画出可计算示意图，把实际约束转成长度、角度或体积。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "几何建模",
+              "测量问题",
+              "空间优化"
+            ],
+            "targetAndConstraints": "先明确“用平面或空间几何完成测量、设计和最优化。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "画出可计算示意图，把实际约束转成长度、角度或体积。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "只算式不解释变量",
+              "忽略单位和取整",
+              "模型结论超出适用范围"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-probability-decision",
+          "title": "概率统计与决策模型",
+          "objective": "用随机和样本证据比较方案或评估风险。",
+          "aliases": [
+            "概率模型",
+            "统计决策",
+            "风险评估"
+          ],
+          "questionTypes": [
+            "选择",
+            "多选",
+            "解答"
+          ],
+          "method": "明确决策指标，计算期望或估计量，并说明不确定性。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "概率模型",
+              "统计决策",
+              "风险评估"
+            ],
+            "targetAndConstraints": "先明确“用随机和样本证据比较方案或评估风险。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "明确决策指标，计算期望或估计量，并说明不确定性。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "只算式不解释变量",
+              "忽略单位和取整",
+              "模型结论超出适用范围"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        },
+        {
+          "id": "g3-math-cross-module",
+          "title": "跨模块与新定义问题",
+          "objective": "面对新定义或多模块题保持定义翻译和分步验证。",
+          "aliases": [
+            "新定义题",
+            "跨模块综合",
+            "创新题"
+          ],
+          "questionTypes": [
+            "多选",
+            "填空",
+            "解答"
+          ],
+          "method": "逐句翻译新定义，用小例子验证，再调用已有知识完成推理。",
+          "analysisTemplate": {
+            "recognitionSignals": [
+              "新定义题",
+              "跨模块综合",
+              "创新题"
+            ],
+            "targetAndConstraints": "先明确“面对新定义或多模块题保持定义翻译和分步验证。”中的目标量、定义域与隐含条件。",
+            "primaryMethod": "逐句翻译新定义，用小例子验证，再调用已有知识完成推理。",
+            "outputSteps": [
+              "翻译题面对象与条件",
+              "选择保持结构的表示或工具",
+              "逐步推导并标记关键条件",
+              "回代、验边界并按题意作答"
+            ],
+            "selfChecks": [
+              "定义域、端点与符号是否完整",
+              "特殊值或退化情形是否遗漏",
+              "结论是否回到原变量和原问题"
+            ],
+            "pitfalls": [
+              "只算式不解释变量",
+              "忽略单位和取整",
+              "模型结论超出适用范围"
+            ],
+            "boundary": "平台三 Agent 综合候选；不是教师原话、官方解法或正式推荐。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "level": "official_policy",
+      "url": "https://jyt.henan.gov.cn/2025/01-23/3116696.html",
+      "supports": "河南新高考全国统考科目制度"
+    },
+    {
+      "level": "official_2026_rule",
+      "url": "https://gaokao.haedu.cn/501/553/2026/0427/151635.html",
+      "supports": "2026河南考试制度及试题、参考答案、评分参考保密边界"
+    },
+    {
+      "level": "authoritative_local_media",
+      "url": "https://news.dahe.cn/2026/06-08/2095896.html",
+      "supports": "2026河南数学全国I卷、19题与试卷风格"
+    },
+    {
+      "level": "authoritative_exam_analysis_reprint",
+      "url": "https://news.sina.com.cn/s/2026-06-07/doc-iniaqtnn6293474.shtml",
+      "supports": "教育部教育考试院专家评析与试题结构特征"
+    },
+    {
+      "level": "official_public_scoring_process",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260623_1441388.html",
+      "supports": "等价解法和试评完善评分细则的公开事实"
+    }
+  ]
+}

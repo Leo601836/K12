@@ -1,0 +1,214 @@
+{
+  "as_of": "2026-07-22T15:59:00Z",
+  "policy": {
+    "evidence_requirement": "Only public title and/or description may support an explicit method name, numbered procedure, or structured framework; inferred steps from duration, popularity, or topic alone are insufficient.",
+    "topic_requirement": "The retained method must map accurately to the candidate subject, grade, major topic, and leaf topic.",
+    "high_gate": {
+      "minimum_view_count": 100000,
+      "minimum_favorite_count": 1500,
+      "operator": "and"
+    },
+    "fallback_decision": "quarantine",
+    "quarantine_band": null,
+    "raw_comments_used": false
+  },
+  "decisions": [
+    {
+      "native_content_id": "BV1kPCaYkEBz",
+      "decision": "quarantine",
+      "reason": "标题仅表示2024真题中的新题可还原为旧题，简介只有更新与讲义信息，不能仅凭公开文本支持候选记录中的五步迁移框架。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1CM4m1D7DE",
+      "decision": "quarantine",
+      "reason": "标题支持作文审题立意这一主题，但没有公开给出关键词—关系—校验等结构，简介也未补充方法框架。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1gM4m1o7V8",
+      "decision": "quarantine",
+      "reason": "标题只证明存在作文审题立意三步法，但候选记录写成五个步骤且对象—关系—主张的具体内容未由公开标题或简介支撑。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV17qAczZEZB",
+      "decision": "quarantine",
+      "reason": "标题说明审题立意与构思主题，但未公开呈现可复核的构思步骤或框架，简介仅为账号介绍。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1aXMwzPEQo",
+      "decision": "quarantine",
+      "reason": "标题只能证明是信息类文本逐题精讲，不能证明所提炼的设问—定位—比对框架；且播放53432低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1K1M2zmETF",
+      "decision": "quarantine",
+      "reason": "标题与简介只证明2025全国卷小说逐题精讲，未明确给出冲突—人物—叙事—主旨框架；且播放70543低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1EyMVzuExP",
+      "decision": "quarantine",
+      "reason": "标题只说明2025新高考一卷真题讲解，简介主要是教材购买与下载信息，不能支持分区限时—证据定位—错因复盘框架。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1jiWbzREZq",
+      "decision": "retain",
+      "reason": "标题和简介均明确给出七选五“三一致”方法并说明用于把候选缩成一选一，映射到七选五篇章结构正确；播放729198且收藏47848。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV16Y81zpECQ",
+      "decision": "quarantine",
+      "reason": "标题与简介只有完形填空高分技巧和提分表述，没有公开给出通读—语境—搭配—逻辑的结构。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1T6n1zLECr",
+      "decision": "quarantine",
+      "reason": "标题支持语法填空系统讲解这一主题，但未给出判空—析句—变形步骤，简介主要为讲义和应用下载信息。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1ztG86UEwj",
+      "decision": "retain",
+      "reason": "标题明确读后续写公式化方法，简介进一步明确“十句五定法”，映射到读后续写正确；播放370197且收藏27176。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1ZAQdBJErf",
+      "decision": "quarantine",
+      "reason": "标题与简介都只有“读后续写怎么做”，没有公开方法名称、步骤或结构，无法支持五步续写框架。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1uU5J6GEzK",
+      "decision": "quarantine",
+      "reason": "标题只列材料分析题技巧、题型思路和真题精讲，简介为空，不能证明设问—分层—概括—联系—表达框架。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1Ft421t7cY",
+      "decision": "quarantine",
+      "reason": "标题明确存在五步选择题方法且映射基本合理，但公开文本未展示五步内容；同时播放33052低于严格高质门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1NM4m1C7yG",
+      "decision": "quarantine",
+      "reason": "标题和简介支持回归教材及高频考点梳理，但视频覆盖《中外历史纲要（上）》，候选却窄映射为中国古代政治经济专题，主题映射不够准确。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1xKdUYbEya",
+      "decision": "quarantine",
+      "reason": "标题只证明存在四套历史小论文模板，候选记录却合并成一个选题—立论—证据—结论方法，具体步骤未由公开标题或简介支撑。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1LncJzeEY4",
+      "decision": "retain",
+      "reason": "标题与简介明确聚焦历史选择题“主客型设问”技巧，支持主体—客体判别框架且主题映射合理；播放265799且收藏15944。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1Tt42157qP",
+      "decision": "quarantine",
+      "reason": "标题和简介仅泛称地理大题思路或做题技巧，没有公开给出定位—尺度—过程—因果结构。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1StRgBjEY9",
+      "decision": "quarantine",
+      "reason": "标题只证明是产业专题冲刺课，简介仅列制作人员，不能支持产业链—区位—影响评价框架。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1u44HzbEwk",
+      "decision": "quarantine",
+      "reason": "标题与简介明确综合题三步法并补充河流补给四步法，主题映射正确，但播放17186和收藏764未达到严格高质门槛。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV13z421675s",
+      "decision": "quarantine",
+      "reason": "标题支持统计图读图技巧主题，但未公开呈现轴—单位—趋势—比较结构；同时播放16824和收藏808低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1GADYYmE5K",
+      "decision": "quarantine",
+      "reason": "标题只证明大气运动难点串讲，简介没有受热—气压—受力—风向方法框架；且播放38837和收藏925低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1MryXB3EN1",
+      "decision": "quarantine",
+      "reason": "标题支持中国特色社会主义主观题复习主题，简介只有倍速建议，不能支持范围—材料—原理—因果表达框架；且播放53916低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1iLZ3YyE2V",
+      "decision": "quarantine",
+      "reason": "标题明确覆盖经济传导题、图表题和评析题，主题映射正确，但未公开给出具体方法步骤，且播放44778低于严格门槛。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV13o9RB3EMb",
+      "decision": "quarantine",
+      "reason": "标题只证明逻辑篇包含选择题和大题，简介为空，不能支持命题—结构—规则—检验框架。",
+      "evidence_surface": "title",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1AFuGz5EP8",
+      "decision": "quarantine",
+      "reason": "标题和简介支持逻辑与思维24个重难点及配套讲义，但这是知识点结构，不足以支持概念—结构—规则—反例的方法框架。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1tFPMzFEUc",
+      "decision": "quarantine",
+      "reason": "标题和简介只说明推理难点突破及讲义领取，没有公开呈现前提—形式—规则—反例步骤。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    }
+  ],
+  "summary": {
+    "candidates": 27,
+    "retained": 3,
+    "quarantined": 24,
+    "by_band": {
+      "high": 3
+    }
+  }
+}

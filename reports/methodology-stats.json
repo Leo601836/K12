@@ -1,0 +1,583 @@
+{
+  "generated_at": "2026-07-24T16:18:58.518Z",
+  "scope": {
+    "matrix_version": "methodology-matrix-v1",
+    "window_from": "2023-07-22",
+    "window_to": "2026-07-24",
+    "initial_matrix_window_to": "2026-07-22",
+    "retention": "fixed_start_append_only",
+    "exhaustive_claim": false
+  },
+  "matrix": {
+    "subjects": 10,
+    "major_topics": 302,
+    "leaf_topics": 906,
+    "curated_major_topics": 27,
+    "curated_leaf_topics": 81,
+    "fallback_leaf_topics": 825,
+    "source_lanes": 3,
+    "intents": 3,
+    "applicable_query_cells": 8154
+  },
+  "pilot": {
+    "unique_public_links": 142,
+    "creators_with_public_names": 112,
+    "methods_extracted_as_candidates": 134,
+    "unique_primary_topic_leaves": 96,
+    "by_platform": {
+      "bilibili": 63,
+      "douyin": 9,
+      "web": 70
+    },
+    "by_subject": {
+      "biology": 12,
+      "chemistry": 19,
+      "chinese": 16,
+      "english": 22,
+      "geography": 8,
+      "history": 8,
+      "informatics": 7,
+      "math": 19,
+      "physics": 22,
+      "politics": 9
+    },
+    "by_publication_year": {
+      "2023": 5,
+      "2024": 49,
+      "2025": 57,
+      "2026": 31
+    },
+    "metrics": {
+      "known_value_view_total": 79858578,
+      "known_value_like_total": 1874534,
+      "known_value_favorite_total": 1943642,
+      "known_value_comment_total": 108376,
+      "known_value_share_total": 233073,
+      "known_value_coin_total": 663723,
+      "known_value_danmaku_total": 762989,
+      "completeness_by_platform": {
+        "bilibili": {
+          "records": 63,
+          "known_metric_values": 438,
+          "null_metric_values": 3
+        },
+        "douyin": {
+          "records": 9,
+          "known_metric_values": 0,
+          "null_metric_values": 63
+        },
+        "web": {
+          "records": 70,
+          "known_metric_values": 3,
+          "null_metric_values": 487
+        }
+      },
+      "note": "汇总只加总已知值；NULL 表示平台匿名页面未稳定提供，不能解释为 0。"
+    },
+    "raw_comments_stored": 0,
+    "transcripts_or_subtitles_stored": 0,
+    "copied_full_posts_stored": 0,
+    "downloaded_video_assets": 0
+  },
+  "screening": {
+    "version": "methodology-screening-v1",
+    "screened_total": 118,
+    "unscreened_total": 24,
+    "by_candidate_band": {
+      "medium": 31,
+      "high": 87
+    },
+    "by_source_authority": {
+      "platform_creator": 52,
+      "official_institution": 25,
+      "peer_reviewed_journal": 38,
+      "education_research_site": 3
+    },
+    "by_subject": {
+      "biology": 10,
+      "chemistry": 16,
+      "chinese": 14,
+      "english": 19,
+      "geography": 6,
+      "history": 6,
+      "informatics": 6,
+      "math": 14,
+      "physics": 20,
+      "politics": 7
+    },
+    "by_platform": {
+      "bilibili": 52,
+      "douyin": 0,
+      "web": 66
+    },
+    "changes_review_status": false
+  },
+  "review": {
+    "metadata_verified": 142,
+    "teaching_content_reviewed": 0,
+    "publishable_recommendations": 0,
+    "pending_review": 142,
+    "student_feedback_samples": 0
+  },
+  "user_priority": {
+    "policy_version": "user-priority-teacher-policy-v3",
+    "teacher_directives": 42,
+    "current_v2_subject_directives": 24,
+    "current_ten_year_subject_directives": 24,
+    "unique_supplied_names": 22,
+    "highest_priority": 42,
+    "by_subject": {
+      "biology": 8,
+      "chemistry": 10,
+      "chinese": 6,
+      "english": 4,
+      "geography": 3,
+      "history": 2,
+      "math": 4,
+      "physics": 4,
+      "politics": 1
+    },
+    "latest_identity_status": {
+      "resolved": 42
+    },
+    "identity_events": 66,
+    "content_targeting_events": 39,
+    "current_content_targeting_mappings": 38,
+    "integration_audit_quarantine": 4,
+    "known_quarantine_unique": 34,
+    "by_grade_stage": {
+      "all": 1,
+      "g1": 8,
+      "g2": 8,
+      "g3": 28,
+      "unknown": 2
+    },
+    "by_revision_round": {
+      "daily": 7,
+      "first_round": 9,
+      "second_round": 1,
+      "sprint": 2,
+      "unknown": 20
+    },
+    "by_content_role": {
+      "concept_explanation": 14,
+      "exam_strategy": 12,
+      "memorization": 1,
+      "method_strategy": 26,
+      "mistake_prevention": 4,
+      "problem_solving": 27,
+      "review_system": 26,
+      "study_planning": 23,
+      "writing_framework": 3
+    },
+    "by_detailed_label": {
+      "calculation": 1,
+      "challenge_training": 1,
+      "cloze": 1,
+      "concept_explanation": 2,
+      "cross_chapter_practice": 1,
+      "deliberate_practice": 6,
+      "diagnostic_review": 4,
+      "error_analysis": 1,
+      "exam_preparation": 2,
+      "exam_review": 2,
+      "exam_strategy": 1,
+      "first_round_course": 1,
+      "foundation_course": 1,
+      "full_paper_review": 1,
+      "genre_application": 1,
+      "genre_expository": 1,
+      "genre_narrative": 1,
+      "grammar_cloze": 3,
+      "high_frequency_topic": 1,
+      "integrated_answering": 1,
+      "knowledge_extension": 1,
+      "knowledge_overview": 1,
+      "knowledge_review": 2,
+      "learning_path": 5,
+      "method_atlas": 4,
+      "method_demo": 1,
+      "method_explanation": 2,
+      "method_framework": 2,
+      "methodology": 5,
+      "mock_question_drill": 1,
+      "modeling": 1,
+      "practice_course": 1,
+      "preview": 2,
+      "problem_solving": 10,
+      "revision_planning": 1,
+      "seven_choice": 1,
+      "sprint_review": 1,
+      "synchronous_course": 4,
+      "system_course": 8,
+      "systematic_course": 7,
+      "tiered_practice": 1,
+      "time_management": 1,
+      "topic_drill": 1,
+      "topic_review": 5,
+      "trend_analysis": 1,
+      "vocabulary_extension": 1,
+      "worked_examples": 6,
+      "writing_structure": 1
+    },
+    "candidate_tags": 38,
+    "automatic_approval": false,
+    "follower_identity_audit": {
+      "user_supplied_names": 22,
+      "unique_selected_accounts": 21,
+      "candidate_accounts_compared": 66,
+      "exact_public_follower_snapshots": 22,
+      "scope_changes": 0,
+      "identity_events_appended": 24,
+      "incompatible_higher_follower_candidates": [
+        {
+          "user_supplied_name": "清越",
+          "selected_uid": "1407319999",
+          "selected_followers": 1886783,
+          "excluded_uid": "334990508",
+          "excluded_followers": 3161102,
+          "reason": "粉丝更多但公开视频明确九上、九下、中考，主要为初中学段，与本任务高中范围冲突"
+        }
+      ],
+      "selection_policy": "highest_public_follower_count_among_subject_compatible_candidates",
+      "follower_count_is_quality_grade": false
+    }
+  },
+  "teacher_video_inventory": {
+    "window_start": "2016-07-24T00:00:00+08:00",
+    "window_end": "2026-07-24T23:59:59.999+08:00",
+    "supplied_teacher_names": 22,
+    "subject_directives": 24,
+    "unique_public_accounts": 21,
+    "inventory_events": 10961,
+    "unique_native_content_ids": 10942,
+    "duplicate_native_content_groups": 16,
+    "cross_account_association_events": 19,
+    "recency_priority_events": 6379,
+    "current_recency_snapshot_events": 6379,
+    "recency_history_events": 7509,
+    "current_recency_rank_mismatches": 0,
+    "acquisition_priority": "highest",
+    "grading_mode": "none",
+    "by_teacher": {
+      "安迎老师": 131,
+      "北大跳跳": 744,
+      "陈焕文": 38,
+      "定哥": 984,
+      "董腾": 204,
+      "高东辉": 796,
+      "黄夫人": 670,
+      "金晶": 205,
+      "李辉": 33,
+      "李林": 657,
+      "李政": 545,
+      "刘勖文老师": 451,
+      "清越": 321,
+      "石油": 537,
+      "万猛": 515,
+      "羊羊的地理教室": 817,
+      "一化 / 杰哥": 529,
+      "一数": 696,
+      "张鹏": 223,
+      "赵礼显": 642,
+      "free": 1223
+    },
+    "by_subject": {
+      "biology": 1600,
+      "chemistry": 2191,
+      "chinese": 779,
+      "english": 1256,
+      "geography": 1399,
+      "history": 1435,
+      "math": 1338,
+      "physics": 1414,
+      "politics": 451
+    },
+    "by_publication_year": {
+      "2017": 5,
+      "2018": 46,
+      "2019": 307,
+      "2020": 804,
+      "2021": 1034,
+      "2022": 1681,
+      "2023": 1397,
+      "2024": 2132,
+      "2025": 2136,
+      "2026": 1419
+    },
+    "by_grade_stage": {
+      "g1": 779,
+      "g2": 309,
+      "g3": 4904,
+      "unknown": 5232
+    },
+    "by_revision_round": {
+      "daily": 1334,
+      "first_round": 464,
+      "second_round": 18,
+      "sprint": 893,
+      "third_round": 14,
+      "unknown": 8298
+    },
+    "topic_mapped_rows": 4910,
+    "topic_unmapped_rows": 6051,
+    "complete_accounts": 12,
+    "incomplete_accounts": 9,
+    "pending_review": 10961,
+    "approved": 0,
+    "exhaustive_claim": false,
+    "exhaustive_boundary": "Covered only public videos enumerable from the resolved Bilibili account/list/search surfaces used in this run. Private, deleted, hidden, region-restricted, paid-only, deindexed, risk-control-blocked, and other-platform videos are not claimed as collected. Incremental probes remain non-exhaustive and append-only.",
+    "source_surface_count_audit": {
+      "account_reported_upload_total": 12118,
+      "uploads_examined": 11495,
+      "account_reported_vs_examined_gap": 623,
+      "cross_surface_additional_count_discrepancy": 222,
+      "cross_surface_details": [
+        {
+          "supplied_name": "定哥",
+          "resolved_display_name": "历史老师定哥",
+          "exact_author_search_vs_direct_archive_gap": 130
+        },
+        {
+          "supplied_name": "刘勖文老师",
+          "resolved_display_name": "刘勖雯政史地",
+          "exact_author_search_vs_direct_archive_gap": 92
+        }
+      ],
+      "known_surface_count_discrepancy_total": 845,
+      "examined_not_in_inventory_events": 601,
+      "exclusion_audit_status": "aggregate_only_row_level_ledger_pending",
+      "interpretation": "Count discrepancies may include non-high-school, deleted, hidden, restricted, deindexed, duplicate, or platform-statistics differences and are not a count of missing high-school videos.",
+      "incremental_runs": [
+        {
+          "source_generated_at": "2026-07-24T04:32:04.210853Z",
+          "supplied_teacher_names": [
+            "一化 / 杰哥"
+          ],
+          "inventory_events": 2,
+          "unique_native_content_ids": 2,
+          "public_metadata_classification": {
+            "high_school_teaching": 1,
+            "pending_classification": 1
+          },
+          "source_surface_count_audit": {
+            "account_reported_upload_total": 559,
+            "uploads_examined": 50,
+            "account_reported_vs_examined_gap": 509,
+            "within_window_uploads_examined": 50,
+            "exclusion_ledger_rows": 0,
+            "exclusion_audit_status": "current_probe_row_ledger_written_prior_aggregate_ledger_still_pending",
+            "exclusion_ledger_path": "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-observed-exclusions.jsonl",
+            "prior_account_inventory_rows": 527,
+            "observed_rows": 50,
+            "observed_rows_already_present": 48,
+            "delta_inventory_rows": 2,
+            "delta_native_content_ids": [
+              "BV1Ae9eBiEZr",
+              "BV1xngh6xEHx"
+            ],
+            "interpretation": "The delta contains only account-scope content IDs absent from the prior formal inventory. It does not erase or rewrite earlier observations."
+          },
+          "exhaustive_boundary": "This run records only new public account-scope items observed in the successful first page. Page 2 was blocked by HTTP 412; prior aggregate exclusions still lack a row-level ledger, so the account remains public_window_incomplete."
+        },
+        {
+          "source_generated_at": "2026-07-24T04:56:35.713255Z",
+          "supplied_teacher_names": [
+            "安迎老师",
+            "黄夫人",
+            "金晶"
+          ],
+          "inventory_events": 65,
+          "unique_native_content_ids": 65,
+          "public_metadata_classification": {
+            "high_school_teaching": 19,
+            "pending_classification": 46
+          },
+          "source_surface_count_audit": {
+            "account_reported_upload_total": 806,
+            "uploads_examined": 720,
+            "account_reported_vs_examined_gap": 86,
+            "within_window_uploads_examined": 720,
+            "exclusion_ledger_rows": 0,
+            "exclusion_audit_status": "current_probe_empty_row_ledger_preserved_prior_aggregate_ledger_still_pending",
+            "exclusion_ledger_path": "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh-remaining\\bilibili-observed-exclusions.jsonl",
+            "prior_inventory_rows": 10896,
+            "baseline_source_files": [
+              "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-inventory.jsonl",
+              "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24\\bilibili-inventory.jsonl"
+            ],
+            "observed_rows": 720,
+            "observed_rows_already_present": 655,
+            "delta_inventory_rows": 65,
+            "delta_native_content_ids": [
+              "BV1wb41147x6",
+              "BV1zh411o7RC",
+              "BV1D54y1m7Av",
+              "BV12V411z77z",
+              "BV1o541187By",
+              "BV1R64y1c7m2",
+              "BV1Jv411t7FD",
+              "BV1PA411W7f2",
+              "BV1iK4y1Q7mc",
+              "BV1A5411E7Q1",
+              "BV13i4y1N7RJ",
+              "BV11K411F7Db",
+              "BV1xw411f72y",
+              "BV1zU4y137Cx",
+              "BV1eL411H7Bo",
+              "BV14b4y1z7xg",
+              "BV1bA411A7PK",
+              "BV1UQ4y1k757",
+              "BV13Q4y167tQ",
+              "BV1Kg411F7R6",
+              "BV1BU4y1c7yd",
+              "BV1hq4y1576a",
+              "BV1QP4y187gY",
+              "BV1pQ4y1D7m2",
+              "BV1gr4y1S7Ay",
+              "BV1Pa411r789",
+              "BV1MB4y1i7t1",
+              "BV12t4y1t7US",
+              "BV1UT41137RY",
+              "BV1UN4y1g7ag",
+              "BV1434y1n7tT",
+              "BV1ha411p7iu",
+              "BV1DB4y1H7tm",
+              "BV1F94y197xT",
+              "BV1MG4y1v7zu",
+              "BV1NW4y1a7JC",
+              "BV17N4y1j7dF",
+              "BV1CG4y1Y7om",
+              "BV1iv4y1F77S",
+              "BV1sa411K7Yg",
+              "BV1MP411L7Z5",
+              "BV16g4y1n7Wd",
+              "BV1nh4y1E7C6",
+              "BV1Fe411S711",
+              "BV19C411z7ZT",
+              "BV1ZS411w7A6",
+              "BV1Gy411q7Qe",
+              "BV1y4421U7kt",
+              "BV13m42137VN",
+              "BV1Sy411i7eT",
+              "BV1rM4m1y7xx",
+              "BV1aE421w7fy",
+              "BV1zf421e7YV",
+              "BV1assZeuEXA",
+              "BV1qLsZeLEf5",
+              "BV1Bnx1e7E3B",
+              "BV1N84FeqEQG",
+              "BV1PM2FYhEG7",
+              "BV12W14Y3Evv",
+              "BV1y21xYiErG",
+              "BV1XbrYY4E35",
+              "BV1HNcuesEpx",
+              "BV1PFwPe7EuQ",
+              "BV1hkFaeeETd",
+              "BV13oa8zBE4n"
+            ],
+            "account_deltas": [
+              {
+                "teacher_scope_id": "methodology-teacher-video-scope-bilibili-23630128-20160724-20260724",
+                "supplied_names": [
+                  "黄夫人"
+                ],
+                "external_creator_id": "23630128",
+                "pagination_complete": true,
+                "gap_reason": null,
+                "prior_account_inventory_rows": 605,
+                "observed_rows": 670,
+                "observed_rows_already_present": 605,
+                "delta_inventory_rows": 65
+              },
+              {
+                "teacher_scope_id": "methodology-teacher-video-scope-bilibili-80398123-20160724-20260724",
+                "supplied_names": [
+                  "金晶"
+                ],
+                "external_creator_id": "80398123",
+                "pagination_complete": false,
+                "gap_reason": "page_1_failed:NetworkException:网络错误，状态码：412 - <!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"ble",
+                "prior_account_inventory_rows": 205,
+                "observed_rows": 0,
+                "observed_rows_already_present": 0,
+                "delta_inventory_rows": 0
+              },
+              {
+                "teacher_scope_id": "methodology-teacher-video-scope-bilibili-492547140-20160724-20260724",
+                "supplied_names": [
+                  "安迎老师"
+                ],
+                "external_creator_id": "492547140",
+                "pagination_complete": false,
+                "gap_reason": "page_2_failed:NetworkException:网络错误，状态码：412 - <!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"ble",
+                "prior_account_inventory_rows": 131,
+                "observed_rows": 50,
+                "observed_rows_already_present": 50,
+                "delta_inventory_rows": 0
+              }
+            ],
+            "interpretation": "The delta contains only account-scope content IDs absent from every supplied prior formal inventory. Zero-delta and blocked account observations remain in the collection-run audit. It does not erase or rewrite earlier observations."
+          },
+          "exhaustive_boundary": "This append-only delta records only new IDs from the public account surfaces reached in this run. Each account preserves its observed pagination status; blocked, hidden, private, deleted, restricted, deindexed, and other-platform content is not claimed as collected."
+        }
+      ]
+    },
+    "douyin_surface_audit": {
+      "user_supplied_names": 22,
+      "subject_directives": 24,
+      "candidate_or_identity_evidence_records": 31,
+      "verified_or_candidate_public_surfaces": 17,
+      "indirect_evidence_without_verified_author_page": 4,
+      "no_exact_public_author_found": 1,
+      "exact_public_follower_snapshots": 0,
+      "primary_accounts_selected_by_follower_count": 0,
+      "ten_year_pagination_enumerable": 0,
+      "videos_added_to_ten_year_inventory": 0,
+      "exhaustive_claim": false
+    }
+  },
+  "coverage": {
+    "query_execution_coverage": {
+      "executed_manual_pilot_cells": 111,
+      "applicable_cells": 8154,
+      "ratio": 0.013612950699043414
+    },
+    "reviewed_leaf_topic_coverage": {
+      "reviewed_leaf_topics": 0,
+      "leaf_topics": 906,
+      "ratio": 0
+    },
+    "status": "manual_depth_limited",
+    "gap": "B站账号范围清单仍有9个公开表面缺口；抖音22名均无稳定公开十年分页。生产级完整性承诺或产品投影需取得与用途匹配的获批 API 或书面授权。"
+  },
+  "database": {
+    "status": "loaded",
+    "topics": 1208,
+    "query_cells": 8154,
+    "content_items": 142,
+    "creators": 112,
+    "methods": 134,
+    "metric_snapshots": 142,
+    "quality_assessments": 166,
+    "content_check_events": 321,
+    "topic_link_review_events": 200,
+    "method_link_review_events": 150,
+    "ingestion_runs": 12,
+    "query_executions": 265,
+    "distinct_executed_query_cells": 111,
+    "pending_review": 142,
+    "approved": 0,
+    "douyin_metric_rows_with_any_non_null_value": 0,
+    "teacher_priority_events": 42,
+    "teacher_identity_events": 66,
+    "content_targeting_events": 39,
+    "priority_migration_status": "loaded",
+    "teacher_video_scope_events": 21,
+    "teacher_video_collection_runs": 25,
+    "teacher_video_inventory_events": 10961,
+    "topic_recency_priority_events": 7509,
+    "teacher_video_policy_violations": 0,
+    "teacher_video_inventory_migration_status": "loaded"
+  }
+}

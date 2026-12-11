@@ -1,0 +1,270 @@
+{
+  "generated_at": "2026-07-24T16:19:00.737Z",
+  "archive_window": [
+    2012,
+    2026
+  ],
+  "manifest_files": [
+    "competition.official.jsonl",
+    "gaokao.official.jsonl",
+    "gaokao.secondary-verified.jsonl",
+    "qiangji.official.jsonl"
+  ],
+  "records": 8667,
+  "counts": {
+    "competition": {
+      "total": 527,
+      "downloaded": 141,
+      "verified_link": 161,
+      "unavailable": 195,
+      "download_failed": 0,
+      "not_applicable": 30
+    },
+    "gaokao": {
+      "total": 2836,
+      "downloaded": 57,
+      "verified_link": 375,
+      "unavailable": 2397,
+      "download_failed": 0,
+      "not_applicable": 7
+    },
+    "qiangji": {
+      "total": 5304,
+      "downloaded": 30,
+      "verified_link": 1563,
+      "unavailable": 849,
+      "download_failed": 0,
+      "not_applicable": 2862
+    }
+  },
+  "downloaded_records": 228,
+  "downloaded_files": 223,
+  "downloaded_bytes": 594826336,
+  "unique_downloaded_content": 223,
+  "unique_downloaded_bytes": 594826336,
+  "duplicate_content_record_links": 5,
+  "competition_expectations": {
+    "file": "data/foundation/expectations/competition.jsonl",
+    "required_slots": 377,
+    "slots": 377,
+    "matched": 377,
+    "unresolved": 0,
+    "specification_errors": 0,
+    "matched_manifest_records": 395,
+    "by_semantic_type": {
+      "rules": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "syllabus": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "paper": {
+        "slots": 77,
+        "matched": 77,
+        "unresolved": 0
+      },
+      "answer": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "scoring_standard": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      }
+    },
+    "by_program": {
+      "cmo": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "cpho": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "ccho": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "cbo": {
+        "slots": 75,
+        "matched": 75,
+        "unresolved": 0
+      },
+      "noi": {
+        "slots": 77,
+        "matched": 77,
+        "unresolved": 0
+      }
+    },
+    "noi_2026_paper_stages": {
+      "winter_camp": "matched",
+      "NOI": "matched",
+      "NOIP": "matched"
+    },
+    "unresolved_slot_ids": []
+  },
+  "competition_page_groups": {
+    "material_groups": 10,
+    "page_assets": 98,
+    "complete_groups": 10,
+    "invalid_groups": 0
+  },
+  "qiangji_pre_program": {
+    "years": [
+      2012,
+      2019
+    ],
+    "institutions": 39,
+    "artifact_types": 9,
+    "records": 2808,
+    "expected_records": 2808
+  },
+  "paper_assignments": {
+    "records": 597,
+    "verified": 441,
+    "unresolved": 156,
+    "years": {
+      "2012": 31,
+      "2013": 31,
+      "2014": 31,
+      "2015": 31,
+      "2016": 31,
+      "2017": 31,
+      "2018": 31,
+      "2019": 31,
+      "2020": 31,
+      "2021": 31,
+      "2022": 31,
+      "2023": 31,
+      "2024": 31,
+      "2025": 31,
+      "2026": 31
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "competition.official.jsonl:169 内容状态=ocr_required",
+    "competition.official.jsonl:170 内容状态=ocr_required",
+    "competition.official.jsonl:171 内容状态=ocr_required",
+    "competition.official.jsonl:172 内容状态=ocr_required",
+    "competition.official.jsonl:173 内容状态=ocr_required",
+    "competition.official.jsonl:174 内容状态=ocr_required",
+    "competition.official.jsonl:175 内容状态=ocr_required",
+    "competition.official.jsonl:176 内容状态=ocr_required",
+    "competition.official.jsonl:177 内容状态=ocr_required",
+    "competition.official.jsonl:178 内容状态=ocr_required",
+    "competition.official.jsonl:179 内容状态=ocr_required",
+    "competition.official.jsonl:180 内容状态=ocr_required",
+    "competition.official.jsonl:181 内容状态=ocr_required",
+    "competition.official.jsonl:182 内容状态=ocr_required",
+    "competition.official.jsonl:183 内容状态=ocr_required",
+    "competition.official.jsonl:184 内容状态=ocr_required",
+    "competition.official.jsonl:185 内容状态=ocr_required",
+    "competition.official.jsonl:186 内容状态=ocr_required",
+    "competition.official.jsonl:187 内容状态=ocr_required",
+    "competition.official.jsonl:188 内容状态=ocr_required",
+    "competition.official.jsonl:189 内容状态=ocr_required",
+    "competition.official.jsonl:190 内容状态=ocr_required",
+    "competition.official.jsonl:191 内容状态=ocr_required",
+    "competition.official.jsonl:192 内容状态=ocr_required",
+    "competition.official.jsonl:193 内容状态=ocr_required",
+    "competition.official.jsonl:194 内容状态=ocr_required",
+    "competition.official.jsonl:195 内容状态=ocr_required",
+    "competition.official.jsonl:196 内容状态=ocr_required",
+    "competition.official.jsonl:197 内容状态=ocr_required",
+    "competition.official.jsonl:198 内容状态=ocr_required",
+    "competition.official.jsonl:199 内容状态=ocr_required",
+    "competition.official.jsonl:200 内容状态=ocr_required",
+    "competition.official.jsonl:201 内容状态=ocr_required",
+    "competition.official.jsonl:202 内容状态=ocr_required",
+    "competition.official.jsonl:203 内容状态=ocr_required",
+    "competition.official.jsonl:204 内容状态=ocr_required",
+    "competition.official.jsonl:205 内容状态=ocr_required",
+    "competition.official.jsonl:206 内容状态=ocr_required",
+    "competition.official.jsonl:207 内容状态=ocr_required",
+    "competition.official.jsonl:208 内容状态=ocr_required",
+    "competition.official.jsonl:209 内容状态=ocr_required",
+    "competition.official.jsonl:210 内容状态=ocr_required",
+    "competition.official.jsonl:211 内容状态=ocr_required",
+    "competition.official.jsonl:212 内容状态=ocr_required",
+    "competition.official.jsonl:213 内容状态=ocr_required",
+    "competition.official.jsonl:214 内容状态=ocr_required",
+    "competition.official.jsonl:215 内容状态=ocr_required",
+    "competition.official.jsonl:216 内容状态=ocr_required",
+    "competition.official.jsonl:217 内容状态=ocr_required",
+    "competition.official.jsonl:218 内容状态=ocr_required",
+    "competition.official.jsonl:219 内容状态=ocr_required",
+    "competition.official.jsonl:220 内容状态=ocr_required",
+    "competition.official.jsonl:221 内容状态=ocr_required",
+    "competition.official.jsonl:222 内容状态=ocr_required",
+    "competition.official.jsonl:223 内容状态=ocr_required",
+    "competition.official.jsonl:224 内容状态=ocr_required",
+    "competition.official.jsonl:225 内容状态=ocr_required",
+    "competition.official.jsonl:226 内容状态=ocr_required",
+    "competition.official.jsonl:227 内容状态=ocr_required",
+    "competition.official.jsonl:228 内容状态=ocr_required",
+    "competition.official.jsonl:229 内容状态=ocr_required",
+    "competition.official.jsonl:230 内容状态=ocr_required",
+    "competition.official.jsonl:231 内容状态=ocr_required",
+    "competition.official.jsonl:232 内容状态=ocr_required",
+    "competition.official.jsonl:233 内容状态=ocr_required",
+    "competition.official.jsonl:234 内容状态=ocr_required",
+    "competition.official.jsonl:235 内容状态=ocr_required",
+    "competition.official.jsonl:236 内容状态=ocr_required",
+    "competition.official.jsonl:237 内容状态=ocr_required",
+    "competition.official.jsonl:238 内容状态=ocr_required",
+    "competition.official.jsonl:239 内容状态=ocr_required",
+    "competition.official.jsonl:240 内容状态=ocr_required",
+    "competition.official.jsonl:241 内容状态=ocr_required",
+    "competition.official.jsonl:242 内容状态=ocr_required",
+    "competition.official.jsonl:243 内容状态=ocr_required",
+    "competition.official.jsonl:244 内容状态=ocr_required",
+    "competition.official.jsonl:245 内容状态=ocr_required",
+    "competition.official.jsonl:246 内容状态=ocr_required",
+    "competition.official.jsonl:247 内容状态=ocr_required",
+    "competition.official.jsonl:248 内容状态=ocr_required",
+    "competition.official.jsonl:249 内容状态=ocr_required",
+    "competition.official.jsonl:250 内容状态=ocr_required",
+    "competition.official.jsonl:251 内容状态=ocr_required",
+    "competition.official.jsonl:252 内容状态=ocr_required",
+    "competition.official.jsonl:253 内容状态=ocr_required",
+    "competition.official.jsonl:254 内容状态=ocr_required",
+    "competition.official.jsonl:255 内容状态=ocr_required",
+    "competition.official.jsonl:256 内容状态=ocr_required",
+    "competition.official.jsonl:257 内容状态=ocr_required",
+    "competition.official.jsonl:258 内容状态=ocr_required",
+    "competition.official.jsonl:259 内容状态=ocr_required",
+    "competition.official.jsonl:260 内容状态=ocr_required",
+    "competition.official.jsonl:261 内容状态=ocr_required",
+    "competition.official.jsonl:262 内容状态=ocr_required",
+    "competition.official.jsonl:263 内容状态=ocr_required",
+    "competition.official.jsonl:264 内容状态=ocr_required",
+    "competition.official.jsonl:265 内容状态=ocr_required",
+    "competition.official.jsonl:266 内容状态=ocr_required",
+    "gaokao.official.jsonl:25 内容状态=ocr_required",
+    "gaokao.official.jsonl:26 内容状态=ocr_required",
+    "gaokao.official.jsonl:27 内容状态=ocr_required",
+    "gaokao.official.jsonl:28 内容状态=ocr_required",
+    "gaokao.official.jsonl:29 内容状态=ocr_required",
+    "gaokao.official.jsonl:30 内容状态=ocr_required",
+    "gaokao.official.jsonl:31 内容状态=ocr_required",
+    "gaokao.official.jsonl:32 内容状态=ocr_required",
+    "gaokao.official.jsonl:45 内容状态=ocr_required",
+    "gaokao.official.jsonl:46 内容状态=ocr_required",
+    "gaokao.official.jsonl:47 内容状态=ocr_required",
+    "gaokao.official.jsonl:48 内容状态=ocr_required",
+    "gaokao.official.jsonl:49 内容状态=ocr_required",
+    "gaokao.official.jsonl:50 内容状态=ocr_required",
+    "gaokao.official.jsonl:51 内容状态=ocr_required",
+    "gaokao.official.jsonl:52 内容状态=ocr_required"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "henan-gaokao-exam-context-v2",
+  "updated_at": "2026-08-09T00:00:00+08:00",
+  "current_context": {
+    "region_code": "CN-41",
+    "region_name": "河南",
+    "exam_year": 2026,
+    "track": "gaokao",
+    "subject": "mathematics",
+    "exam_category": "national_unified_exam",
+    "paper_family": "national_paper_i",
+    "paper_display_name": "全国一卷",
+    "commissioning_authority": "教育部教育考试院",
+    "verification_status": "verified_multi_source",
+    "applicability": "河南省2026年普通高考数学",
+    "sources": [
+      {
+        "publisher": "河南省教育厅（新华网河南频道转述）",
+        "title": "2026年高考6月7日开考 河南实行3+1+2模式",
+        "url": "http://www.ha.xinhuanet.com/20260428/a2017cc7c0e64ef483ac279ea484bcf1/c.html",
+        "supports": "2026年河南继续实行3+1+2，数学属于全国统考科目"
+      },
+      {
+        "publisher": "大河网",
+        "title": "名师解读河南高考数学：坚守反刷题初心 整体难度有提升",
+        "url": "https://4g.dahe.cn/news/202606082095896",
+        "supports": "河南2026年高考数学试卷为全国I卷，并给出19题结构与命题特点评析"
+      }
+    ],
+    "evidence_boundary": "全国统考制度由教育部门信息支持；具体全国I卷名称由河南本地权威媒体当年试卷评析支持，不标记为官方评分细则。"
+  },
+  "history": [
+    {
+      "region_code": "CN-41",
+      "region_name": "河南",
+      "exam_year": 2025,
+      "track": "gaokao",
+      "subject": "mathematics",
+      "exam_category": "national_unified_exam",
+      "paper_family": "national_paper_i",
+      "paper_display_name": "全国一卷",
+      "commissioning_authority": "教育部教育考试院",
+      "verification_status": "verified_official_source",
+      "sources": [
+        {
+          "publisher": "河南省教育厅",
+          "title": "河南省2025年普通高校招生考试和录取工作实施方案解读",
+          "url": "https://jyt.henan.gov.cn/2025/01-23/3116696.html",
+          "supports": "数学属于教育部统一命题的全国统考科目"
+        },
+        {
+          "publisher": "河南省教育考试院（大河网发布）",
+          "title": "河南省2025年高考数学试卷评析",
+          "url": "https://news.dahe.cn/2025/06-07/1944585.html",
+          "supports": "2025年河南省高考数学采用全国一卷"
+        }
+      ]
+    }
+  ],
+  "non_inference_rule": "卷型必须逐年核验；不得把河南选择性考试自主命题误写为数学自主命题。"
+}

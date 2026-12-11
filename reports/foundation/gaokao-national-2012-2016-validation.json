@@ -1,0 +1,416 @@
+{
+  "scope": "全国高考2012-2016扩期中的可取得官方实体",
+  "validated_files": 30,
+  "pdf_files": 14,
+  "jpeg_files": 16,
+  "total_bytes": 30392396,
+  "errors": [],
+  "records": [
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2014/official_analysis/chinese.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1220470,
+      "sha256": "4bec24b61db75122032d08d3a12888f2210034dd2a3786349ff7379c47117c54",
+      "page_count": 4,
+      "page_text_chars": [
+        1130,
+        1680,
+        1211,
+        830
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2014/gaokao-cn-2014-official_analysis-chinese.txt",
+      "extracted_text_chars": 4918,
+      "extracted_text_sha256": "3fa01e3dfc8930ad5bce29e7f75fde55a4921067a53d20af31d8a2fa1612d7af",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2014/official_analysis/humanities_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1385193,
+      "sha256": "0a9c6ae1ffd8c4de15a86bfa38cbeb4e85c30147851eb342fa160fdf2b309d6b",
+      "page_count": 7,
+      "page_text_chars": [
+        1170,
+        1459,
+        1457,
+        1499,
+        1314,
+        1379,
+        2075
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2014/gaokao-cn-2014-official_analysis-humanities_comprehensive.txt",
+      "extracted_text_chars": 10471,
+      "extracted_text_sha256": "ef34f0cb475d99273e8d86fd6358dd73eb4542b06a4db8e55f2e21a4c95648df",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2014/official_analysis/mathematics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1145582,
+      "sha256": "5708c367b8c862c1458a54c60f6977bfa6fb699ddfec8d66c3ea4bbf9d1e623a",
+      "page_count": 4,
+      "page_text_chars": [
+        1199,
+        1663,
+        2180,
+        2114
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2014/gaokao-cn-2014-official_analysis-mathematics.txt",
+      "extracted_text_chars": 7223,
+      "extracted_text_sha256": "367059889ee4c4a82b45f6fc8bf101ff990853be2057ca199be1e8a53baea43a",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2014/official_analysis/science_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1586197,
+      "sha256": "8ff4849dedd3d372c6cbf3c42d5d94372ac9c36bc9994ead5c12689d3e179349",
+      "page_count": 8,
+      "page_text_chars": [
+        1211,
+        1656,
+        1437,
+        1449,
+        1564,
+        1185,
+        892,
+        2075
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2014/gaokao-cn-2014-official_analysis-science_comprehensive.txt",
+      "extracted_text_chars": 11604,
+      "extracted_text_sha256": "c0e106a0ae2377ab38b04ea0763008a862ca2cd88eb03d1f0c36923c8438f9c0",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/official_analysis/chinese.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1423773,
+      "sha256": "ec371df927ff184829347aa8238fcea7695113f5fc3f26cb79cebaac41d614c0",
+      "page_count": 8,
+      "page_text_chars": [
+        1161,
+        1645,
+        1700,
+        1715,
+        1644,
+        1604,
+        1695,
+        1074
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2015/gaokao-cn-2015-official_analysis-chinese.txt",
+      "extracted_text_chars": 12373,
+      "extracted_text_sha256": "f22ff7c3a24f8f8695e6a0e0c379f6192591c04a75d06c05d9121b64b478968d",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/official_analysis/english.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1027295,
+      "sha256": "12efe60e5e556613a6fbaed6459eea4ad02459a95c87f468f7699f08e429ad3c",
+      "page_count": 3,
+      "page_text_chars": [
+        1168,
+        1640,
+        1666
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2015/gaokao-cn-2015-official_analysis-english.txt",
+      "extracted_text_chars": 4524,
+      "extracted_text_sha256": "5f5ee23861029b1670a92f753d6c6d0ab907ac2125ac1bd875902e2138c7f985",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/official_analysis/humanities_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1548457,
+      "sha256": "65f694ed7a73854d4b72663ad047c776702acac3d4e4581c1266074d83fe66e7",
+      "page_count": 8,
+      "page_text_chars": [
+        1112,
+        1661,
+        1632,
+        1337,
+        1435,
+        1074,
+        1406,
+        2096
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2015/gaokao-cn-2015-official_analysis-humanities_comprehensive.txt",
+      "extracted_text_chars": 11888,
+      "extracted_text_sha256": "b5c2c474056fa3f6cee71c23ce0d99003b72a31f6164cec55c6642d2e9618f51",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/official_analysis/mathematics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1480041,
+      "sha256": "06418413aaa1d44cb7b00f9238a1f0bea8226b17924b6d7e3fa1d18c0e398bf3",
+      "page_count": 5,
+      "page_text_chars": [
+        1148,
+        1078,
+        1461,
+        1177,
+        1640
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2015/gaokao-cn-2015-official_analysis-mathematics.txt",
+      "extracted_text_chars": 6588,
+      "extracted_text_sha256": "d1fc1726b0165f33d5d6d118e452526c384d126af7aa9f7f21be2b2bb224fa5e",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/official_analysis/science_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1622631,
+      "sha256": "74c766c53f038ef7889a35e7513c4c5d877080496aefeebbbdd4eaa60d5e5f58",
+      "page_count": 8,
+      "page_text_chars": [
+        1261,
+        1265,
+        1215,
+        1451,
+        1335,
+        1461,
+        1094,
+        1692
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2015/gaokao-cn-2015-official_analysis-science_comprehensive.txt",
+      "extracted_text_chars": 10909,
+      "extracted_text_sha256": "a1c759fe238feb01dc3597ec06d70026587b4970877b496131a86c0693b9a7d6",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/official_analysis/chinese.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1207965,
+      "sha256": "3f4b819ce74379b9fc6590d0ea07de1642197d31c30d618472e6a750780ad9ee",
+      "page_count": 4,
+      "page_text_chars": [
+        1225,
+        1701,
+        1427,
+        1556
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2016/gaokao-cn-2016-official_analysis-chinese.txt",
+      "extracted_text_chars": 5976,
+      "extracted_text_sha256": "e11c8d17b0d4733a33fc2cb8df8c84d3814247c9a56755d36f2355bbfc8c96a0",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/official_analysis/english.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1182212,
+      "sha256": "ccdc193d497bc2c670e8de5187349f444b946a35769706ce794075713ee9a868",
+      "page_count": 4,
+      "page_text_chars": [
+        1236,
+        1620,
+        1652,
+        1827
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2016/gaokao-cn-2016-official_analysis-english.txt",
+      "extracted_text_chars": 6402,
+      "extracted_text_sha256": "4767f53e23f53d84281e48d2a7a8b7067142d41f0d85a515631943c7d3ce6ab5",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/official_analysis/humanities_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1234062,
+      "sha256": "b1385e1eeb2b87190d52adfb587c961ce552019c176257da04cc20e03991257f",
+      "page_count": 6,
+      "page_text_chars": [
+        1191,
+        1724,
+        1590,
+        1713,
+        1695,
+        1757
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2016/gaokao-cn-2016-official_analysis-humanities_comprehensive.txt",
+      "extracted_text_chars": 9771,
+      "extracted_text_sha256": "e13c136750d6e89819eb40eab1d65644ceb2d4c78733b089da98b0958ef42e30",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/official_analysis/mathematics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1271960,
+      "sha256": "9f6177d065fb3b266650446b8d4c3b796041599b4d37aa515960bf227f90f1e4",
+      "page_count": 5,
+      "page_text_chars": [
+        1139,
+        1343,
+        1786,
+        1778,
+        2303
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2016/gaokao-cn-2016-official_analysis-mathematics.txt",
+      "extracted_text_chars": 8433,
+      "extracted_text_sha256": "366230d361432ce6d497e0d2b1f39a561d07f65f5f2fca095061a0e58a1c7a06",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/official_analysis/science_comprehensive.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 1232761,
+      "sha256": "b609009393548c36872941be6fc696656d873761e41da67173a28fa6c4e59658",
+      "page_count": 6,
+      "page_text_chars": [
+        1202,
+        1650,
+        1615,
+        1575,
+        1647,
+        1689
+      ],
+      "extracted_text_path": "data/foundation/extracted/gaokao/2016/gaokao-cn-2016-official_analysis-science_comprehensive.txt",
+      "extracted_text_chars": 9479,
+      "extracted_text_sha256": "2246d85ae4fb291b1441782edc992f3c07914fb98caa4552686da2269e543bc0",
+      "validation_status": "signature_pages_text_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/humanities/page-001.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 1177432,
+      "sha256": "78006483ba4ba8956f421f095fbe6329f6874b79c06d13c511ed485849085fae",
+      "width": 1668,
+      "height": 2435,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/humanities/page-002.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 671736,
+      "sha256": "8ff94c529d37c8bd27908e2ff5159ac7a37b4d8db658e4f8c030a0d2fb0356d6",
+      "width": 1556,
+      "height": 2321,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/humanities/page-003.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 725982,
+      "sha256": "4f6227b903d151312dc42297ba0945d923ae15fbe57bd6b7ec244d9e32fe599b",
+      "width": 1481,
+      "height": 2315,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/humanities/page-004.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 557286,
+      "sha256": "143dd8b72809c64baecc1209a5a2cf138c3c38ae3965082070a41e749faecefc",
+      "width": 1541,
+      "height": 2325,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/science/page-001.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 1253063,
+      "sha256": "2b9f6c85cc9b6b82fa53edca084154f0fed0d2db314c426a75e388946e3e9968",
+      "width": 1695,
+      "height": 2421,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/science/page-002.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 550056,
+      "sha256": "0c0e1eea97ada41464ca12089e110272fe1b8537ebdd47655cee5e6403be5357",
+      "width": 1552,
+      "height": 2392,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/science/page-003.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 846412,
+      "sha256": "e0e9ce95a6081a150cf2ee0e3c5565c8b897e566d02ea86e2b6727ba2cda9bd5",
+      "width": 1530,
+      "height": 2397,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2015/annual_syllabus/science/page-004.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 523309,
+      "sha256": "55f66812777fa65e71d6bdffb3951c1c31a4e1e997f7c06367f4c2882ac8fcdc",
+      "width": 1548,
+      "height": 2384,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/humanities/page-001.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 1209372,
+      "sha256": "663c4d76a59c87d779d59ca55b983aceb2db13db74484d49efa0681bf4e49444",
+      "width": 1659,
+      "height": 2409,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/humanities/page-002.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 642284,
+      "sha256": "c5ef0ad2ffd1138cf1031b9a1e78c325288accc2a839f352b688620d5db55602",
+      "width": 1569,
+      "height": 2369,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/humanities/page-003.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 734910,
+      "sha256": "5ec464d4a70b8326e39d26cf933d88ab5a5fd317ba9811deeab991c9771749d7",
+      "width": 1553,
+      "height": 2409,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/humanities/page-004.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 114447,
+      "sha256": "27fad4462e8b72db00a678a2f224c8b54188c500f655fca48d415c476265ed52",
+      "width": 1499,
+      "height": 2267,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/science/page-001.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 1152021,
+      "sha256": "9c64dd7cce4fe6454bc760ea1234706d0131a1eaa889a8849ffed41fb530f43f",
+      "width": 1680,
+      "height": 2441,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/science/page-002.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 609948,
+      "sha256": "652ab417df92ce1c51447a7e086123095c4ebd31292d0d8cda9317a89c9f3959",
+      "width": 1529,
+      "height": 2381,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/science/page-003.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 720618,
+      "sha256": "e971d8acdbdff8aeeabb7221ceb3afffd612abd93bf37f8db8981ff03517f646",
+      "width": 1501,
+      "height": 2401,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    },
+    {
+      "local_path": "data/foundation/raw/gaokao/national/2016/annual_syllabus/science/page-004.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 334921,
+      "sha256": "59a9b2cd931e01842fced9b932cd9fddc9cb76d66215ea0267045dbd1625b385",
+      "width": 1529,
+      "height": 2377,
+      "validation_status": "jpeg_decode_dimensions_and_sha_verified"
+    }
+  ]
+}

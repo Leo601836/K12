@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "g1-math-candidate-flow-audit-v1",
+  "observedAt": "2026-08-28T12:53:07.800Z",
+  "gate": "READY_FOR_CANDIDATE_DEMO",
+  "scope": "g1 / gaokao / math / nationwide-safe-fallback / 2026 candidate preview",
+  "checks": [
+    {
+      "id": "official_scope_candidate_package",
+      "passed": true,
+      "note": "5 主题、14 单元齐全，并保持待学术审核、非正式课程、非掌握结论。"
+    },
+    {
+      "id": "candidate_content_complete",
+      "passed": true,
+      "note": "每个节点都有候选目标、方法、原创例题与三层练习；全部不可直接发布。"
+    },
+    {
+      "id": "database_and_tenant_boundary",
+      "passed": true,
+      "note": "0062 与 Drizzle schema 覆盖盘点、节点进度、循环、题目快照、提交、Agent 和缺口队列。"
+    },
+    {
+      "id": "path_agent_and_adaptive_threshold",
+      "passed": true,
+      "note": "候选路径 Agent 使用 75%–88% 自适应范围、服务端快照判题和候选高三桥接。"
+    },
+    {
+      "id": "api_complete_and_session_scoped",
+      "passed": true,
+      "note": "GET/四动作 POST、会话所有权、逐轮学习包及客户端判分字段拒绝均已接入。"
+    },
+    {
+      "id": "learning_round_packages_are_replayable",
+      "passed": true,
+      "note": "高一轮次进入真实学习档案；旧轮可点开，提交前隐藏答案，提交后回看题目、作答、判定、解析与补讲。"
+    },
+    {
+      "id": "unsubmitted_answers_not_exposed",
+      "passed": true,
+      "note": "未提交题目 DTO 经服务端清洗；答案和解析只在提交结果中返回。"
+    },
+    {
+      "id": "student_ui_complete_and_fail_closed",
+      "passed": true,
+      "note": "同页知识图、详情、盘点、双路径、测验反馈和窄屏布局已接入；失败时只显示安全空态。"
+    },
+    {
+      "id": "contract_tests_present",
+      "passed": true,
+      "note": "内容、API/数据库、学生端与学习档案均有独立合同测试文件。"
+    }
+  ],
+  "failedCount": 0,
+  "candidateBoundary": {
+    "academicReviewStatus": "pending_academic_review",
+    "productEligible": false,
+    "formalCourse": false,
+    "formalMastery": false,
+    "publicLaunchAccepted": false,
+    "regionalFormalScoringEnabled": false
+  },
+  "files": {
+    "routeData": "data/knowledge-graph/generated/g1-math-candidate-route-v1.pending.json",
+    "migration": "apps/web/drizzle/0062_g1_math_candidate_path.sql",
+    "schema": "apps/web/db/schema.ts",
+    "agent": "apps/web/lib/g1-math-path-agent.ts",
+    "api": "apps/web/app/api/g1-math/path/route.ts",
+    "learningRecordsApi": "apps/web/app/api/learning-records/route.ts",
+    "product": "apps/web/public/product/index.html",
+    "productCore": "apps/web/public/product/product-learning-core.js",
+    "productCss": "apps/web/public/product/product-learning.css",
+    "contentTest": "apps/web/tests/g1-math-candidate-route-contract.test.mjs",
+    "apiTest": "apps/web/tests/g1-math-path-contract.test.mjs",
+    "uiTest": "apps/web/tests/g1-math-product-ui-contract.test.mjs",
+    "learningRecordsTest": "apps/web/tests/learning-records-g1-contract.test.mjs"
+  }
+}

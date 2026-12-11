@@ -1,0 +1,76 @@
+{
+  "inputVersion": "methodology-agent-pipeline-input-v2",
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "subject": "math",
+    "coverageBoundary": "one_node_canary_not_all_g3_math"
+  },
+  "knowledgeGraphReleaseId": "kg-release-g3-gaokao-math-v1",
+  "knowledgeNode": {
+    "id": "g3-math-sequences",
+    "title": "数列"
+  },
+  "evidencePacketFile": "data/methodology/evidence/2026-07-27/g3-math-sequences-public-evidence.json",
+  "teachers": [
+    {
+      "teacher": {
+        "suppliedName": "赵礼显",
+        "resolvedDisplayName": "赵礼显老师"
+      },
+      "inventoryEvents": [
+        {
+          "id": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+          "subjects": ["math"],
+          "track": "gaokao",
+          "priorityLevel": "highest",
+          "recommendationStatus": "pending_review",
+          "nativeContentId": "BV1JmYKznErg",
+          "title": "【数列求通项】最主流！最重要！考频高！构造法！！30分钟教你数列大题核心套路！｜赵礼显-高考数学",
+          "canonicalUrl": "https://www.bilibili.com/video/BV1JmYKznErg",
+          "publishedAt": "2025-09-06T11:03:53Z",
+          "gradeStages": ["g3"],
+          "revisionRounds": ["unknown"],
+          "topicMappings": [{ "nodeId": "g3-math-sequences" }]
+        }
+      ],
+      "evidencePacketIds": [
+        "evidence-bv1jmykznerg-public-description-20260727"
+      ]
+    },
+    {
+      "teacher": {
+        "suppliedName": "一数",
+        "resolvedDisplayName": "一数"
+      },
+      "inventoryEvents": [
+        {
+          "id": "methodology-teacher-video-inventory-28ee682a3a781f0f8a71",
+          "subjects": ["math"],
+          "track": "gaokao",
+          "priorityLevel": "highest",
+          "recommendationStatus": "pending_review",
+          "nativeContentId": "BV1cE411E7mx",
+          "title": "高中数学数列章节合集|竞赛国一保送生主讲|包含一数辞典与考点精华|高中数学自学看这个就够了",
+          "canonicalUrl": "https://www.bilibili.com/video/BV1cE411E7mx",
+          "publishedAt": "2020-03-01T15:02:17Z",
+          "gradeStages": ["unknown"],
+          "revisionRounds": ["unknown"],
+          "topicMappings": [{ "nodeId": "g3-math-sequences" }]
+        }
+      ],
+      "evidencePacketIds": [
+        "evidence-bv1ce411e7mx-public-chapter-sequence-20260727"
+      ],
+      "gradeBoundary": "public evidence supports high-school sequence content but does not prove g3 stage"
+    }
+  ],
+  "analysisRules": {
+    "minimumEvidenceBearingTeachersForFusion": 2,
+    "forbidTitleOnlyMethodInference": true,
+    "forbidInternalAlgorithmInferenceFromChapterLabels": true,
+    "maximumDecisionStatus": "candidate_academic_review_required",
+    "recommendationStatus": "pending_review"
+  },
+  "knownConflicts": []
+}

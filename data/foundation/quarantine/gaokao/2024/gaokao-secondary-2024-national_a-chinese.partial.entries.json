@@ -1,0 +1,302 @@
+[
+  {
+    "name": "metadata.json",
+    "bytes": 27900,
+    "compressed_bytes": 3421,
+    "crc32": "97607e53"
+  },
+  {
+    "name": "source-pages/01-paper.html",
+    "bytes": 168706,
+    "compressed_bytes": 35807,
+    "crc32": "0f5b5488"
+  },
+  {
+    "name": "assets/001-paper.jpg",
+    "bytes": 825965,
+    "compressed_bytes": 825965,
+    "crc32": "f09cace4"
+  },
+  {
+    "name": "source-pages/02-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35806,
+    "crc32": "f095c70e"
+  },
+  {
+    "name": "assets/002-paper.jpg",
+    "bytes": 711457,
+    "compressed_bytes": 711457,
+    "crc32": "f4a5d125"
+  },
+  {
+    "name": "source-pages/03-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35806,
+    "crc32": "56d03723"
+  },
+  {
+    "name": "assets/003-paper.jpg",
+    "bytes": 726522,
+    "compressed_bytes": 726522,
+    "crc32": "5144c3e6"
+  },
+  {
+    "name": "source-pages/04-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35805,
+    "crc32": "5d22f4d1"
+  },
+  {
+    "name": "assets/004-paper.jpg",
+    "bytes": 789527,
+    "compressed_bytes": 789527,
+    "crc32": "5110a9a0"
+  },
+  {
+    "name": "source-pages/05-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35804,
+    "crc32": "85546bf9"
+  },
+  {
+    "name": "assets/005-paper.jpg",
+    "bytes": 891877,
+    "compressed_bytes": 891877,
+    "crc32": "aef5b75c"
+  },
+  {
+    "name": "source-pages/06-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35806,
+    "crc32": "713f97c6"
+  },
+  {
+    "name": "assets/006-paper.jpg",
+    "bytes": 805133,
+    "compressed_bytes": 805133,
+    "crc32": "91ae72c5"
+  },
+  {
+    "name": "source-pages/07-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35805,
+    "crc32": "0edf6e65"
+  },
+  {
+    "name": "assets/007-paper.jpg",
+    "bytes": 685991,
+    "compressed_bytes": 685991,
+    "crc32": "ffd62ff3"
+  },
+  {
+    "name": "source-pages/08-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35806,
+    "crc32": "cd182a39"
+  },
+  {
+    "name": "assets/008-paper.jpg",
+    "bytes": 760073,
+    "compressed_bytes": 760073,
+    "crc32": "0648b3b6"
+  },
+  {
+    "name": "source-pages/09-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35805,
+    "crc32": "6db75889"
+  },
+  {
+    "name": "assets/009-paper.jpg",
+    "bytes": 335059,
+    "compressed_bytes": 335059,
+    "crc32": "f4ace5ec"
+  },
+  {
+    "name": "source-pages/10-paper.html",
+    "bytes": 168709,
+    "compressed_bytes": 35806,
+    "crc32": "ca173979"
+  },
+  {
+    "name": "source-pages/11-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35807,
+    "crc32": "474d3d0a"
+  },
+  {
+    "name": "source-pages/12-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35806,
+    "crc32": "c384ee81"
+  },
+  {
+    "name": "source-pages/13-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35805,
+    "crc32": "d544e292"
+  },
+  {
+    "name": "source-pages/14-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35806,
+    "crc32": "fd41c34a"
+  },
+  {
+    "name": "source-pages/15-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35806,
+    "crc32": "00939445"
+  },
+  {
+    "name": "source-pages/16-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35805,
+    "crc32": "8e834ce0"
+  },
+  {
+    "name": "source-pages/17-paper.html",
+    "bytes": 168710,
+    "compressed_bytes": 35806,
+    "crc32": "a9e5fb9b"
+  },
+  {
+    "name": "source-pages/18-paper.html",
+    "bytes": 168715,
+    "compressed_bytes": 35809,
+    "crc32": "b7f7f4a5"
+  },
+  {
+    "name": "source-pages/19-answer-paper.html",
+    "bytes": 168739,
+    "compressed_bytes": 35770,
+    "crc32": "73e742c6"
+  },
+  {
+    "name": "assets/010-answer-paper.png",
+    "bytes": 480509,
+    "compressed_bytes": 480509,
+    "crc32": "db0517d6"
+  },
+  {
+    "name": "source-pages/20-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35770,
+    "crc32": "bc4af174"
+  },
+  {
+    "name": "assets/011-answer-paper.png",
+    "bytes": 502576,
+    "compressed_bytes": 502576,
+    "crc32": "218078b7"
+  },
+  {
+    "name": "source-pages/21-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "b6966d5a"
+  },
+  {
+    "name": "assets/012-answer-paper.png",
+    "bytes": 363668,
+    "compressed_bytes": 363668,
+    "crc32": "5e5c5836"
+  },
+  {
+    "name": "source-pages/22-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "8f6e6c51"
+  },
+  {
+    "name": "assets/013-answer-paper.png",
+    "bytes": 458613,
+    "compressed_bytes": 458613,
+    "crc32": "8920c7f2"
+  },
+  {
+    "name": "source-pages/23-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "6efd99bf"
+  },
+  {
+    "name": "assets/014-answer-paper.png",
+    "bytes": 473957,
+    "compressed_bytes": 473957,
+    "crc32": "9e7847b3"
+  },
+  {
+    "name": "source-pages/24-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "9ad7540d"
+  },
+  {
+    "name": "assets/015-answer-paper.png",
+    "bytes": 439251,
+    "compressed_bytes": 439251,
+    "crc32": "e261d36b"
+  },
+  {
+    "name": "source-pages/25-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "900bc823"
+  },
+  {
+    "name": "assets/016-answer-paper.png",
+    "bytes": 368052,
+    "compressed_bytes": 368052,
+    "crc32": "077fde22"
+  },
+  {
+    "name": "source-pages/26-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "e927561b"
+  },
+  {
+    "name": "assets/017-answer-paper.png",
+    "bytes": 419997,
+    "compressed_bytes": 419997,
+    "crc32": "72505f84"
+  },
+  {
+    "name": "source-pages/27-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35771,
+    "crc32": "055b7634"
+  },
+  {
+    "name": "assets/018-answer-paper.png",
+    "bytes": 318213,
+    "compressed_bytes": 318213,
+    "crc32": "f96d83dc"
+  },
+  {
+    "name": "source-pages/28-answer-paper.html",
+    "bytes": 168743,
+    "compressed_bytes": 35771,
+    "crc32": "df9efeb2"
+  },
+  {
+    "name": "assets/019-answer-paper.png",
+    "bytes": 413769,
+    "compressed_bytes": 413769,
+    "crc32": "8a47dd0a"
+  },
+  {
+    "name": "source-pages/29-answer-paper.html",
+    "bytes": 168742,
+    "compressed_bytes": 35769,
+    "crc32": "8b765b55"
+  },
+  {
+    "name": "assets/020-answer-paper.png",
+    "bytes": 367725,
+    "compressed_bytes": 367725,
+    "crc32": "edade31a"
+  }
+]

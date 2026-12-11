@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-07-24T05:13:32.813Z",
+  "policy_version": "user-priority-teacher-policy-v3",
+  "source_generated_at": "2026-07-24T04:56:35.713255Z",
+  "window_start": "2016-07-24T00:00:00+08:00",
+  "window_end": "2026-07-24T23:59:59.999+08:00",
+  "supplied_teacher_names": 3,
+  "subject_directives": 3,
+  "unique_public_accounts": 3,
+  "acquisition_priority": "highest",
+  "grading_mode": "none",
+  "inventory_events": 65,
+  "unique_native_content_ids": 65,
+  "duplicate_native_content_groups": 0,
+  "cross_account_association_events": 0,
+  "recency_priority_events": 10,
+  "by_subject": {
+    "physics": 65
+  },
+  "by_teacher": {
+    "安迎老师": 0,
+    "黄夫人": 65,
+    "金晶": 0
+  },
+  "by_public_metadata_classification": {
+    "high_school_teaching": 19,
+    "pending_classification": 46
+  },
+  "by_publication_year": {
+    "2019": 1,
+    "2020": 6,
+    "2021": 19,
+    "2022": 15,
+    "2023": 3,
+    "2024": 16,
+    "2025": 5
+  },
+  "by_grade_stage": {
+    "g1": 2,
+    "g3": 1,
+    "unknown": 63
+  },
+  "by_revision_round": {
+    "daily": 1,
+    "first_round": 7,
+    "unknown": 57
+  },
+  "topic_mapped_rows": 10,
+  "topic_unmapped_rows": 55,
+  "accounts_with_complete_public_window_pagination": 1,
+  "accounts_with_incomplete_public_window_pagination": 2,
+  "date_unknown_uploads": 0,
+  "recommendation_status": {
+    "pending_review": 65,
+    "approved": 0
+  },
+  "assets_downloaded": 0,
+  "raw_comments_stored": 0,
+  "subtitles_or_transcripts_stored": 0,
+  "exhaustive_claim": false,
+  "exhaustive_boundary": "This append-only delta records only new IDs from the public account surfaces reached in this run. Each account preserves its observed pagination status; blocked, hidden, private, deleted, restricted, deindexed, and other-platform content is not claimed as collected.",
+  "source_surface_count_audit": {
+    "account_reported_upload_total": 806,
+    "uploads_examined": 720,
+    "account_reported_vs_examined_gap": 86,
+    "within_window_uploads_examined": 720,
+    "exclusion_ledger_rows": 0,
+    "exclusion_audit_status": "current_probe_empty_row_ledger_preserved_prior_aggregate_ledger_still_pending",
+    "exclusion_ledger_path": "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh-remaining\\bilibili-observed-exclusions.jsonl",
+    "prior_inventory_rows": 10896,
+    "baseline_source_files": [
+      "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-inventory.jsonl",
+      "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24\\bilibili-inventory.jsonl"
+    ],
+    "observed_rows": 720,
+    "observed_rows_already_present": 655,
+    "delta_inventory_rows": 65,
+    "delta_native_content_ids": [
+      "BV1wb41147x6",
+      "BV1zh411o7RC",
+      "BV1D54y1m7Av",
+      "BV12V411z77z",
+      "BV1o541187By",
+      "BV1R64y1c7m2",
+      "BV1Jv411t7FD",
+      "BV1PA411W7f2",
+      "BV1iK4y1Q7mc",
+      "BV1A5411E7Q1",
+      "BV13i4y1N7RJ",
+      "BV11K411F7Db",
+      "BV1xw411f72y",
+      "BV1zU4y137Cx",
+      "BV1eL411H7Bo",
+      "BV14b4y1z7xg",
+      "BV1bA411A7PK",
+      "BV1UQ4y1k757",
+      "BV13Q4y167tQ",
+      "BV1Kg411F7R6",
+      "BV1BU4y1c7yd",
+      "BV1hq4y1576a",
+      "BV1QP4y187gY",
+      "BV1pQ4y1D7m2",
+      "BV1gr4y1S7Ay",
+      "BV1Pa411r789",
+      "BV1MB4y1i7t1",
+      "BV12t4y1t7US",
+      "BV1UT41137RY",
+      "BV1UN4y1g7ag",
+      "BV1434y1n7tT",
+      "BV1ha411p7iu",
+      "BV1DB4y1H7tm",
+      "BV1F94y197xT",
+      "BV1MG4y1v7zu",
+      "BV1NW4y1a7JC",
+      "BV17N4y1j7dF",
+      "BV1CG4y1Y7om",
+      "BV1iv4y1F77S",
+      "BV1sa411K7Yg",
+      "BV1MP411L7Z5",
+      "BV16g4y1n7Wd",
+      "BV1nh4y1E7C6",
+      "BV1Fe411S711",
+      "BV19C411z7ZT",
+      "BV1ZS411w7A6",
+      "BV1Gy411q7Qe",
+      "BV1y4421U7kt",
+      "BV13m42137VN",
+      "BV1Sy411i7eT",
+      "BV1rM4m1y7xx",
+      "BV1aE421w7fy",
+      "BV1zf421e7YV",
+      "BV1assZeuEXA",
+      "BV1qLsZeLEf5",
+      "BV1Bnx1e7E3B",
+      "BV1N84FeqEQG",
+      "BV1PM2FYhEG7",
+      "BV12W14Y3Evv",
+      "BV1y21xYiErG",
+      "BV1XbrYY4E35",
+      "BV1HNcuesEpx",
+      "BV1PFwPe7EuQ",
+      "BV1hkFaeeETd",
+      "BV13oa8zBE4n"
+    ],
+    "account_deltas": [
+      {
+        "teacher_scope_id": "methodology-teacher-video-scope-bilibili-23630128-20160724-20260724",
+        "supplied_names": [
+          "黄夫人"
+        ],
+        "external_creator_id": "23630128",
+        "pagination_complete": true,
+        "gap_reason": null,
+        "prior_account_inventory_rows": 605,
+        "observed_rows": 670,
+        "observed_rows_already_present": 605,
+        "delta_inventory_rows": 65
+      },
+      {
+        "teacher_scope_id": "methodology-teacher-video-scope-bilibili-80398123-20160724-20260724",
+        "supplied_names": [
+          "金晶"
+        ],
+        "external_creator_id": "80398123",
+        "pagination_complete": false,
+        "gap_reason": "page_1_failed:NetworkException:网络错误，状态码：412 - <!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"ble",
+        "prior_account_inventory_rows": 205,
+        "observed_rows": 0,
+        "observed_rows_already_present": 0,
+        "delta_inventory_rows": 0
+      },
+      {
+        "teacher_scope_id": "methodology-teacher-video-scope-bilibili-492547140-20160724-20260724",
+        "supplied_names": [
+          "安迎老师"
+        ],
+        "external_creator_id": "492547140",
+        "pagination_complete": false,
+        "gap_reason": "page_2_failed:NetworkException:网络错误，状态码：412 - <!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"ble",
+        "prior_account_inventory_rows": 131,
+        "observed_rows": 50,
+        "observed_rows_already_present": 50,
+        "delta_inventory_rows": 0
+      }
+    ],
+    "interpretation": "The delta contains only account-scope content IDs absent from every supplied prior formal inventory. Zero-delta and blocked account observations remain in the collection-run audit. It does not erase or rewrite earlier observations."
+  },
+  "validation": {
+    "status": "passed",
+    "suppliedTeacherNames": 3,
+    "scopes": 3,
+    "inventoryRows": 65,
+    "uniqueNativeContentIds": 65,
+    "duplicateNativeContentGroups": 0,
+    "crossAccountAssociationEvents": 0,
+    "pendingClassificationRows": 46,
+    "recencyPolicy": "validated_exact_date_descending_per_topic",
+    "noQualityGrades": true,
+    "allHighestAcquisitionPriority": true,
+    "appendOnlySql": true
+  },
+  "sql_output": "D:\\PhD\\AI教育\\tmp\\methodology-teacher-video-follower-refresh-remaining.sql"
+}

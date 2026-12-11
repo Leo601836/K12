@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "production-readiness-external-acceptance-v1",
+  "status": "pending",
+  "targetDistinctUsers": 100000,
+  "environment": {
+    "accountId": "replace-with-cloudflare-account-id",
+    "d1DatabaseId": "replace-with-real-d1-database-uuid",
+    "r2Bucket": "replace-with-real-private-r2-bucket",
+    "baseUrl": "https://replace-with-deployment.example"
+  },
+  "codeIdentity": {
+    "migrationSetSha256": "replace-after-running-production-verify-external",
+    "schemaSha256": "replace-after-running-production-verify-external",
+    "localHarnessSha256": "replace-after-running-production-verify-external",
+    "externalVerifierSha256": "replace-after-running-production-verify-external"
+  },
+  "assertions": {
+    "externalIdentity": { "passed": false, "evidenceRef": null },
+    "multiUserIsolation": { "passed": false, "evidenceRef": null },
+    "loadTest": {
+      "passed": false,
+      "distinctUsers": 0,
+      "evidenceRef": null
+    },
+    "retentionDeletion": { "passed": false, "evidenceRef": null },
+    "backupDeletionPropagation": { "passed": false, "evidenceRef": null },
+    "minorPrivacyReview": { "approved": false, "evidenceRef": null },
+    "observabilitySlo": { "passed": false, "evidenceRef": null },
+    "costReview": { "passed": false, "evidenceRef": null }
+  },
+  "humanApproval": {
+    "decision": "pending",
+    "reviewerRef": "",
+    "reviewedAt": null
+  },
+  "boundary": "Do not change status or passed fields without evidence from the isolated real deployment acceptance environment. This file is a template, not acceptance evidence."
+}

@@ -1,0 +1,205 @@
+{
+  "as_of": "2026-07-23T00:51:14+08:00",
+  "policy": {
+    "scope": "Bilibili public title, description, and public multipart metadata only; no subtitle or full-video content review.",
+    "retain_rule": "Retain only when the public title or description materially supports the stored method framework and the subject/grade/major/leaf mapping is semantically correct.",
+    "quarantine_rule": "Quarantine when the exact method is editorially inferred, the topic tuple is materially too narrow or wrong, the high-school stage is unsupported, or the item mixes substantial non-high-school content.",
+    "evidence_surface_rule": "evidence_surface identifies the title/description surface that materially supports the stored method framework; none means neither public surface does so.",
+    "high_rule": "recommended_band=high requires view_count >= 100000 and favorite_count >= 1500.",
+    "medium_rule": "A retained record below the hard high threshold is recommended as medium.",
+    "quarantine_band_rule": "Quarantined records receive recommended_band=null until corrected and re-reviewed."
+  },
+  "decisions": [
+    {
+      "native_content_id": "BV1LFMXzkEvG",
+      "decision": "quarantine",
+      "reason": "标题和简介只说明圆锥曲线第一讲；公开页面实际为13个分P标题而非摘要所称17个分P，并覆盖不等式、设线设点、联立韦达、点差、切线、渐近线等多类工具。单挂“联立与韦达”过窄，且“设元—联立—韦达—不变量”的完整步骤未由标题或简介明确支持。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1TzzEYqE4U",
+      "decision": "quarantine",
+      "reason": "标题和简介只支持“数列综合课程”，公开分P仅以题号分组，无法支持“判型—通项—变形—求和—校验”的精确方法步骤或explicit_steps。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV13SDuBBEF9",
+      "decision": "quarantine",
+      "reason": "标题只声明“解三角形4大题型”，简介为空；当前五步“读条件—选定理—恒等变形—约束检验”不是公开列出的四类题型，属于编辑推演，不能标explicit_steps。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1vi5k6UEpu",
+      "decision": "quarantine",
+      "reason": "标题仅为概率统计冲刺总专题，简介为公众号和账号导流；既不能证明主叶应收窄到“分布与期望”，也不能证明“试验拆分—变量定义—分布—期望—解释”步骤。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV13vuuzXEkK",
+      "decision": "quarantine",
+      "reason": "公开视频是导数秒题合集，简介只建议暂停思考并包含助理/资料引流；未证明全部内容以“构造函数”为主，也未公开“识结构—构造函数—判号—边界校验”框架。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1kuKE66Ejy",
+      "decision": "quarantine",
+      "reason": "标题和简介能支持多表征、不变量这一方法家族，但26分P大量包含仿射、射影几何、极点极线、调和点列、二次对合等明显超出普通高中高考范围的内容；单挂g3“定值与范围”也显著过窄，应拆成高中核心与竞赛/高等拓展。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1VSGi6fEe8",
+      "decision": "quarantine",
+      "reason": "标题支持电磁感应总专题，但简介只有关联账号，没有公开磁通、方向、电动势、电路与能量的精确流程，不能支撑explicit_steps。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1mCLG6xEeC",
+      "decision": "quarantine",
+      "reason": "标题明确同时覆盖磁场和电场，当前却只挂“电场综合”；简介无方法信息，五步分区受力路径也未被公开元数据支持。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1k4UaYsEYk",
+      "decision": "quarantine",
+      "reason": "标题仅称九种碰撞题型和解题思路，简介为空；没有公开证据表明九类题统一遵循“选系统—分过程—判守恒—动能联合”的当前精确步骤。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1TBkxYwENo",
+      "decision": "retain",
+      "reason": "标题明确以十大模型组织高中必修一，详细简介逐项公开模型、适用条件、受力分析、整体法/隔离法、分段过程与临界状态；能够实质支撑“识模型—画图—选对象—分段—临界校验”，且力与运动综合映射成立。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1t3G3zZEnQ",
+      "decision": "quarantine",
+      "reason": "标题、简介和50个公开分P证明它是覆盖运动、力、动量、光热、电磁等全高中物理的母题合集，但当前仅挂“实验与模型建构的典型应用”错误且过窄；公开信息也未明确关键变量、变式修改和跨法校验的完整步骤。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1uC4nzZEXT",
+      "decision": "quarantine",
+      "reason": "标题只证明两省反应原理真题讲解，简介为APP下载和账号导流；无法排除逐题答案讲解，也不能支持“读设问—定原理—列关系—数量级复核”的可迁移显式步骤。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1SDRZYxEDb",
+      "decision": "quarantine",
+      "reason": "标题支持化学平衡状态判断专题，但“秒杀终极大招”未公开具体内容，简介只有付费系统课链接；当前观测量—变化—恒定—因果五步不能由公开元数据验证。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV11LLU6nESh",
+      "decision": "quarantine",
+      "reason": "标题仅支持有机合成与推断总专题，简介为公众号和账号导流；未公开“抓官能团—读条件—建网络—双向校验”框架，不能标explicit_steps。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1s7uoz6Evk",
+      "decision": "quarantine",
+      "reason": "标题与简介只声称“一种方法/答题模板”，并未公开该模板就是“目的—操作—现象—结论—因果闭环”；精确五步仍需内容复核。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1K1DZBvEbU",
+      "decision": "quarantine",
+      "reason": "标题支持化工流程大题专题，简介仅导流；“输入—操作—输出—目的四栏读流程”未在标题或简介公开，不能作为explicit_steps。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1YVRKBgEMj",
+      "decision": "quarantine",
+      "reason": "标题支持反应原理总专题，简介仅导流；“模块判别—关系列式—条件筛选—交叉校验”是编辑归纳而非公开显式方法。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1zK2qY4E83",
+      "decision": "quarantine",
+      "reason": "标题明确三类反应机理图，但没有公开“读路径—辨中间体—找决速步—合并净反应”的顺序，简介仅为APP导流；主题可保留为候选，精确方法和explicit_steps不能保留。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1v1RLBuE2q",
+      "decision": "quarantine",
+      "reason": "标题只说明遗传总专题，简介仅为APP和账号导流；未公开“表型翻译—模型选择—配子展开—比例校验”的步骤。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV19pGvzqErk",
+      "decision": "quarantine",
+      "reason": "标题和简介只支持遗传大题专题，不能证明内容以假设、杂交实验和证据排除为主；当前方法可能把一般遗传计算题误写成实验验证框架。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1Jw41117Aq",
+      "decision": "retain",
+      "reason": "标题和简介均明确指向高考生物实验设计题的解题思路与答题模板，主题映射准确，能够支撑目的、变量、对照、预期与结论这一实验设计框架；精确措辞仍应保持待内容审核。",
+      "evidence_surface": "both",
+      "recommended_band": "medium"
+    },
+    {
+      "native_content_id": "BV1w4o5BHEKL",
+      "decision": "quarantine",
+      "reason": "标题只写“细胞代谢篇”，编辑摘要声称同时含光合和呼吸，而当前仅挂“细胞呼吸”；简介又只有APP导流，主题过窄且四栏建模方法无公开证据。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1kKUrBgEWM",
+      "decision": "quarantine",
+      "reason": "标题和17个公开分P显示该课覆盖数据编码、数字化学习、算法、Python、数据可视化和人工智能；单挂“程序设计基础”过窄，且当前题意到测试的五步只覆盖其中Python部分。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1KAKazAEGz",
+      "decision": "quarantine",
+      "reason": "标题、简介和27个公开分P证明它是CSP-J/S初赛全专题课程，覆盖计算机基础、网络、进制、算法和数据结构，并非“竞赛套题与代码调试”单一知识点；当前手工追踪与选项排除步骤也只适用于部分章节。",
+      "evidence_surface": "description",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1hYNBeYEvb",
+      "decision": "quarantine",
+      "reason": "标题和简介只表明通用图论基础及站外文字版，未表明高中教学对象，也未公开邻接表/矩阵、DFS/BFS、访问状态与复杂度校验的当前步骤；不能直接挂g2高中标签。",
+      "evidence_surface": "none",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1gXStBsEBt",
+      "decision": "quarantine",
+      "reason": "标题和简介较好支持最长不下降子序列的定义、状态转移推导和代码实现，但没有高中或g2受众证据；当前计算顺序与样例校验也不是公开列出的步骤。可改为外部算法拓展后重新审核。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    }
+  ],
+  "summary": {
+    "candidates": 26,
+    "retained": 2,
+    "quarantined": 24,
+    "by_band": {
+      "high": 1,
+      "medium": 1
+    }
+  }
+}

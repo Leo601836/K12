@@ -1,0 +1,79 @@
+{
+  "inputVersion": "methodology-agent-pipeline-input-v1",
+  "subject": "math",
+  "knowledgeNode": {
+    "id": "g3-math-sequences",
+    "title": "数列"
+  },
+  "teachers": [
+    {
+      "teacher": {
+        "suppliedName": "赵礼显",
+        "resolvedDisplayName": "赵礼显老师"
+      },
+      "inventoryEvents": [
+        {
+          "id": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+          "subjects": ["math"],
+          "track": "gaokao",
+          "priority_level": "highest",
+          "recommendation_status": "pending_review",
+          "native_content_id": "BV1JmYKznErg",
+          "title": "【数列求通项】构造法专题",
+          "canonical_url": "https://www.bilibili.com/video/BV1JmYKznErg",
+          "published_at": "2025-09-06T11:03:53Z",
+          "grade_stages": ["g3"],
+          "revision_rounds": ["unknown"],
+          "topic_mappings": [{"node_id": "g3-math-sequences"}]
+        }
+      ],
+      "evidencePackets": [
+        {
+          "id": "evidence-bv1jmykznerg-public-description-20260726",
+          "inventory_event_id": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+          "type": "public_description",
+          "text": "公开视频简介明确说明主题为数列求通项中的构造数列方法，并安排例题练习和同类题迁移；简介同时标明适用对象包括准高三和开始学习数列的新高二学生。",
+          "source_url": "https://www.bilibili.com/video/BV1JmYKznErg",
+          "supports_method_steps": true,
+          "authorized": false,
+          "rights_class": "link_only"
+        }
+      ]
+    },
+    {
+      "teacher": {
+        "suppliedName": "一数",
+        "resolvedDisplayName": "一数"
+      },
+      "inventoryEvents": [
+        {
+          "id": "methodology-teacher-video-inventory-0c34704dd7184b5bd955",
+          "subjects": ["math"],
+          "track": "gaokao",
+          "priority_level": "highest",
+          "recommendation_status": "pending_review",
+          "native_content_id": "BV1E4c4ePEJT",
+          "title": "高考必考「数列求通项」方法大总结！",
+          "canonical_url": "https://www.bilibili.com/video/BV1E4c4ePEJT",
+          "published_at": "2025-01-11T02:50:49Z",
+          "grade_stages": ["g3"],
+          "revision_rounds": ["unknown"],
+          "topic_mappings": [{"node_id": "g3-math-sequences"}]
+        }
+      ],
+      "evidencePackets": [
+        {
+          "id": "evidence-bv1e4c4epejt-public-description-20260726",
+          "inventory_event_id": "methodology-teacher-video-inventory-0c34704dd7184b5bd955",
+          "type": "public_description",
+          "text": "公开简介仅包含账号资料入口和关联学科账号，没有可验证的方法步骤。",
+          "source_url": "https://www.bilibili.com/video/BV1E4c4ePEJT",
+          "supports_method_steps": false,
+          "authorized": false,
+          "rights_class": "link_only"
+        }
+      ]
+    }
+  ],
+  "knownConflicts": []
+}

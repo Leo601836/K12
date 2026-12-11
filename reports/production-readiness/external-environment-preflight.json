@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "production-readiness-external-preflight-v1",
+  "generatedAt": "2026-08-28T13:17:35.669Z",
+  "environmentScope": "external_cloudflare",
+  "status": "blocked",
+  "productionDeploymentStatus": "pending_external_environment_acceptance",
+  "acceptedExternalEnvironment": false,
+  "targetDistinctUsers": 100000,
+  "readOnlyRemoteInspection": true,
+  "remoteMutationPerformed": false,
+  "remoteChecksAttempted": false,
+  "configuration": {
+    "complete": false,
+    "missing": [
+      "CLOUDFLARE_API_TOKEN",
+      "CLOUDFLARE_ACCOUNT_ID",
+      "ZHIJING_PRODUCTION_D1_DATABASE_ID",
+      "ZHIJING_PRODUCTION_R2_BUCKET",
+      "ZHIJING_PRODUCTION_BASE_URL",
+      "ZHIJING_PRODUCTION_OIDC_ISSUER",
+      "ZHIJING_PRODUCTION_OIDC_AUDIENCE"
+    ],
+    "invalid": [],
+    "present": {
+      "CLOUDFLARE_API_TOKEN": false,
+      "CLOUDFLARE_ACCOUNT_ID": false,
+      "ZHIJING_PRODUCTION_D1_DATABASE_ID": false,
+      "ZHIJING_PRODUCTION_R2_BUCKET": false,
+      "ZHIJING_PRODUCTION_BASE_URL": false,
+      "ZHIJING_PRODUCTION_OIDC_ISSUER": false,
+      "ZHIJING_PRODUCTION_OIDC_AUDIENCE": false
+    },
+    "secretsRedacted": true
+  },
+  "environmentFingerprint": {
+    "account": null,
+    "d1Database": null,
+    "r2Bucket": null,
+    "baseUrlOrigin": null,
+    "oidcIssuerOrigin": null,
+    "apiToken": "missing"
+  },
+  "codeIdentity": {
+    "migrationCount": 69,
+    "lastMigration": "0065_grading_auxiliary_expansion.sql",
+    "migrationSetSha256": "25931db605f7148bfb7a6a48b70264ec81e5dacd146ca964a7d37c32a2a54ce5",
+    "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+    "localHarnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+    "externalVerifierSha256": "2ddc635d6a3769894188f5ed0effd8a9b8e93d9e1d49d2b17af8e46d6b89d93b"
+  },
+  "identityImplementation": {
+    "anonymousRuntimeWired": true,
+    "externalIdentityRuntimeWired": false,
+    "status": "anonymous_demo_only",
+    "passed": false
+  },
+  "remoteChecks": {
+    "token": {
+      "passed": false,
+      "status": "not_attempted"
+    },
+    "d1": {
+      "passed": false,
+      "status": "not_attempted"
+    },
+    "r2": {
+      "passed": false,
+      "status": "not_attempted"
+    },
+    "deploymentHealth": {
+      "passed": false,
+      "status": "not_attempted"
+    },
+    "oidcDiscovery": {
+      "passed": false,
+      "status": "not_attempted"
+    },
+    "schema": {
+      "passed": false,
+      "status": "not_attempted"
+    }
+  },
+  "acceptanceManifest": {
+    "configured": false,
+    "loaded": false,
+    "pathHint": null,
+    "checks": {
+      "passed": false,
+      "checks": {
+        "loaded": false,
+        "schemaVersion": false,
+        "decision": false,
+        "target": false,
+        "environment": false,
+        "codeIdentity": false,
+        "externalIdentity": false,
+        "multiUserIsolation": false,
+        "loadTest": false,
+        "retentionDeletion": false,
+        "backupDeletionPropagation": false,
+        "minorPrivacyReview": false,
+        "observabilitySlo": false,
+        "costReview": false,
+        "humanApproval": false
+      },
+      "failedChecks": [
+        "loaded",
+        "schemaVersion",
+        "decision",
+        "target",
+        "environment",
+        "codeIdentity",
+        "externalIdentity",
+        "multiUserIsolation",
+        "loadTest",
+        "retentionDeletion",
+        "backupDeletionPropagation",
+        "minorPrivacyReview",
+        "observabilitySlo",
+        "costReview",
+        "humanApproval"
+      ]
+    }
+  },
+  "blockers": [
+    {
+      "id": "missing_or_invalid_production_configuration",
+      "missing": [
+        "CLOUDFLARE_API_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID",
+        "ZHIJING_PRODUCTION_D1_DATABASE_ID",
+        "ZHIJING_PRODUCTION_R2_BUCKET",
+        "ZHIJING_PRODUCTION_BASE_URL",
+        "ZHIJING_PRODUCTION_OIDC_ISSUER",
+        "ZHIJING_PRODUCTION_OIDC_AUDIENCE"
+      ],
+      "invalid": []
+    },
+    {
+      "id": "remote_token_not_attempted"
+    },
+    {
+      "id": "remote_d1_not_attempted"
+    },
+    {
+      "id": "remote_r2_not_attempted"
+    },
+    {
+      "id": "remote_deploymentHealth_not_attempted"
+    },
+    {
+      "id": "remote_oidcDiscovery_not_attempted"
+    },
+    {
+      "id": "remote_schema_not_attempted"
+    },
+    {
+      "id": "external_oidc_identity_not_wired_in_runtime"
+    },
+    {
+      "id": "acceptance_manifest_loaded_failed"
+    },
+    {
+      "id": "acceptance_manifest_schemaVersion_failed"
+    },
+    {
+      "id": "acceptance_manifest_decision_failed"
+    },
+    {
+      "id": "acceptance_manifest_target_failed"
+    },
+    {
+      "id": "acceptance_manifest_environment_failed"
+    },
+    {
+      "id": "acceptance_manifest_codeIdentity_failed"
+    },
+    {
+      "id": "acceptance_manifest_externalIdentity_failed"
+    },
+    {
+      "id": "acceptance_manifest_multiUserIsolation_failed"
+    },
+    {
+      "id": "acceptance_manifest_loadTest_failed"
+    },
+    {
+      "id": "acceptance_manifest_retentionDeletion_failed"
+    },
+    {
+      "id": "acceptance_manifest_backupDeletionPropagation_failed"
+    },
+    {
+      "id": "acceptance_manifest_minorPrivacyReview_failed"
+    },
+    {
+      "id": "acceptance_manifest_observabilitySlo_failed"
+    },
+    {
+      "id": "acceptance_manifest_costReview_failed"
+    },
+    {
+      "id": "acceptance_manifest_humanApproval_failed"
+    }
+  ],
+  "boundary": "This verifier performs only read-only Cloudflare/OIDC/deployment checks. It cannot manufacture a 100k load run, deletion propagation, minor-privacy approval, SLO/cost evidence or human sign-off; those must be supplied by the real isolated production acceptance environment and bound to the current code digests."
+}

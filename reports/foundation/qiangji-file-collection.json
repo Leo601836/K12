@@ -1,0 +1,402 @@
+{
+  "generated_at": "2026-07-19T15:59:33.704Z",
+  "candidates": 48,
+  "results": [
+    {
+      "id": "qiangji-10699-2022-admission_brochure-file",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "HTTP 404 ",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/D/E0/EE/F258E6BB7C609AF50B50703AF18_45D32B21_3F4CF.pdf"
+    },
+    {
+      "id": "qiangji-10699-2023-admission_brochure-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2023/10699/qiangji-10699-2023-admission_brochure-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 321040,
+      "sha256": "3b06ab28921e09181ea074390511445b86f20156ce2bd2699d32ded3256ac723",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/9/F5/CF/AFD2D86D9F88291CCDDB5009A91_1BB61AEC_4E610.pdf"
+    },
+    {
+      "id": "qiangji-10699-2024-admission_brochure-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2024/10699/qiangji-10699-2024-admission_brochure-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 144982,
+      "sha256": "d73b53cf471acd02ac6ac69e5f4c101c1883c43b94c724b19807d0e00584f44c",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/0/AB/0A/490DBF14D3321AA35832FF7E00A_97C7436D_23656.pdf"
+    },
+    {
+      "id": "qiangji-10532-2025-admission_brochure-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2025/10532/qiangji-10532-2025-admission_brochure-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 540973,
+      "sha256": "24fb9a9b89f98637966d5007f9eb2610bd7f6b358433d429a74860b897f1dbae",
+      "download_url": "https://xxgk.hnu.edu.cn/__local/6/56/73/15D86F384E32FD3CC8D3DB10770_518F6CD2_8412D.pdf"
+    },
+    {
+      "id": "qiangji-10699-2022-province_admission_standard-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10699/qiangji-10699-2022-province_admission_standard-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 45820,
+      "sha256": "bd55ac8f677bd8b1ded4e70e05e06804993e06b18c096ed24add40d2999a1054",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/3/99/2E/7242AA1A19A8801C693CFD12B86_998B7CEB_B2FC.pdf"
+    },
+    {
+      "id": "qiangji-10699-2023-province_admission_standard-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2023/10699/qiangji-10699-2023-province_admission_standard-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 45475,
+      "sha256": "24c3c0e863aa20b186dbb929fb100b26de8a7e48d102839e9caaa78bfd00d8dd",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/F/6C/05/7A55FD9ADCA579459833FEA5D97_1093DBCC_B1A3.pdf"
+    },
+    {
+      "id": "qiangji-10699-2024-province_admission_standard-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2024/10699/qiangji-10699-2024-province_admission_standard-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 45675,
+      "sha256": "02bcd58670c03965c74c47bfa7d37a8501df7159f84ad3d25876568c334e092f",
+      "download_url": "https://xxgk.nwpu.edu.cn/__local/A/3A/02/364F36729C29FF8C2486B9DC712_3828381D_B26B.pdf"
+    },
+    {
+      "id": "qiangji-10532-2024-province_admission_standard-file",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2024/10532/qiangji-10532-2024-province_admission_standard-file.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 95243,
+      "sha256": "5a64b8ac1e6e880c64762c748c483939f1cb07f844f455c15d7b0658bbb556bd",
+      "download_url": "https://xxgk.hnu.edu.cn/__local/5/51/28/25022AC427AF58D24521A34C554_815EDD04_1740B.pdf"
+    },
+    {
+      "id": "qiangji-10532-2025-province_admission_standard-file",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "HTTP 502 Bad Gateway",
+      "download_url": "https://xxgk.hnu.edu.cn/__local/3/D8/46/27B3C667C61FE35012725ECB36D_97CAB7F5_1F302.pdf"
+    },
+    {
+      "id": "qiangji-10614-2022-physical_test_standard",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10614/qiangji-10614-2022-physical_test_standard.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 216506,
+      "sha256": "ff0e677508be019a0f9d0a66f8ddb3311e3e3b277b47e93bbc02202f8dd502a9",
+      "download_url": "https://zs.uestc.edu.cn/static/uploadfile/ueditor/file/20220402/1648883404547859.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-mathematics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-mathematics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 624237,
+      "sha256": "6e562250a24160ae8005be35ab8493adf7516a6e0c1c2456dfba54cf29d3a882",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E6%95%B0%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-physics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-physics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 565535,
+      "sha256": "71c71ccf30f30872f49e24db644262f044aed6a51ce7b84bceef50e1b73b77ef",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E7%89%A9%E7%90%86%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-chemistry",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-chemistry.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 714454,
+      "sha256": "f174d71da01764921b83c63f2c6dc8755f40fd3d6637e53bc837ba439b647456",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E5%8C%96%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-mechanics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-mechanics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 420220,
+      "sha256": "b21ef43808d8bd6c53bb59f6407b109077fbd00655b295243799a937d053b845",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E5%8A%9B%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-biology",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-biology.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 458540,
+      "sha256": "ce4a422d23902380b5977fd87d01005d2bdb02c5b120b3f501cba30beffbbf58",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E7%94%9F%E7%89%A9%E7%A7%91%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-history",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-history.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 323356,
+      "sha256": "a767df9142193e0d5021122ea4158f8cfba7b9a2ff0a1825ed25c535488ca590",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E5%8E%86%E5%8F%B2%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-archaeology",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-archaeology.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 444090,
+      "sha256": "21b6b75388b86ac596053fb06e0bcfa606fac6677f34bba6168e9c4a69acccc8",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E8%80%83%E5%8F%A4%E5%AD%A6%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-philosophy",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-philosophy.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 386232,
+      "sha256": "13f9ef0ea6800b888fa4f2b5afde82e5664599bffe894405793f8ffbcad5773c",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E5%93%B2%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-chinese",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-chinese.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 542838,
+      "sha256": "9de7ee0016a5d2020009659601353e3a620d60e4569a0d2097f63c1bc1cb6599",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E4%B8%AD%E5%9B%BD%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2022-training-medicine",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2022/10001/qiangji-10001-2022-training-medicine.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 463235,
+      "sha256": "741c743d599615e48d5d9cb8e0ebe8a6e0af5e4567f46df74ae4edb34df73324",
+      "download_url": "https://www.ccuut.edu.cn/qj2022/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88%EF%BC%88%E5%9F%BA%E7%A1%80%E5%8C%BB%E5%AD%A6%EF%BC%89.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-mathematics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-mathematics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 503599,
+      "sha256": "3650bb1187c182d4fbffdaf0ee0b382eccb3fb919492686cba8fe53f05be1eeb",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/2a9445bef438491c879837aa1d26d234.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-physics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-physics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 494300,
+      "sha256": "68de82a2cddc020fb2f0d86b24b60dc63cfcaff13587548de72aad148264337b",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/f582667ce83942fc985ff92a92e3e9c1.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-chemistry",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-chemistry.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 580385,
+      "sha256": "87f65044ab4c23a0ecb1fb823ec63e7555abd3c73e4e73bbdca6c02275175cf6",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/56ac52423d8d4b7ca3d38d2cb300093e.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-mechanics",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-mechanics.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 373998,
+      "sha256": "c5674339526f811757bc7b63174877b1bf4781891b3c76b9ddac38c407270af4",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/dae6a75e4bf64ba6a0bcefbcfd246ae4.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-biology",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-biology.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 592428,
+      "sha256": "552f052dff123d14f077b10b0da6a4d37d74e51cd43748e39a1a34682f580ccf",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/238e8d5d469e45c2a73d48ea366d2cae.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-history",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-history.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 276307,
+      "sha256": "0a07ad02d9834e9844f0cac9811eeaa669c73d3a3c766576f513af29a688a9e9",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/3f48f549f6424501a31420bc9b43691b.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-archaeology",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-archaeology.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 373864,
+      "sha256": "58741d1edb0392fd471151a7d3f4652acc29f46bf3e93abdcc07b61279d7693c",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/c07086730ef0453a98d61e09a14ac790.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-philosophy",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-philosophy.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 322072,
+      "sha256": "3f2a71caa20bc8e977e51bc241da0d13d1b511282a689656607fe1f4921e326b",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/54c29735326b49b3867500c97de34453.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-chinese",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-chinese.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 393628,
+      "sha256": "970df65a762c50e07178618ba14b6f108a6271a8368928aaeb29d8c46bdb4988",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/c692fd37ac8c4f2c98102d344c4f9c76.pdf"
+    },
+    {
+      "id": "qiangji-10001-2026-training-medicine",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10001/qiangji-10001-2026-training-medicine.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 343382,
+      "sha256": "e6b7f622fb14f8cda550afc24e45394a2f75781529c6c0db8b6009940b3689bd",
+      "download_url": "https://bkzs.pku.edu.cn/docs/2026-04/fd15c68ced8e444da1a0b91e99f41d63.pdf"
+    },
+    {
+      "id": "qiangji-10422-2022-training-mathematics",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829363"
+    },
+    {
+      "id": "qiangji-10422-2022-training-physics",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829364"
+    },
+    {
+      "id": "qiangji-10422-2022-training-chemistry",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829365"
+    },
+    {
+      "id": "qiangji-10422-2022-training-biology",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829366"
+    },
+    {
+      "id": "qiangji-10422-2022-training-biomedicine",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829367"
+    },
+    {
+      "id": "qiangji-10422-2022-training-chinese",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829368"
+    },
+    {
+      "id": "qiangji-10422-2022-training-history",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829369"
+    },
+    {
+      "id": "qiangji-10422-2022-training-philosophy",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "fetch failed",
+      "download_url": "https://www.bkzs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1498825408&wbfileid=2829370"
+    },
+    {
+      "id": "qiangji-10422-2025-training-mathematics",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16004369"
+    },
+    {
+      "id": "qiangji-10422-2025-training-chinese",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16005209"
+    },
+    {
+      "id": "qiangji-10422-2025-training-biology",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003674"
+    },
+    {
+      "id": "qiangji-10422-2025-training-history",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003675"
+    },
+    {
+      "id": "qiangji-10422-2025-training-chemistry",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003676"
+    },
+    {
+      "id": "qiangji-10422-2025-training-biomedicine",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003677"
+    },
+    {
+      "id": "qiangji-10422-2025-training-physics",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003678"
+    },
+    {
+      "id": "qiangji-10422-2025-training-philosophy",
+      "status": "download_failed",
+      "local_path": null,
+      "error": "响应不是 PDF 实体文件",
+      "download_url": "https://www.bkjx.sdu.edu.cn/system/_content/download.jsp?owner=1348324972&urltype=news.DownloadAttachUrl&wbfileid=16003679"
+    },
+    {
+      "id": "qiangji-10335-2026-training-bio-breeding",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10335/qiangji-10335-2026-training-bio-breeding.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 180376,
+      "sha256": "80c60a3f2b2adadd6d49d7146c111ca32a0644fb62758d0f71cad00dddad4f40",
+      "download_url": "https://zdzsc.zju.edu.cn/_upload/article/files/bc/29/be3baffb4440b6754615f3360636/86144c69-e42a-4440-af5a-6c3f7250c245.pdf"
+    },
+    {
+      "id": "qiangji-10335-2026-training-bioengineering",
+      "status": "downloaded",
+      "local_path": "data/foundation/raw/qiangji/2026/10335/qiangji-10335-2026-training-bioengineering.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 224210,
+      "sha256": "c025fa221931462a4debf58ef41570180174239af363f2652957a8e746b245a7",
+      "download_url": "https://zdzsc.zju.edu.cn/_upload/article/files/bc/29/be3baffb4440b6754615f3360636/08b94c92-d8fc-49dc-a682-3d5cd0ee7283.pdf"
+    }
+  ]
+}

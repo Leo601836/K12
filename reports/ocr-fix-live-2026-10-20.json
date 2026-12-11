@@ -1,0 +1,402 @@
+{
+  "observedAt": "2026-10-20T12:54:59.285Z",
+  "finalPdfMode": "pdf_text_layer",
+  "rootCause": {
+    "httpStatus": 429,
+    "rawCode": "1113",
+    "meaning": "quota_exhausted",
+    "stableCode": "provider_quota_exhausted",
+    "source": "synthetic OCR connectivity probe; no original paper retransmitted"
+  },
+  "original": {
+    "paper": {
+      "id": "484ca47a-1caf-452b-b87b-02ab676a5eee",
+      "status": "extraction_failed",
+      "current_parse_version": 0,
+      "last_error_code": "provider_rate_limit"
+    },
+    "caseUnchangedSinceSnapshot": true,
+    "extractionRunsUnchangedSinceSnapshot": true,
+    "originalFileHashMatchesStoredAsset": true,
+    "localOnlyPageCount": 7,
+    "localOnlyPageCharacters": [
+      458,
+      985,
+      998,
+      375,
+      985,
+      1106,
+      426
+    ],
+    "originalProviderRetry": "blocked_by_automatic_approval_review_pending_explicit_user_authorization",
+    "textOnlyLimitations": "本次使用 PDF 自带文字层转录，未调用文档 OCR。文字层可能缺少图形、特殊公式或手写批注，请逐页对照原文件，补齐内容后再人工确认。"
+  },
+  "synthetic": [
+    {
+      "paper": {
+        "id": "2076ea86-3383-412f-b400-d949423356b4",
+        "status": "extracted",
+        "current_parse_version": 1,
+        "last_error_code": null
+      },
+      "extractionRuns": [
+        {
+          "id": "24a578df-0297-49ee-b77e-b2a7c169d912",
+          "status": "succeeded",
+          "provider": "zhipu",
+          "model": "glm-4-flash-250414",
+          "error_code": null,
+          "latency_ms": 9212
+        }
+      ],
+      "items": [
+        {
+          "question_number": "1",
+          "page_number": 1,
+          "awarded_points_x100": 200,
+          "max_points_x100": 500,
+          "review_status": "model_extracted"
+        },
+        {
+          "question_number": "2",
+          "page_number": 1,
+          "awarded_points_x100": 500,
+          "max_points_x100": 500,
+          "review_status": "model_extracted"
+        }
+      ],
+      "warnings": [
+        "本次使用 PDF 自带文字层转录，未调用文档 OCR。文字层可能缺少图形、特殊公式或手写批注，请逐页对照原文件，补齐内容后再人工确认。",
+        "Source text layer may not be fully accurate."
+      ]
+    },
+    {
+      "paper": {
+        "id": "58011c03-0731-4cf2-a346-e45fa216ad00",
+        "status": "extracted",
+        "current_parse_version": 1,
+        "last_error_code": null
+      },
+      "extractionRuns": [
+        {
+          "id": "80f5355f-2213-4edc-9857-874e68d50e3f",
+          "status": "succeeded",
+          "provider": "zhipu",
+          "model": "glm-4-flash-250414",
+          "error_code": null,
+          "latency_ms": 5492
+        }
+      ],
+      "items": [
+        {
+          "question_number": "1",
+          "page_number": 1,
+          "awarded_points_x100": 200,
+          "max_points_x100": 500,
+          "review_status": "model_extracted"
+        },
+        {
+          "question_number": "2",
+          "page_number": 1,
+          "awarded_points_x100": 500,
+          "max_points_x100": 500,
+          "review_status": "model_extracted"
+        }
+      ],
+      "warnings": [
+        "本次使用 PDF 自带文字层转录，未调用文档 OCR。文字层可能缺少图形、特殊公式或手写批注，请逐页对照原文件，补齐内容后再人工确认。",
+        "Source text layer may not be fully accurate."
+      ]
+    }
+  ],
+  "validation": {
+    "nodeTotal": 282,
+    "pass": 282,
+    "fail": 0,
+    "skipped": 0,
+    "lint": "passed",
+    "build": "passed",
+    "cron": "passed",
+    "d1E2e": "passed",
+    "browserSyntheticPdf": "passed",
+    "warningsPersistAfterReload": "passed",
+    "screenshot": "ocr-fix-ui-2026-10-20.png"
+  },
+  "migrationsAdded": 0,
+  "productionDeployment": false,
+  "originalRetry": {
+    "observedAt": "2026-10-20T13:14:07.125Z",
+    "authorization": {
+      "source": "direct_user_message",
+      "userMessage": "同意",
+      "scope": "Send the text extracted from the existing 7-page paper to Zhipu BigModel for retry and verification; human confirmation remains pending."
+    },
+    "paper": {
+      "id": "484ca47a-1caf-452b-b87b-02ab676a5eee",
+      "status": "extracted",
+      "current_parse_version": 1,
+      "last_error_code": null
+    },
+    "latestRun": {
+      "id": "da32405c-63bb-4eaa-8510-6ea1d6b57413",
+      "status": "succeeded",
+      "provider": "zhipu",
+      "model": "glm-4-flash-250414",
+      "error_code": null,
+      "latency_ms": 80512,
+      "input_tokens": 4642,
+      "output_tokens": 3960,
+      "created_at": 1792501728
+    },
+    "historicalRunsPreserved": true,
+    "originalFileHashMatchesStoredAsset": true,
+    "itemCount": 19,
+    "questionNumbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "pageNumbers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "allItemsAwaitHumanReview": true,
+    "extractedTotals": {
+      "awardedScore": 92,
+      "maxScore": 150,
+      "humanVerified": false
+    },
+    "items": [
+      {
+        "questionNumber": "1",
+        "pageNumber": 2,
+        "promptCharacters": 60,
+        "answerCharacters": 15,
+        "markCharacters": 17,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "2",
+        "pageNumber": 2,
+        "promptCharacters": 42,
+        "answerCharacters": 24,
+        "markCharacters": 22,
+        "awardedScore": 0,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "3",
+        "pageNumber": 2,
+        "promptCharacters": 50,
+        "answerCharacters": 24,
+        "markCharacters": 19,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "4",
+        "pageNumber": 2,
+        "promptCharacters": 67,
+        "answerCharacters": 42,
+        "markCharacters": 21,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "5",
+        "pageNumber": 2,
+        "promptCharacters": 50,
+        "answerCharacters": 29,
+        "markCharacters": 23,
+        "awardedScore": 0,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "6",
+        "pageNumber": 2,
+        "promptCharacters": 51,
+        "answerCharacters": 26,
+        "markCharacters": 19,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "7",
+        "pageNumber": 3,
+        "promptCharacters": 58,
+        "answerCharacters": 44,
+        "markCharacters": 21,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "8",
+        "pageNumber": 3,
+        "promptCharacters": 90,
+        "answerCharacters": 22,
+        "markCharacters": 23,
+        "awardedScore": 0,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "9",
+        "pageNumber": 3,
+        "promptCharacters": 73,
+        "answerCharacters": 14,
+        "markCharacters": 33,
+        "awardedScore": 3,
+        "maxScore": 6,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "10",
+        "pageNumber": 3,
+        "promptCharacters": 82,
+        "answerCharacters": 13,
+        "markCharacters": 20,
+        "awardedScore": 6,
+        "maxScore": 6,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "11",
+        "pageNumber": 3,
+        "promptCharacters": 60,
+        "answerCharacters": 14,
+        "markCharacters": 33,
+        "awardedScore": 2,
+        "maxScore": 6,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "12",
+        "pageNumber": 3,
+        "promptCharacters": 26,
+        "answerCharacters": 25,
+        "markCharacters": 21,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "13",
+        "pageNumber": 4,
+        "promptCharacters": 36,
+        "answerCharacters": 29,
+        "markCharacters": 22,
+        "awardedScore": 5,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "14",
+        "pageNumber": 4,
+        "promptCharacters": 43,
+        "answerCharacters": 21,
+        "markCharacters": 26,
+        "awardedScore": 0,
+        "maxScore": 5,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "15",
+        "pageNumber": 5,
+        "promptCharacters": 120,
+        "answerCharacters": 218,
+        "markCharacters": 64,
+        "awardedScore": 11,
+        "maxScore": 13,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "16",
+        "pageNumber": 6,
+        "promptCharacters": 111,
+        "answerCharacters": 158,
+        "markCharacters": 63,
+        "awardedScore": 11,
+        "maxScore": 15,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "17",
+        "pageNumber": 6,
+        "promptCharacters": 122,
+        "answerCharacters": 104,
+        "markCharacters": 61,
+        "awardedScore": 12,
+        "maxScore": 15,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "18",
+        "pageNumber": 6,
+        "promptCharacters": 92,
+        "answerCharacters": 103,
+        "markCharacters": 50,
+        "awardedScore": 8,
+        "maxScore": 17,
+        "reviewStatus": "model_extracted"
+      },
+      {
+        "questionNumber": "19",
+        "pageNumber": 7,
+        "promptCharacters": 72,
+        "answerCharacters": 107,
+        "markCharacters": 48,
+        "awardedScore": 4,
+        "maxScore": 17,
+        "reviewStatus": "model_extracted"
+      }
+    ],
+    "pdfTextWarningPersisted": true,
+    "otherWarningCount": 1,
+    "browserVerification": {
+      "originalTabReload": "passed",
+      "failureCardCount": 0,
+      "reviewFormVisible": true,
+      "screenshot": "ocr-fix-original-ui-2026-10-20.png"
+    },
+    "notes": "This is provider extraction evidence, not human verification of question text, diagrams, formulas, handwritten annotations or grading."
+  },
+  "latestObservedAt": "2026-10-20T13:14:07.125Z",
+  "latestValidation": {
+    "nodeTotal": 284,
+    "pass": 284,
+    "fail": 0,
+    "skipped": 0,
+    "lint": "passed",
+    "build": "passed",
+    "cron": "passed",
+    "d1E2e": "passed"
+  }
+}

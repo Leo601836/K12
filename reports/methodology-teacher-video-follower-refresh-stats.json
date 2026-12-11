@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-07-24T04:34:37.605Z",
+  "policy_version": "user-priority-teacher-policy-v3",
+  "source_generated_at": "2026-07-24T04:32:04.210853Z",
+  "window_start": "2016-07-24T00:00:00+08:00",
+  "window_end": "2026-07-24T23:59:59.999+08:00",
+  "supplied_teacher_names": 2,
+  "subject_directives": 2,
+  "unique_public_accounts": 1,
+  "acquisition_priority": "highest",
+  "grading_mode": "none",
+  "inventory_events": 2,
+  "unique_native_content_ids": 2,
+  "duplicate_native_content_groups": 0,
+  "cross_account_association_events": 0,
+  "recency_priority_events": 1,
+  "by_subject": {
+    "chemistry": 2
+  },
+  "by_teacher": {
+    "一化 / 杰哥": 2
+  },
+  "by_public_metadata_classification": {
+    "high_school_teaching": 1,
+    "pending_classification": 1
+  },
+  "by_publication_year": {
+    "2026": 2
+  },
+  "by_grade_stage": {
+    "g1": 1,
+    "unknown": 1
+  },
+  "by_revision_round": {
+    "daily": 1,
+    "unknown": 1
+  },
+  "topic_mapped_rows": 1,
+  "topic_unmapped_rows": 1,
+  "accounts_with_complete_public_window_pagination": 0,
+  "accounts_with_incomplete_public_window_pagination": 1,
+  "date_unknown_uploads": 0,
+  "recommendation_status": {
+    "pending_review": 2,
+    "approved": 0
+  },
+  "assets_downloaded": 0,
+  "raw_comments_stored": 0,
+  "subtitles_or_transcripts_stored": 0,
+  "exhaustive_claim": false,
+  "exhaustive_boundary": "This run records only new public account-scope items observed in the successful first page. Page 2 was blocked by HTTP 412; prior aggregate exclusions still lack a row-level ledger, so the account remains public_window_incomplete.",
+  "source_surface_count_audit": {
+    "account_reported_upload_total": 559,
+    "uploads_examined": 50,
+    "account_reported_vs_examined_gap": 509,
+    "within_window_uploads_examined": 50,
+    "exclusion_ledger_rows": 0,
+    "exclusion_audit_status": "current_probe_row_ledger_written_prior_aggregate_ledger_still_pending",
+    "exclusion_ledger_path": "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-observed-exclusions.jsonl",
+    "prior_account_inventory_rows": 527,
+    "observed_rows": 50,
+    "observed_rows_already_present": 48,
+    "delta_inventory_rows": 2,
+    "delta_native_content_ids": [
+      "BV1Ae9eBiEZr",
+      "BV1xngh6xEHx"
+    ],
+    "interpretation": "The delta contains only account-scope content IDs absent from the prior formal inventory. It does not erase or rewrite earlier observations."
+  },
+  "validation": {
+    "status": "passed",
+    "suppliedTeacherNames": 2,
+    "scopes": 1,
+    "inventoryRows": 2,
+    "uniqueNativeContentIds": 2,
+    "duplicateNativeContentGroups": 0,
+    "crossAccountAssociationEvents": 0,
+    "pendingClassificationRows": 1,
+    "recencyPolicy": "validated_exact_date_descending_per_topic",
+    "noQualityGrades": true,
+    "allHighestAcquisitionPriority": true,
+    "appendOnlySql": true
+  },
+  "sql_output": "D:\\PhD\\AI教育\\tmp\\methodology-teacher-video-follower-refresh-import.sql"
+}

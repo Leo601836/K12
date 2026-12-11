@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-07-24T03:43:35.696Z",
+  "policy_version": "user-priority-teacher-policy-v2",
+  "source_generated_at": "2026-07-24T02:47:21.215292Z",
+  "window_start": "2016-07-24T00:00:00+08:00",
+  "window_end": "2026-07-24T23:59:59.999+08:00",
+  "supplied_teacher_names": 22,
+  "subject_directives": 24,
+  "unique_public_accounts": 21,
+  "acquisition_priority": "highest",
+  "grading_mode": "none",
+  "inventory_events": 10894,
+  "unique_native_content_ids": 10876,
+  "duplicate_native_content_groups": 15,
+  "cross_account_association_events": 18,
+  "recency_priority_events": 6368,
+  "by_subject": {
+    "biology": 1600,
+    "chemistry": 2189,
+    "chinese": 779,
+    "english": 1256,
+    "geography": 1399,
+    "history": 1435,
+    "math": 1338,
+    "physics": 1349,
+    "politics": 451
+  },
+  "by_teacher": {
+    "安迎老师": 131,
+    "北大跳跳": 744,
+    "陈焕文": 38,
+    "定哥": 984,
+    "董腾": 204,
+    "高东辉": 796,
+    "黄夫人": 605,
+    "金晶": 205,
+    "李辉": 33,
+    "李林": 657,
+    "李政": 545,
+    "刘勖文老师": 451,
+    "清越": 321,
+    "石油": 537,
+    "万猛": 515,
+    "羊羊的地理教室": 817,
+    "一化 / 杰哥": 527,
+    "一数": 696,
+    "张鹏": 223,
+    "赵礼显": 642,
+    "free": 1223
+  },
+  "by_public_metadata_classification": {
+    "high_school_teaching": 10894
+  },
+  "by_publication_year": {
+    "2017": 5,
+    "2018": 46,
+    "2019": 306,
+    "2020": 798,
+    "2021": 1015,
+    "2022": 1666,
+    "2023": 1394,
+    "2024": 2116,
+    "2025": 2131,
+    "2026": 1417
+  },
+  "by_grade_stage": {
+    "g1": 776,
+    "g2": 309,
+    "g3": 4903,
+    "unknown": 5168
+  },
+  "by_revision_round": {
+    "daily": 1332,
+    "first_round": 457,
+    "second_round": 18,
+    "sprint": 893,
+    "third_round": 14,
+    "unknown": 8240
+  },
+  "topic_mapped_rows": 4899,
+  "topic_unmapped_rows": 5995,
+  "accounts_with_complete_public_window_pagination": 11,
+  "accounts_with_incomplete_public_window_pagination": 10,
+  "date_unknown_uploads": 0,
+  "recommendation_status": {
+    "pending_review": 10894,
+    "approved": 0
+  },
+  "assets_downloaded": 0,
+  "raw_comments_stored": 0,
+  "subtitles_or_transcripts_stored": 0,
+  "exhaustive_claim": false,
+  "exhaustive_boundary": "Covered only public videos enumerable from the resolved Bilibili account/list/search surfaces used in this run. Private, deleted, hidden, region-restricted, paid-only, deindexed, risk-control-blocked, and other-platform videos are not claimed as collected.",
+  "source_surface_count_audit": {
+    "account_reported_upload_total": 12118,
+    "uploads_examined": 11495,
+    "account_reported_vs_examined_gap": 623,
+    "cross_surface_additional_count_discrepancy": 222,
+    "cross_surface_details": [
+      {
+        "supplied_name": "定哥",
+        "resolved_display_name": "历史老师定哥",
+        "exact_author_search_vs_direct_archive_gap": 130
+      },
+      {
+        "supplied_name": "刘勖文老师",
+        "resolved_display_name": "刘勖雯政史地",
+        "exact_author_search_vs_direct_archive_gap": 92
+      }
+    ],
+    "known_surface_count_discrepancy_total": 845,
+    "examined_not_in_inventory_events": 601,
+    "exclusion_audit_status": "aggregate_only_row_level_ledger_pending",
+    "interpretation": "Count discrepancies may include non-high-school, deleted, hidden, restricted, deindexed, duplicate, or platform-statistics differences and are not a count of missing high-school videos."
+  },
+  "validation": {
+    "status": "passed",
+    "suppliedTeacherNames": 22,
+    "scopes": 21,
+    "inventoryRows": 10894,
+    "uniqueNativeContentIds": 10876,
+    "duplicateNativeContentGroups": 15,
+    "crossAccountAssociationEvents": 18,
+    "pendingClassificationRows": 0,
+    "recencyPolicy": "validated_exact_date_descending_per_topic",
+    "noQualityGrades": true,
+    "allHighestAcquisitionPriority": true,
+    "appendOnlySql": true
+  },
+  "sql_output": "D:\\PhD\\AI教育\\tmp\\methodology-teacher-video-inventory-import.sql"
+}

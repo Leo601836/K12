@@ -1,0 +1,53 @@
+{
+  "pipelineVersion": "methodology-multi-agent-pipeline-v1",
+  "contractVersion": "methodology-agent-contract-v1",
+  "inputVersion": "methodology-agent-pipeline-input-v1",
+  "pipelineId": "methodology-analysis-pipeline-dc8397f48e28f236",
+  "subject": "math",
+  "knowledgeNode": {
+    "id": "g3-math-sequences",
+    "title": "数列"
+  },
+  "knowledgeGraphReleaseId": null,
+  "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+  "generatedAt": "2026-07-26T11:11:42.031Z",
+  "readiness": {
+    "pipelineId": "methodology-analysis-pipeline-dc8397f48e28f236",
+    "subject": "math",
+    "knowledgeNodeId": "g3-math-sequences",
+    "teachers": [
+      {
+        "teacher": "赵礼显",
+        "inventoryEvents": 1,
+        "evidencePackets": 1,
+        "methodReadyInventoryEvents": 1,
+        "metadataOnlyInventoryEvents": 0
+      },
+      {
+        "teacher": "一数",
+        "inventoryEvents": 1,
+        "evidencePackets": 1,
+        "methodReadyInventoryEvents": 0,
+        "metadataOnlyInventoryEvents": 1
+      }
+    ],
+    "totals": {
+      "teachers": 2,
+      "inventoryEvents": 2,
+      "evidencePackets": 2,
+      "methodReadyInventoryEvents": 1,
+      "metadataOnlyInventoryEvents": 1
+    },
+    "canExecuteMethodAnalysis": true,
+    "gaps": []
+  },
+  "agents": {
+    "extractor": "methodology-extractor-agent-v1",
+    "fusion": "methodology-fusion-agent-v1",
+    "reviewer": "methodology-reviewer-agent-v1"
+  },
+  "status": "ready_for_model_execution",
+  "execution": "planned_not_run",
+  "persistence": "not_applied",
+  "gaps": []
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "gaokao-grading-process-supplement-v1",
+  "observedAt": "2026-08-28",
+  "scope": {
+    "gradeStage": "g3",
+    "track": "gaokao",
+    "subjectPriority": "math_subjective_items",
+    "examYear": 2026,
+    "baseInventory": "data/foundation/sources/gaokao-2026-grading-research-inventory.json"
+  },
+  "governance": {
+    "reviewStatus": "pending_review",
+    "productEligible": false,
+    "formalScoringAuthority": false,
+    "rightsStatus": "metadata_link_only",
+    "contentCaptureStatus": "link_only_no_content_copy",
+    "boundary": "These records describe public marking processes, trial-marking practices, score-review boundaries, or historical context. They are not item-level rubrics, released marking samples, or evidence of local leniency or strictness."
+  },
+  "records": [
+    {
+      "id": "grading-supplement-xinhua-2026-cross-region-process",
+      "proposedSourceId": "grading-source-xinhua-2026-cross-region-process",
+      "regionCode": "CN",
+      "regionName": "全国跨地区",
+      "artifactType": "marking_process",
+      "subjectScope": "math_and_all_subjects",
+      "sourceUrl": "https://www.news.cn/politics/20260622/e0991b4b68cd4bbb8f3df09ba11c8d1c/c.html",
+      "sourceTitle": "走进2026年高考评卷点：你的试卷怎么打分",
+      "originalPublisher": "新华社",
+      "hostingPublisher": "新华网",
+      "authorityCode": "XINHUA",
+      "sourceClass": "official_national_media",
+      "publishedAt": "2026-06-22",
+      "currentCycle": true,
+      "evidenceDepth": "detailed_cross_region_process",
+      "evidenceSummary": "公开报道覆盖北京、天津、重庆、山东、贵州等评卷点，说明试评、盲评、多评、质检和成绩校验流程；其中包含北京和天津数学主观题试评及多解法处理信息。",
+      "supportedClaims": [
+        "被报道地区存在公开可核验的试评、盲评、多评或质检流程",
+        "北京和天津数学主观题会结合实际解法在试评中细化评分办法"
+      ],
+      "unsupportedClaims": [
+        "报道覆盖全国31个地区",
+        "报道公开了逐题完整评分细则或评卷样卷",
+        "可从报道推断任一地区评分更宽或更严"
+      ],
+      "describesInternalTrialMarkingOrSample": true,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "仅保存链接元数据和短释义；不得复制内部样卷、评分细则或考生答卷。"
+    },
+    {
+      "id": "grading-supplement-hebei-2026-online-marking",
+      "proposedSourceId": "grading-source-hebei-2026-online-marking",
+      "regionCode": "CN-13",
+      "regionName": "河北",
+      "artifactType": "marking_process",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/ss/202606/20260610/2293717157.html",
+      "sourceTitle": "河北：2026年高考顺利结束",
+      "originalPublisher": "河北省教育考试院",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "HEBEEA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-06-10",
+      "currentCycle": true,
+      "evidenceDepth": "limited_process",
+      "evidenceSummary": "官方转载信息确认河北2026高考全部科目实行计算机网上评卷，并给出评卷启动时间。",
+      "supportedClaims": [
+        "河北2026高考全部科目实行计算机网上评卷"
+      ],
+      "unsupportedClaims": [
+        "河北主观题使用何种双评或仲裁规则",
+        "河北公开了数学评分细则或样卷",
+        "河北评分尺度相对其他地区更宽或更严"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "只能用于网上评卷存在性和时间背景，不能补写未公开的主观题质量规则。"
+    },
+    {
+      "id": "grading-supplement-hubei-2026-review-boundary",
+      "proposedSourceId": "grading-source-hubei-2026-review-boundary",
+      "regionCode": "CN-42",
+      "regionName": "湖北",
+      "artifactType": "score_review_access_boundary",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://www.hbea.edu.cn/html/2026-06/15955.html",
+      "sourceTitle": "湖北省2026年普通高考成绩公布时间及复核办法",
+      "originalPublisher": "湖北省教育考试院、湖北省教育厅招生办公室",
+      "hostingPublisher": "湖北省教育考试院",
+      "authorityCode": "HBEA",
+      "sourceClass": "provincial_exam_authority",
+      "publishedAt": "2026-06-20",
+      "currentCycle": true,
+      "evidenceDepth": "review_boundary_only",
+      "evidenceSummary": "文件明确成绩复核只核对答卷身份、扫描、漏评和统分，不复查评分标准执行宽严；答卷、图像和评卷信息按国家秘密事项管理。",
+      "supportedClaims": [
+        "湖北2026成绩复核不处理评分标准执行宽严",
+        "湖北考生不能查阅答卷、扫描图像和评卷信息"
+      ],
+      "unsupportedClaims": [
+        "湖北2026主观题双评阈值或仲裁流程",
+        "湖北公开了数学逐题评分细则或评卷样卷",
+        "湖北评分尺度相对全国标准的量化差异"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "该来源用于访问与复核边界，不得反向推导保密评分内容。"
+    },
+    {
+      "id": "grading-supplement-hubei-2024-math-process-history",
+      "proposedSourceId": "grading-source-hubei-2024-math-process-history",
+      "regionCode": "CN-42",
+      "regionName": "湖北",
+      "artifactType": "historical_marking_process",
+      "subjectScope": "math",
+      "sourceUrl": "https://jyt.hubei.gov.cn/bmdt/gxhptlm/mtjj/202406/t20240620_5243372.shtml",
+      "sourceTitle": "湖北50余万份数学卷如何打分？",
+      "originalPublisher": "湖北省教育厅转载公开报道",
+      "hostingPublisher": "湖北省教育厅",
+      "authorityCode": "HUBEI_EDU",
+      "sourceClass": "provincial_education_authority",
+      "publishedAt": "2024-06-20",
+      "currentCycle": false,
+      "evidenceDepth": "historical_math_detailed",
+      "evidenceSummary": "2024公开数学评卷现场说明试评、多解法补充、培训考核、评分曲线监控及双评至专家终评流程，只能作为历史方法背景。",
+      "supportedClaims": [
+        "湖北2024数学评卷公开采用试评、培训、双评和超阈值复评",
+        "湖北2024数学试评会补充标准答案之外的合理解法"
+      ],
+      "unsupportedClaims": [
+        "2024流程未变化地延续到2026",
+        "文章公开了2026逐题评分细则或样卷",
+        "可将历史流程直接作为2026产品地方评分规则"
+      ],
+      "describesInternalTrialMarkingOrSample": true,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "historical_public_marking_faq",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "历史证据必须标注年份；不得替代2026地方评分规则或输出地方宽严结论。"
+    },
+    {
+      "id": "grading-supplement-guangdong-2026-review-boundary",
+      "proposedSourceId": "grading-source-guangdong-2026-review-boundary",
+      "regionCode": "CN-44",
+      "regionName": "广东",
+      "artifactType": "score_review_access_boundary",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260623/2293840754.html",
+      "sourceTitle": "广东：关于2026年普通高考成绩发布有关工作安排的通知",
+      "originalPublisher": "广东省教育考试院",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "GDEE_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-06-23",
+      "currentCycle": true,
+      "evidenceDepth": "review_boundary_only",
+      "evidenceSummary": "文件确认广东2026评卷已完成，成绩复查仅处理统计、漏评和扫描准确性，不处理评分标准掌握宽严。",
+      "supportedClaims": [
+        "广东2026高考评卷已完成",
+        "广东成绩复查不处理评分标准掌握宽严"
+      ],
+      "unsupportedClaims": [
+        "广东主观题试评、双评或仲裁的具体执行方式",
+        "广东公开了数学逐题评分细则或样卷",
+        "广东评分尺度相对其他地区的量化差异"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "仅支持评卷完成与复查边界，不支持构造广东地方评分尺度。"
+    },
+    {
+      "id": "grading-supplement-guangxi-2026-process",
+      "proposedSourceId": "grading-source-guangxi-2026-process",
+      "regionCode": "CN-45",
+      "regionName": "广西",
+      "artifactType": "marking_process",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260514/2293472104-6.html",
+      "sourceTitle": "广西2026年普通高等学校招生工作实施细则",
+      "originalPublisher": "柳园清风（广西招生考试院官方发布渠道）",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "GXEEA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-05-14",
+      "currentCycle": true,
+      "evidenceDepth": "detailed_policy_process",
+      "evidenceSummary": "实施细则明确全科网上评卷、自治区招生考试院统一组织及骨干教师推荐机制，并明确评分参考属于保密资料、复核不处理评分宽严。",
+      "supportedClaims": [
+        "广西2026全国统考和选择性考试由自治区招生考试院统一组织网上评卷",
+        "广西2026评分参考按国家秘密范围管理",
+        "广西成绩复核不处理评分标准或细则宽严"
+      ],
+      "unsupportedClaims": [
+        "广西公开了逐题评分参考、执行细则或评卷样卷",
+        "广西主观题具体双评阈值",
+        "广西评分相对全国标准更宽或更严"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "只登记公开制度流程；评分参考和另文部署的实施方案不得采集或推断。"
+    },
+    {
+      "id": "grading-supplement-hainan-2026-process",
+      "proposedSourceId": "grading-source-hainan-2026-process",
+      "regionCode": "CN-46",
+      "regionName": "海南",
+      "artifactType": "marking_process",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260529/2293505726-4.html",
+      "sourceTitle": "2026年海南省普通高校招生实施办法",
+      "originalPublisher": "海南省考试局",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "HAINAN_EA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-05-29",
+      "currentCycle": true,
+      "evidenceDepth": "detailed_policy_process",
+      "evidenceSummary": "办法明确海南省考试局组织管理网上评卷、海南师范大学承评、答题卡采集与数据管理分工及骨干教师选派要求。",
+      "supportedClaims": [
+        "海南2026各学科答卷实行网上评卷",
+        "海南师范大学是2026高考评卷点并承担场地、设备和评卷管理",
+        "省考试局负责评卷教师选聘、答题卡采集、数据管理和技术指导"
+      ],
+      "unsupportedClaims": [
+        "海南公开了主观题双评阈值或数学给分细则",
+        "海南公开了逐题评分参考或评卷样卷",
+        "海南评分尺度相对其他地区的量化差异"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "公开实施办法不等于网上评卷管理实施细则全文，也不等于逐题评分材料。"
+    },
+    {
+      "id": "grading-supplement-hainan-2026-review-boundary",
+      "proposedSourceId": "grading-source-hainan-2026-review-boundary",
+      "regionCode": "CN-46",
+      "regionName": "海南",
+      "artifactType": "score_review_access_boundary",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260624/2293845973.html",
+      "sourceTitle": "海南：2026年普通高考成绩发布及查询公告",
+      "originalPublisher": "海南省考试局",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "HAINAN_EA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-06-23",
+      "currentCycle": true,
+      "evidenceDepth": "review_boundary_only",
+      "evidenceSummary": "公告列明成绩复核仅处理身份、漏评、统分、合成与成绩转换等问题，没有提供重新评阅或评分宽严审查。",
+      "supportedClaims": [
+        "海南2026成绩复核覆盖身份、漏评、统分、合成和转换错误"
+      ],
+      "unsupportedClaims": [
+        "海南成绩复核会重新评阅主观题",
+        "海南公开了评分标准、细则或评卷样卷"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "仅用于复核范围；不得把未明确事项解释为可公开评分材料。"
+    },
+    {
+      "id": "grading-supplement-guizhou-2026-process",
+      "proposedSourceId": "grading-source-guizhou-2026-process",
+      "regionCode": "CN-52",
+      "regionName": "贵州",
+      "artifactType": "marking_process",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202604/20260414/2293468279-6.html",
+      "sourceTitle": "贵州省2026年普通高校招生工作实施细则",
+      "originalPublisher": "贵州省招生考试院",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "GZEEA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-04-14",
+      "currentCycle": true,
+      "evidenceDepth": "detailed_policy_process",
+      "evidenceSummary": "实施细则明确贵州师范大学承评、按命题机构评分参考制定细则、培训评卷教师、开展试评、网上评卷与复查，并明确评分参考按国家秘密管理。",
+      "supportedClaims": [
+        "贵州2026由贵州师范大学高考评卷基地组织网上评卷",
+        "评卷组按命题机构评分参考制定评分细则并开展培训和试评",
+        "全国统考及省级统考评分参考按国家秘密范围管理"
+      ],
+      "unsupportedClaims": [
+        "贵州公开发布了执行中的评分细则、样卷或答卷",
+        "可从一把尺子量到底推断具体采分点",
+        "贵州评分尺度相对其他地区更宽或更严"
+      ],
+      "describesInternalTrialMarkingOrSample": true,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "只记录公开的试评和制度流程；不得请求、存储或展示国家秘密评分参考和执行细则。"
+    },
+    {
+      "id": "grading-supplement-qinghai-2026-process",
+      "proposedSourceId": "grading-source-qinghai-2026-process",
+      "regionCode": "CN-63",
+      "regionName": "青海",
+      "artifactType": "marking_process",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://www.qhnews.com/newscenter/system/2026/06/18/030570975.shtml",
+      "sourceTitle": "青海举办2026年高考“评卷开放日”活动",
+      "originalPublisher": "青海日报",
+      "hostingPublisher": "青海新闻网（青海省互联网新闻中心主办）",
+      "authorityCode": "QINGHAI_OFFICIAL_MEDIA",
+      "sourceClass": "official_provincial_media",
+      "publishedAt": "2026-06-18",
+      "currentCycle": true,
+      "evidenceDepth": "detailed_public_process",
+      "evidenceSummary": "公开开放日说明全科网上评卷、主观题2+1+1模式、匿名切题分发、封闭管理以及抽检和多轮校验流程。",
+      "supportedClaims": [
+        "青海2026所有主观题采用2+1+1评阅模式",
+        "答题图像按单题切割并匿名随机分发",
+        "分差超阈值进入三评，仍有争议进入专家终评"
+      ],
+      "unsupportedClaims": [
+        "各题具体双评阈值",
+        "青海公开了逐题评分细则或评卷样卷",
+        "青海评分尺度相对其他地区的量化差异"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "仅使用公开流程表述；阈值、评分参考和考生答卷均不采集。"
+    },
+    {
+      "id": "grading-supplement-qinghai-2026-review-boundary",
+      "proposedSourceId": "grading-source-qinghai-2026-review-boundary",
+      "regionCode": "CN-63",
+      "regionName": "青海",
+      "artifactType": "score_review_access_boundary",
+      "subjectScope": "all_subjects",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847524.html",
+      "sourceTitle": "青海：2026年普通高考成绩发布公告",
+      "originalPublisher": "青海省教育招生考试院",
+      "hostingPublisher": "教育部阳光高考信息平台",
+      "authorityCode": "QHEEA_VIA_CHSI",
+      "sourceClass": "official_central_republication",
+      "publishedAt": "2026-06-24",
+      "currentCycle": true,
+      "evidenceDepth": "review_boundary_only",
+      "evidenceSummary": "公告明确复核只处理身份、扫描、漏评、统分和合成，评分参考及评分细则宽严不在复核范围，考生不得查看答卷。",
+      "supportedClaims": [
+        "青海2026成绩复核不处理评分参考和评分细则宽严",
+        "考生不得查看答卷或答题卡"
+      ],
+      "unsupportedClaims": [
+        "青海评分参考或评分细则公开可得",
+        "可根据复核规则推断具体采分点"
+      ],
+      "describesInternalTrialMarkingOrSample": false,
+      "publiclyAccessibleItemRubricOrSample": false,
+      "proposedD1EvidenceScope": "public_marking_process",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false,
+      "verification": {
+        "status": "content_verified",
+        "method": "agent_reach_jina_reader",
+        "checkedAt": "2026-08-28"
+      },
+      "rightsReviewBoundary": "用于确认访问和复核边界；禁止以任何方式取得或还原未公开评分材料。"
+    }
+  ],
+  "targetedSearchGaps": [
+    {
+      "regionCode": "CN-22",
+      "regionName": "吉林",
+      "status": "no_new_qualifying_source",
+      "searchedAt": "2026-08-28",
+      "searchedAuthorities": [
+        "吉林省教育考试院",
+        "吉林省教育厅",
+        "吉林省人民政府",
+        "可能承担评卷的省内高校官方站点",
+        "教育部阳光高考信息平台"
+      ],
+      "reason": "本轮没有找到能说明2026普通高考数学或全科评卷流程、试评、多评或质量控制的可核验公开页面；报名、志愿、艺术体育或技术预算页面不能替代普通高考评卷流程证据。"
+    }
+  ]
+}

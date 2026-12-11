@@ -1,0 +1,462 @@
+{
+  "runVersion": "codex-three-agent-teaching-synthesis-v1",
+  "runId": "codex-g3-math-sequences-teaching-20260728",
+  "createdAt": "2026-07-28T15:56:45+08:00",
+  "executionMode": {
+    "orchestrator": "codex_desktop_subagents",
+    "agentCount": 3,
+    "externalLlmApiUsed": false,
+    "formalProviderPipelineExecuted": false
+  },
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "subject": "math",
+    "knowledgeGraphReleaseId": "kg-release-g3-gaokao-math-v1",
+    "knowledgeNodeId": "g3-math-sequences",
+    "coverageBoundary": "sequence_parent_and_five_child_nodes_only_not_all_g3_math"
+  },
+  "sourceSeparation": {
+    "teacherEvidence": "The existing teacher evidence supports only an example-to-analogous-practice activity sequence and a public course sequence with method labels.",
+    "platformSynthesis": "All executable algorithms, selection rules, self-checks, pitfalls, examples and child-node mappings below are new platform candidates produced by three-agent synthesis and are not attributed to a teacher.",
+    "humanApproval": "No human academic, rights, grade-boundary or recommendation approval is recorded by this run."
+  },
+  "agents": [
+    {
+      "role": "method_analyst",
+      "artifact": "reports/agent1-g3-sequences-method-extraction-2026-07-28.md",
+      "contribution": "提取数列通项、等差等比、构造、求和、单调最值和证明的方法结构与选择信号。"
+    },
+    {
+      "role": "teaching_mapper",
+      "artifact": "reports/agent2-g3-sequences-teaching-mapping-2026-07-28.md",
+      "contribution": "把方法挂到五个数列子知识点、考点和真实学生学习闭环。"
+    },
+    {
+      "role": "independent_reviewer",
+      "artifact": "reports/agent3-g3-sequences-independent-review-2026-07-28.md",
+      "contribution": "独立复核公式、适用边界、反例、自检和可能误导学生的表述。"
+    }
+  ],
+  "resolution": {
+    "agreementStatus": "three_agent_consensus_for_internal_candidate",
+    "contentStatus": "candidate_academic_review_required",
+    "recommendationStatus": "pending_review",
+    "productGateStatus": "internal_preview",
+    "studentFacingEligible": false,
+    "publicationEligible": false,
+    "allowedUse": "protected_internal_student_interface_preview_only"
+  },
+  "studentProjection": {
+    "title": "高考数学数列：做题方法库",
+    "subtitle": "先识别结构，再选择方法；每一步都用边界条件和代回验证收口。",
+    "sourceLabel": "平台三 Agent 教学综合候选，不归因于任何教师",
+    "statusLabel": "待教研审核 · 仅内部学生界面预演",
+    "workflow": [
+      {
+        "step": 1,
+        "title": "定边界",
+        "action": "圈出 n 的范围、首项、参数范围，以及分母、根式、对数等有定义条件。"
+      },
+      {
+        "step": 2,
+        "title": "列关系",
+        "action": "分清题目给的是通项、Sₙ、递推、等差等比条件，还是单调、最值与证明目标。"
+      },
+      {
+        "step": 3,
+        "title": "证结构",
+        "action": "用差、比、相邻部分和或代数变形证明结构，不能只看前几项猜规律。"
+      },
+      {
+        "step": 4,
+        "title": "选工具",
+        "action": "加法型用累加，乘法型用累乘，一次递推考虑平移，和式按乘积、分式或周期结构选法。"
+      },
+      {
+        "step": 5,
+        "title": "拆特例",
+        "action": "单独检查 n=1、q=1、p=1、零项、分母为零、参数端点和整数下标。"
+      },
+      {
+        "step": 6,
+        "title": "双重自检",
+        "action": "通项检查初值与原递推；和式检查首项与相邻两项之差，最后回答题目真正所问。"
+      }
+    ],
+    "selectionGuide": [
+      {
+        "signal": "已知 Sₙ 或 aₙ、Sₙ 混合关系",
+        "choose": "相邻作差：a₁=S₁，n≥2 时 aₙ=Sₙ-Sₙ₋₁",
+        "check": "先验首项；若公式在 n=1 不成立，保留分段通项。"
+      },
+      {
+        "signal": "aₙ₊₁-aₙ=f(n)",
+        "choose": "累加法",
+        "check": "求和下标通常从 1 到 n-1，共 n-1 个增量。"
+      },
+      {
+        "signal": "aₙ₊₁/aₙ=g(n)，且相关项非零",
+        "choose": "累乘法",
+        "check": "先确认没有零项和非法分母，再写乘积上下界。"
+      },
+      {
+        "signal": "aₙ₊₁=paₙ+q",
+        "choose": "p≠1 时配固定点并构造等比数列；p=1 时直接累加",
+        "check": "固定点 L=q/(1-p)，令 bₙ=aₙ-L 后必须代回验证。"
+      },
+      {
+        "signal": "已证明为等差或等比，条件集中在若干项与前 n 项和",
+        "choose": "基本量法：统一到 a₁、d 或 a₁、q",
+        "check": "等比求和必须分 q=1 与 q≠1。"
+      },
+      {
+        "signal": "线性因子 × 固定公比的幂",
+        "choose": "错位相减",
+        "check": "写出前两项和末两项，对齐后再相减；q=1 时换方法。"
+      },
+      {
+        "signal": "分式能写成 uₖ-uₖ₊ᵣ",
+        "choose": "裂项相消",
+        "check": "先通分验证；间隔为 r 时通常保留前后各 r 组边界项。"
+      },
+      {
+        "signal": "问单调、最大最小项、部分和最值或对所有 n 的证明",
+        "choose": "作差；正项时可作比；证明题按归纳、比较或构造选择",
+        "check": "连续临界值只用于定位，最终比较相邻整数下标和端点。"
+      }
+    ],
+    "methods": [
+      {
+        "id": "sequence-recurrence-general-term",
+        "sourceClass": "platform_synthesis",
+        "knowledgeNodeId": "g3-math-sequence-recurrence",
+        "knowledgePoint": "概念、递推与通项",
+        "learningGoal": "把前 n 项和或递推关系稳定地转化为通项，并能证明结果满足初值和原递推。",
+        "examPoints": ["数列递推", "数列通项", "aₙ 与 Sₙ", "累加法", "累乘法"],
+        "questionTypes": ["选择", "填空", "解答"],
+        "techniques": ["Sₙ 相邻作差", "累加", "累乘"],
+        "signals": [
+          "题目直接给出 Sₙ=f(n)",
+          "递推式可整理为相邻两项的差",
+          "递推式可整理为相邻两项的乘法关系"
+        ],
+        "steps": [
+          {
+            "title": "先处理首项",
+            "action": "写出 a₁=S₁；不要在没有定义 S₀ 时把相邻作差直接用到 n=1。"
+          },
+          {
+            "title": "识别递推类型",
+            "action": "n≥2 时用 aₙ=Sₙ-Sₙ₋₁；差分型累加，乘法型累乘。"
+          },
+          {
+            "title": "计算并还原",
+            "action": "严格写出求和或乘积的上下界；若用了辅助量，最后恢复 aₙ。"
+          },
+          {
+            "title": "决定是否分段",
+            "action": "检查得到的 n≥2 表达式在 n=1 是否也成立，不成立就保留分段。"
+          },
+          {
+            "title": "代回验证",
+            "action": "用 n=1、n=2 和一般 n 同时检查初值与原递推。"
+          }
+        ],
+        "tips": [
+          "把 Sₙ 看作累计量，aₙ 是相邻累计量的增量。",
+          "累加或累乘通常包含 n-1 个增量/因子，下标常从 1 到 n-1。"
+        ],
+        "selfChecks": [
+          "a₁ 是否等于 S₁？",
+          "用通项算出的 a₂ 是否与递推直接算得一致？",
+          "通项是否满足原递推，而不只是满足变形后的式子？"
+        ],
+        "pitfalls": [
+          "把 aₙ 写成 Sₙ₊₁-Sₙ。",
+          "漏掉 n=1 的首项边界。",
+          "累加或累乘上下界错一位。"
+        ],
+        "boundaries": [
+          "相除前要证明相关项非零。",
+          "有限个前项只能帮助猜测，不能代替通项证明。"
+        ],
+        "workedExample": {
+          "question": "已知 Sₙ=n²+n，求 aₙ。",
+          "walkthrough": [
+            "a₁=S₁=2。",
+            "n≥2 时，aₙ=Sₙ-Sₙ₋₁=(n²+n)-[(n-1)²+(n-1)]=2n。",
+            "2n 在 n=1 时也等于 2，因此可合并为 aₙ=2n。",
+            "用 a₁+a₂=2+4=6=S₂ 完成自检。"
+          ]
+        }
+      },
+      {
+        "id": "sequence-arithmetic-geometric-basic-quantities",
+        "sourceClass": "platform_synthesis",
+        "knowledgeNodeId": "g3-math-arithmetic-geometric",
+        "knowledgePoint": "等差与等比数列",
+        "learningGoal": "先证明数列结构，再用基本量法统一处理通项、前 n 项和和下标性质。",
+        "examPoints": ["等差数列", "等比数列", "前 n 项和", "基本量法", "下标性质"],
+        "questionTypes": ["选择", "填空", "解答"],
+        "techniques": ["基本量法", "中项/下标性质", "特殊参数分类"],
+        "signals": [
+          "题目明确给出等差或等比",
+          "能证明相邻差为常数或相邻比为常数",
+          "条件由 aₘ、aₙ、Sₖ 等基本量组成"
+        ],
+        "steps": [
+          {
+            "title": "证明结构",
+            "action": "先由定义或递推证明等差/等比，不能只看若干项的外观。"
+          },
+          {
+            "title": "设基本量",
+            "action": "等差设 a₁、d；等比设 a₁、q。"
+          },
+          {
+            "title": "翻译条件",
+            "action": "把所有项和前 n 项和统一写成基本量方程。"
+          },
+          {
+            "title": "分类求解",
+            "action": "处理 q=1、零项、符号或参数端点等特殊分支。"
+          },
+          {
+            "title": "回到目标",
+            "action": "求出基本量后继续计算题目所问，并用原条件复核。"
+          }
+        ],
+        "tips": [
+          "条件对称时可用下标性质简化；条件不对称时基本量法更稳。",
+          "等差的同下标和对应项相加，等比的同下标和对应项相乘，二者不要混用。"
+        ],
+        "selfChecks": [
+          "等差的相邻差是否恒为 d？",
+          "等比的相邻比是否恒为 q，且相除是否合法？",
+          "S₁ 是否退化为 a₁，q=1 时是否退化为常数列求和？"
+        ],
+        "pitfalls": [
+          "等比求和漏掉 q=1 分支。",
+          "把等比下标性质误写成项的和相等。",
+          "只凭少量项的巧合认定整个数列类型。"
+        ],
+        "boundaries": [
+          "使用等差/等比公式前必须先确认结构成立。",
+          "用比值或除法变形时必须检查零项。"
+        ],
+        "workedExample": {
+          "question": "等差数列中 a₃=5，a₇=13，求 S₁₀。",
+          "walkthrough": [
+            "由 a₇-a₃=4d=8，得 d=2。",
+            "a₁=a₃-2d=1。",
+            "S₁₀=10/2×[2a₁+9d]=5×20=100。",
+            "回查 a₇=1+6×2=13，与原条件一致。"
+          ]
+        }
+      },
+      {
+        "id": "sequence-transformation-auxiliary-sequence",
+        "sourceClass": "platform_synthesis",
+        "knowledgeNodeId": "g3-math-sequence-transformation",
+        "knowledgePoint": "构造新数列与特征结构",
+        "learningGoal": "把一次仿射、倒数或其他可逆递推转化为熟悉的等差/等比结构，并完整还原。",
+        "examPoints": ["构造数列", "递推变形", "待定系数", "换元法", "数列取倒数"],
+        "questionTypes": ["填空", "解答"],
+        "techniques": ["配固定点", "构造等比辅助数列", "倒数变换"],
+        "signals": [
+          "递推形如 aₙ₊₁=paₙ+q",
+          "分式递推取倒数后可能出现常差",
+          "递推中存在可通过平移消去的固定常数"
+        ],
+        "steps": [
+          {
+            "title": "写清定义域",
+            "action": "先检查原递推分母、零项和变换是否有定义。"
+          },
+          {
+            "title": "确定目标结构",
+            "action": "目标是让辅助数列成为等差或等比，而不是为了构造而构造。"
+          },
+          {
+            "title": "选择可逆变换",
+            "action": "p≠1 时解 L=pL+q，并令 bₙ=aₙ-L；倒数法则先证明 aₙ≠0。"
+          },
+          {
+            "title": "求辅助通项",
+            "action": "先算 b₁，再按已知结构求 bₙ。"
+          },
+          {
+            "title": "还原并验证",
+            "action": "恢复 aₙ，检查初值、原递推和变换可逆条件。"
+          }
+        ],
+        "tips": [
+          "配常数不要硬背符号，直接让固定点满足 L=pL+q。",
+          "若 p=1，固定点公式失效，原递推直接转为累加。"
+        ],
+        "selfChecks": [
+          "b₁ 是否由原始 a₁ 正确计算？",
+          "bₙ 的通项还原后是否满足原递推？",
+          "倒数、平方、开方或对数变换是否产生增根、失根或非法值？"
+        ],
+        "pitfalls": [
+          "把 bₙ=aₙ+c 当成所有递推的万能方法。",
+          "p=1 时仍除以 1-p。",
+          "求出辅助数列后忘记还原或还原符号错误。"
+        ],
+        "boundaries": [
+          "只有代入后确实得到已知结构，构造才有效。",
+          "取倒数、对数等变换必须先证明定义域并在最后回代。"
+        ],
+        "workedExample": {
+          "question": "a₁=1，aₙ₊₁=2aₙ+3，求 aₙ。",
+          "walkthrough": [
+            "固定点满足 L=2L+3，故 L=-3。",
+            "令 bₙ=aₙ-L=aₙ+3，则 bₙ₊₁=2bₙ。",
+            "b₁=4，所以 bₙ=4·2ⁿ⁻¹=2ⁿ⁺¹。",
+            "还原得 aₙ=2ⁿ⁺¹-3，并用 n=1 与原递推复核。"
+          ]
+        }
+      },
+      {
+        "id": "sequence-sum-by-structure",
+        "sourceClass": "platform_synthesis",
+        "knowledgeNodeId": "g3-math-sequence-sum",
+        "knowledgePoint": "错位、裂项与分组求和",
+        "learningGoal": "根据通项结构选择公式、分组、倒序、错位或裂项，并完整控制首尾项。",
+        "examPoints": ["错位相减", "裂项相消", "分组求和", "倒序相加", "数列求和"],
+        "questionTypes": ["填空", "解答"],
+        "techniques": ["直接公式", "分组/倒序", "错位相减", "裂项相消"],
+        "signals": [
+          "通项是若干简单结构之和或按周期变化",
+          "线性/多项式因子乘固定公比的幂",
+          "分式可严格写成 uₖ-uₖ₊ᵣ"
+        ],
+        "steps": [
+          {
+            "title": "展开识别",
+            "action": "写出前两三项和末两项，确认乘积、分式、周期或首尾配对结构。"
+          },
+          {
+            "title": "选择方法",
+            "action": "可拆则分组；配对和恒定则倒序；线性×等比用错位；差结构用裂项。"
+          },
+          {
+            "title": "明确项数与对齐",
+            "action": "标出求和范围、总项数以及错位或裂项后的下标对应关系。"
+          },
+          {
+            "title": "保留边界项",
+            "action": "先写未消去的首项和末项，再化简中间部分。"
+          },
+          {
+            "title": "用小 n 验证",
+            "action": "检查 T₁=首项，并验证 Tₙ-Tₙ₋₁ 等于原通项。"
+          }
+        ],
+        "tips": [
+          "错位时固定原式在上、移位式在下，先决定做 Tₙ-qTₙ 还是 qTₙ-Tₙ。",
+          "裂项间隔为 r 时通常保留前后各 r 组，不能机械地只留一首一尾。",
+          "分组要额外处理不完整周期的余项。"
+        ],
+        "selfChecks": [
+          "首项、末项和总项数是否完整？",
+          "裂项重新通分后是否回到原通项？",
+          "错位后的指数是否真的对齐，q=1 是否已换用其他方法？"
+        ],
+        "pitfalls": [
+          "两式未对齐就相减。",
+          "裂项漏系数或漏边界项。",
+          "奇偶/周期分组漏掉最后的余项。"
+        ],
+        "boundaries": [
+          "看到乘积不等于一定用错位；看到分式不等于一定能裂项。",
+          "任何等比求和都要单独处理 q=1。"
+        ],
+        "workedExample": {
+          "question": "求 Tₙ=Σ(k=1 到 n) 1/[k(k+1)]。",
+          "walkthrough": [
+            "先验证 1/[k(k+1)]=1/k-1/(k+1)。",
+            "展开得 (1-1/2)+(1/2-1/3)+…+(1/n-1/(n+1))。",
+            "中间项相消，保留 Tₙ=1-1/(n+1)=n/(n+1)。",
+            "用 T₁=1/2 和 Tₙ-Tₙ₋₁=1/[n(n+1)] 自检。"
+          ]
+        }
+      },
+      {
+        "id": "sequence-properties-proof",
+        "sourceClass": "platform_synthesis",
+        "teacherEvidenceCoverage": "none",
+        "knowledgeNodeId": "g3-math-sequence-proof",
+        "knowledgePoint": "单调、最值与不等式证明",
+        "learningGoal": "用差、正项比值、部分和增量或数学归纳法处理离散单调、整数最值和综合证明。",
+        "examPoints": ["数列单调性", "数列最值", "数列不等式", "数学归纳法", "单调有界"],
+        "questionTypes": ["填空", "解答", "证明"],
+        "techniques": ["相邻项作差", "正项作比", "部分和增量", "数学归纳法"],
+        "signals": [
+          "题目问递增、递减、最大项或最小项",
+          "题目问前 n 项和的最大/最小",
+          "结论要求对所有正整数成立"
+        ],
+        "steps": [
+          {
+            "title": "选比较量",
+            "action": "优先算 aₙ₊₁-aₙ；只有已知正项时才直接比较 aₙ₊₁/aₙ 与 1。"
+          },
+          {
+            "title": "解符号与临界位置",
+            "action": "在正整数范围内判断符号；实数临界点只用于定位。"
+          },
+          {
+            "title": "检查相邻整数",
+            "action": "比较临界值两侧整数和区间端点，确认是否存在并列最值。"
+          },
+          {
+            "title": "处理部分和或证明",
+            "action": "Sₙ-Sₙ₋₁=aₙ；归纳法要写起点、假设、k→k+1 推导和结论。"
+          },
+          {
+            "title": "复核条件",
+            "action": "检查乘除时的符号、等号条件、分母以及严格/非严格不等号。"
+          }
+        ],
+        "tips": [
+          "aₙ 的正负控制 Sₙ 的增减，不等于控制 aₙ 自身的增减。",
+          "归纳假设必须在 k→k+1 的推导里真正被使用。",
+          "离散最值最终比较整数下标，不能把连续函数的顶点直接当答案。"
+        ],
+        "selfChecks": [
+          "比值法是否已经证明所有相关项为正？",
+          "临界点左右整数和端点是否都比较过？",
+          "归纳起点与递推有效范围是否一致？"
+        ],
+        "pitfalls": [
+          "负项数列中看到比值大于 1 就判断递增。",
+          "把实数临界点直接写成数列下标。",
+          "只验证前几项或在归纳步骤中循环使用待证结论。"
+        ],
+        "boundaries": [
+          "当前教师证据不覆盖该节点；本卡完全是平台独立数学候选。",
+          "单调有界、放缩和归纳结论必须逐题审核，不能写成万能模板。"
+        ],
+        "workedExample": {
+          "question": "aₙ=7-2n，求前 n 项和 Sₙ 的最大值位置。",
+          "walkthrough": [
+            "Sₙ-Sₙ₋₁=aₙ=7-2n。",
+            "a₁、a₂、a₃ 为正，a₄ 起为负，所以 Sₙ 先增后减。",
+            "最大值在 n=3 处；S₃=5+3+1=9。",
+            "比较 S₂=8、S₃=9、S₄=8，确认离散转折。"
+          ]
+        }
+      }
+    ],
+    "practiceFlow": [
+      "先只判断题目结构和应选方法，不立即计算。",
+      "完成一题有逐步揭示的标准例题。",
+      "完成一题保持结构、改变数字或符号的同构练习。",
+      "完成一题改变表征或混入相似方法的迁移题。",
+      "最后完成无平台提示的独立再测；单次正确不等于已经掌握。"
+    ]
+  }
+}

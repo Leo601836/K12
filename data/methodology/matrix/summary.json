@@ -1,0 +1,16 @@
+{
+  "matrix_version": "methodology-matrix-v1",
+  "source_registry_version": "methodology-sources-v1",
+  "window_from": "2023-07-22",
+  "window_to": "2026-07-22",
+  "subjects": 10,
+  "major_topics": 302,
+  "leaf_topics": 906,
+  "curated_major_topics": 27,
+  "curated_leaf_topics": 81,
+  "fallback_leaf_topics": 825,
+  "source_lanes": 3,
+  "intents": 3,
+  "applicable_query_cells": 8154,
+  "output_directory": "D:\\PhD\\AI教育\\data\\methodology\\matrix"
+}

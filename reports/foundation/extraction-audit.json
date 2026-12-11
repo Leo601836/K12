@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-07-22T12:43:18.866331+00:00",
+  "records": 8667,
+  "downloaded_records": 228,
+  "extraction_statuses": {
+    "archive_validated": 20,
+    "ocr_required": 114,
+    "text_extracted": 94
+  },
+  "errors": []
+}

@@ -1,0 +1,81 @@
+{
+  "evidencePacketVersion": "methodology-public-evidence-v2",
+  "retentionPolicy": "link_only_minimum_necessary_no_raw_source_retention",
+  "packets": [
+    {
+      "id": "evidence-bv1jmykznerg-public-description-20260727",
+      "evidenceSchemaVersion": "v2",
+      "inventoryEventId": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+      "releaseId": "kg-release-g3-gaokao-math-v1",
+      "nodeId": "g3-math-sequences",
+      "evidenceClass": "public_description",
+      "observedAt": "2026-07-26T16:07:13.4161486Z",
+      "sourceUrl": "https://www.bilibili.com/video/BV1JmYKznErg",
+      "sourceLocator": {
+        "backend": "agent-reach:bili-cli",
+        "contentId": "BV1JmYKznErg",
+        "field": "data.video.description",
+        "schemaVersion": "1"
+      },
+      "summary": "公开视频简介说明主题为“构造数列求通项”，并给出“先练习若干例题，再做同类题型”的学习活动顺序；它没有公开构造对象、代数步骤、适用条件、自检点或效果证据。",
+      "sourceTextLength": 579,
+      "sourceTextSha256": "de5d72ec8fe0dfcc1231082dba7808b2c60268583b5a0818ba8323495fbff131",
+      "summarySha256": "d975bba6391e8e249a2dc14cfb30c2d16a7803c57a9e232d8add6bbabdb5cc2e",
+      "observationSha256": "002ca91bf971e175e42723aed5590eef38ee956448cffe79502eeb4c14bb2c6a",
+      "evidenceDigest": "002ca91bf971e175",
+      "supportsMethodSteps": true,
+      "supportBoundary": "learning_activity_sequence_only",
+      "rightsClass": "link_only",
+      "privacyClass": "public_non_personal_learning_content",
+      "authorized": false,
+      "authorizationBasis": "public_platform_metadata_link_only_no_analysis_license",
+      "sourceTextRetention": "not_retained_hash_computed_at_observation",
+      "reviewStatus": "candidate_academic_review_required",
+      "recommendationStatus": "pending_review",
+      "retentionExclusions": [
+        "原始简介",
+        "推广领取链接",
+        "联系方式",
+        "视频、音频、字幕与评论"
+      ]
+    },
+    {
+      "id": "evidence-bv1ce411e7mx-public-chapter-sequence-20260727",
+      "evidenceSchemaVersion": "v2",
+      "inventoryEventId": "methodology-teacher-video-inventory-28ee682a3a781f0f8a71",
+      "releaseId": "kg-release-g3-gaokao-math-v1",
+      "nodeId": "g3-math-sequences",
+      "evidenceClass": "public_chapter",
+      "observedAt": "2026-07-26T16:11:03.9270242Z",
+      "sourceUrl": "https://www.bilibili.com/video/BV1cE411E7mx",
+      "sourceLocator": {
+        "backend": "bilibili-public-api",
+        "contentId": "BV1cE411E7mx",
+        "endpoint": "/x/web-interface/view",
+        "field": "data.pages[].part",
+        "pageRange": [1, 15]
+      },
+      "summary": "公开视频分P仅证明课程编排：数列概念与表示→等差概念/前n项和/习题→等比概念/前n项和→累加法→累乘法→待定系数与换元法求通项→和与通项关系→An、Sn混搭→错位相减→裂项相消→倒序相加与分组求和。分P标题不包含这些方法的内部算法、适用条件或自检点。",
+      "sourceTextLength": 1130,
+      "sourceTextSha256": "c755be01d41d08f8d58af7b7177c6f2d547b6e8bc9f31a77eb7c43f93b40ff5d",
+      "summarySha256": "d13d6afb585edce30a45eeb8ec952edb9de13c34f1a6671089cb81390f1051de",
+      "observationSha256": "9e7c6d9580360bf7c9bb5b76f17a4479c20cf52f524af8443080f16ffc774109",
+      "evidenceDigest": "9e7c6d9580360bf7",
+      "supportsMethodSteps": true,
+      "supportBoundary": "course_sequence_and_method_labels_only",
+      "rightsClass": "link_only",
+      "privacyClass": "public_non_personal_learning_content",
+      "authorized": false,
+      "authorizationBasis": "public_platform_metadata_link_only_no_analysis_license",
+      "sourceTextRetention": "not_retained_hash_computed_at_observation",
+      "reviewStatus": "candidate_academic_review_required",
+      "recommendationStatus": "pending_review",
+      "retentionExclusions": [
+        "完整 API 响应",
+        "cid、时长与互动指标",
+        "简介中的推广联系方式",
+        "视频、音频、字幕与评论"
+      ]
+    }
+  ]
+}

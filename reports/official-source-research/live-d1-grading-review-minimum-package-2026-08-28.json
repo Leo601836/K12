@@ -1,0 +1,848 @@
+{
+  "schemaVersion": "grading-live-d1-human-review-package-v1",
+  "generatedFrom": "data/foundation/sources/gaokao-2026-grading-process-supplement.pending.json",
+  "observedAt": "2026-08-28",
+  "status": "pending_human_review",
+  "productEligible": false,
+  "formalScoringAuthority": false,
+  "sourceTaskCount": 11,
+  "summary": {
+    "baseInventoryRegionSlots": 31,
+    "baseInventoryRecordCount": 96,
+    "newSourceCount": 11,
+    "newUniqueSourceUrlCount": 11,
+    "newCurrentProcessRegions": [
+      "CN-13",
+      "CN-45",
+      "CN-46",
+      "CN-52",
+      "CN-63"
+    ],
+    "newReviewBoundaryRegions": [
+      "CN-42",
+      "CN-44",
+      "CN-46",
+      "CN-63"
+    ],
+    "newHistoricalMathRegions": [
+      "CN-42"
+    ],
+    "candidateCurrentProcessRegionCountAfterSupplement": 28,
+    "remainingNoCurrentProcess": [
+      "CN-22",
+      "CN-42",
+      "CN-44"
+    ],
+    "publiclyAccessibleItemLevelRubricOrSampleCount": 0,
+    "pendingReviewCount": 11,
+    "productEligibleCount": 0,
+    "formalScoringAuthorityCount": 0
+  },
+  "digestContract": {
+    "version": "grading-source-immutable-fields-v1",
+    "algorithm": "sha256",
+    "serialization": "UTF-8 JSON.stringify of the ordered canonicalPayload object",
+    "fields": [
+      "authority_code",
+      "partition_id",
+      "exam_year",
+      "title",
+      "source_url",
+      "source_kind",
+      "evidence_scope",
+      "published_at",
+      "observed_at",
+      "rights_status",
+      "content_capture_status",
+      "formal_scoring_authority",
+      "notes"
+    ],
+    "zeroDigestMeansUnbound": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "minimumExecutionOrder": [
+    "Human opens the source page and records every required assertion with a traceable reviewer reference.",
+    "Insert the source row as pending_review with the all-zero unbound digest.",
+    "Bind content_digest exactly once to the package SHA-256.",
+    "Append the matching grading_standard_review_events row; never update or delete an event.",
+    "Only then change source review_status to the human decision.",
+    "Do not create a regional product profile until exact paper mapping, source links, profile content, and separate human decisions are all ready."
+  ],
+  "tasks": [
+    {
+      "taskId": "review-grading-supplement-xinhua-2026-cross-region-process",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-xinhua-2026-cross-region-process",
+      "evidenceDepth": "detailed_cross_region_process",
+      "subjectScope": "math_and_all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-xinhua-2026-cross-region-process",
+        "authority_code": "XINHUA",
+        "partition_id": "partition-national",
+        "exam_year": 2026,
+        "title": "走进2026年高考评卷点：你的试卷怎么打分",
+        "source_url": "https://www.news.cn/politics/20260622/e0991b4b68cd4bbb8f3df09ba11c8d1c/c.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-22",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "公开报道覆盖北京、天津、重庆、山东、贵州等评卷点，说明试评、盲评、多评、质检和成绩校验流程；其中包含北京和天津数学主观题试评及多解法处理信息。 边界：仅保存链接元数据和短释义；不得复制内部样卷、评分细则或考生答卷。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "XINHUA",
+          "partition_id": "partition-national",
+          "exam_year": 2026,
+          "title": "走进2026年高考评卷点：你的试卷怎么打分",
+          "source_url": "https://www.news.cn/politics/20260622/e0991b4b68cd4bbb8f3df09ba11c8d1c/c.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-22",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "公开报道覆盖北京、天津、重庆、山东、贵州等评卷点，说明试评、盲评、多评、质检和成绩校验流程；其中包含北京和天津数学主观题试评及多解法处理信息。 边界：仅保存链接元数据和短释义；不得复制内部样卷、评分细则或考生答卷。"
+        },
+        "sha256": "a1b8c24d77515656ed161daea74e60931da833248331896d9e2a48d54b0815d8"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "math_academic_scope_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-xinhua-2026-cross-region-process",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "a1b8c24d77515656ed161daea74e60931da833248331896d9e2a48d54b0815d8",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-hebei-2026-online-marking",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-hebei-2026-online-marking",
+      "evidenceDepth": "limited_process",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-hebei-2026-online-marking",
+        "authority_code": "HEBEEA_VIA_CHSI",
+        "partition_id": "partition-hebei",
+        "exam_year": 2026,
+        "title": "河北：2026年高考顺利结束",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/ss/202606/20260610/2293717157.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-10",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "官方转载信息确认河北2026高考全部科目实行计算机网上评卷，并给出评卷启动时间。 边界：只能用于网上评卷存在性和时间背景，不能补写未公开的主观题质量规则。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "HEBEEA_VIA_CHSI",
+          "partition_id": "partition-hebei",
+          "exam_year": 2026,
+          "title": "河北：2026年高考顺利结束",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/ss/202606/20260610/2293717157.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-10",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "官方转载信息确认河北2026高考全部科目实行计算机网上评卷，并给出评卷启动时间。 边界：只能用于网上评卷存在性和时间背景，不能补写未公开的主观题质量规则。"
+        },
+        "sha256": "2270c0f8174a40691437e0b7edc0a51bd92982b4db2b32b4e61b820975fe1c15"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-hebei-2026-online-marking",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "2270c0f8174a40691437e0b7edc0a51bd92982b4db2b32b4e61b820975fe1c15",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-hubei-2026-review-boundary",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-hubei-2026-review-boundary",
+      "evidenceDepth": "review_boundary_only",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-hubei-2026-review-boundary",
+        "authority_code": "HBEA",
+        "partition_id": "partition-hubei",
+        "exam_year": 2026,
+        "title": "湖北省2026年普通高考成绩公布时间及复核办法",
+        "source_url": "https://www.hbea.edu.cn/html/2026-06/15955.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-20",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "文件明确成绩复核只核对答卷身份、扫描、漏评和统分，不复查评分标准执行宽严；答卷、图像和评卷信息按国家秘密事项管理。 边界：该来源用于访问与复核边界，不得反向推导保密评分内容。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "HBEA",
+          "partition_id": "partition-hubei",
+          "exam_year": 2026,
+          "title": "湖北省2026年普通高考成绩公布时间及复核办法",
+          "source_url": "https://www.hbea.edu.cn/html/2026-06/15955.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-20",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "文件明确成绩复核只核对答卷身份、扫描、漏评和统分，不复查评分标准执行宽严；答卷、图像和评卷信息按国家秘密事项管理。 边界：该来源用于访问与复核边界，不得反向推导保密评分内容。"
+        },
+        "sha256": "33ca5a5b2b9b07c8f864aed7ea70eb16a4515b57b4c8c840e4aa7072c3c91eb6"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-hubei-2026-review-boundary",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "33ca5a5b2b9b07c8f864aed7ea70eb16a4515b57b4c8c840e4aa7072c3c91eb6",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-hubei-2024-math-process-history",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-hubei-2024-math-process-history",
+      "evidenceDepth": "historical_math_detailed",
+      "subjectScope": "math",
+      "currentCycle": false,
+      "proposedSourceRow": {
+        "id": "grading-source-hubei-2024-math-process-history",
+        "authority_code": "HUBEI_EDU",
+        "partition_id": "partition-hubei",
+        "exam_year": 2024,
+        "title": "湖北50余万份数学卷如何打分？",
+        "source_url": "https://jyt.hubei.gov.cn/bmdt/gxhptlm/mtjj/202406/t20240620_5243372.shtml",
+        "source_kind": "official_public_process",
+        "evidence_scope": "historical_public_marking_faq",
+        "published_at": "2024-06-20",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "2024公开数学评卷现场说明试评、多解法补充、培训考核、评分曲线监控及双评至专家终评流程，只能作为历史方法背景。 边界：历史证据必须标注年份；不得替代2026地方评分规则或输出地方宽严结论。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "HUBEI_EDU",
+          "partition_id": "partition-hubei",
+          "exam_year": 2024,
+          "title": "湖北50余万份数学卷如何打分？",
+          "source_url": "https://jyt.hubei.gov.cn/bmdt/gxhptlm/mtjj/202406/t20240620_5243372.shtml",
+          "source_kind": "official_public_process",
+          "evidence_scope": "historical_public_marking_faq",
+          "published_at": "2024-06-20",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "2024公开数学评卷现场说明试评、多解法补充、培训考核、评分曲线监控及双评至专家终评流程，只能作为历史方法背景。 边界：历史证据必须标注年份；不得替代2026地方评分规则或输出地方宽严结论。"
+        },
+        "sha256": "688d946232797e704ecf5d841482db21d7ab39294c7a0a3f937f3ffb18c8c27b"
+      },
+      "entityVersion": "2024:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "historical_only_not_current_policy_confirmed",
+        "math_academic_scope_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-hubei-2024-math-process-history",
+        "entity_version": "2024:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "688d946232797e704ecf5d841482db21d7ab39294c7a0a3f937f3ffb18c8c27b",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-guangdong-2026-review-boundary",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-guangdong-2026-review-boundary",
+      "evidenceDepth": "review_boundary_only",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-guangdong-2026-review-boundary",
+        "authority_code": "GDEE_VIA_CHSI",
+        "partition_id": "partition-guangdong",
+        "exam_year": 2026,
+        "title": "广东：关于2026年普通高考成绩发布有关工作安排的通知",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260623/2293840754.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-23",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "文件确认广东2026评卷已完成，成绩复查仅处理统计、漏评和扫描准确性，不处理评分标准掌握宽严。 边界：仅支持评卷完成与复查边界，不支持构造广东地方评分尺度。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "GDEE_VIA_CHSI",
+          "partition_id": "partition-guangdong",
+          "exam_year": 2026,
+          "title": "广东：关于2026年普通高考成绩发布有关工作安排的通知",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260623/2293840754.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-23",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "文件确认广东2026评卷已完成，成绩复查仅处理统计、漏评和扫描准确性，不处理评分标准掌握宽严。 边界：仅支持评卷完成与复查边界，不支持构造广东地方评分尺度。"
+        },
+        "sha256": "f8e89e7751d84d7325c80b5ea0a120cdb3d1e63ff93d331e29be71c6c8f60450"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-guangdong-2026-review-boundary",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "f8e89e7751d84d7325c80b5ea0a120cdb3d1e63ff93d331e29be71c6c8f60450",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-guangxi-2026-process",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-guangxi-2026-process",
+      "evidenceDepth": "detailed_policy_process",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-guangxi-2026-process",
+        "authority_code": "GXEEA_VIA_CHSI",
+        "partition_id": "partition-guangxi",
+        "exam_year": 2026,
+        "title": "广西2026年普通高等学校招生工作实施细则",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260514/2293472104-6.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-05-14",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "实施细则明确全科网上评卷、自治区招生考试院统一组织及骨干教师推荐机制，并明确评分参考属于保密资料、复核不处理评分宽严。 边界：只登记公开制度流程；评分参考和另文部署的实施方案不得采集或推断。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "GXEEA_VIA_CHSI",
+          "partition_id": "partition-guangxi",
+          "exam_year": 2026,
+          "title": "广西2026年普通高等学校招生工作实施细则",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260514/2293472104-6.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-05-14",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "实施细则明确全科网上评卷、自治区招生考试院统一组织及骨干教师推荐机制，并明确评分参考属于保密资料、复核不处理评分宽严。 边界：只登记公开制度流程；评分参考和另文部署的实施方案不得采集或推断。"
+        },
+        "sha256": "ac78d3f5af22563a0d774e235644e6489701e11db9f2c7cc822dd695d5989f14"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-guangxi-2026-process",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "ac78d3f5af22563a0d774e235644e6489701e11db9f2c7cc822dd695d5989f14",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-hainan-2026-process",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-hainan-2026-process",
+      "evidenceDepth": "detailed_policy_process",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-hainan-2026-process",
+        "authority_code": "HAINAN_EA_VIA_CHSI",
+        "partition_id": "partition-hainan",
+        "exam_year": 2026,
+        "title": "2026年海南省普通高校招生实施办法",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260529/2293505726-4.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-05-29",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "办法明确海南省考试局组织管理网上评卷、海南师范大学承评、答题卡采集与数据管理分工及骨干教师选派要求。 边界：公开实施办法不等于网上评卷管理实施细则全文，也不等于逐题评分材料。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "HAINAN_EA_VIA_CHSI",
+          "partition_id": "partition-hainan",
+          "exam_year": 2026,
+          "title": "2026年海南省普通高校招生实施办法",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260529/2293505726-4.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-05-29",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "办法明确海南省考试局组织管理网上评卷、海南师范大学承评、答题卡采集与数据管理分工及骨干教师选派要求。 边界：公开实施办法不等于网上评卷管理实施细则全文，也不等于逐题评分材料。"
+        },
+        "sha256": "54416669522531f4042d537c67511a734ad8eae9a89c51bae5938854904871cb"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-hainan-2026-process",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "54416669522531f4042d537c67511a734ad8eae9a89c51bae5938854904871cb",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-hainan-2026-review-boundary",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-hainan-2026-review-boundary",
+      "evidenceDepth": "review_boundary_only",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-hainan-2026-review-boundary",
+        "authority_code": "HAINAN_EA_VIA_CHSI",
+        "partition_id": "partition-hainan",
+        "exam_year": 2026,
+        "title": "海南：2026年普通高考成绩发布及查询公告",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260624/2293845973.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-23",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "公告列明成绩复核仅处理身份、漏评、统分、合成与成绩转换等问题，没有提供重新评阅或评分宽严审查。 边界：仅用于复核范围；不得把未明确事项解释为可公开评分材料。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "HAINAN_EA_VIA_CHSI",
+          "partition_id": "partition-hainan",
+          "exam_year": 2026,
+          "title": "海南：2026年普通高考成绩发布及查询公告",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260624/2293845973.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-23",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "公告列明成绩复核仅处理身份、漏评、统分、合成与成绩转换等问题，没有提供重新评阅或评分宽严审查。 边界：仅用于复核范围；不得把未明确事项解释为可公开评分材料。"
+        },
+        "sha256": "8c5f0a5b202a25c2cf490d24aa63ebfa4b767951474c9475b60a93b796ab3073"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-hainan-2026-review-boundary",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "8c5f0a5b202a25c2cf490d24aa63ebfa4b767951474c9475b60a93b796ab3073",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-guizhou-2026-process",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-guizhou-2026-process",
+      "evidenceDepth": "detailed_policy_process",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-guizhou-2026-process",
+        "authority_code": "GZEEA_VIA_CHSI",
+        "partition_id": "partition-guizhou",
+        "exam_year": 2026,
+        "title": "贵州省2026年普通高校招生工作实施细则",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202604/20260414/2293468279-6.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-04-14",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "实施细则明确贵州师范大学承评、按命题机构评分参考制定细则、培训评卷教师、开展试评、网上评卷与复查，并明确评分参考按国家秘密管理。 边界：只记录公开的试评和制度流程；不得请求、存储或展示国家秘密评分参考和执行细则。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "GZEEA_VIA_CHSI",
+          "partition_id": "partition-guizhou",
+          "exam_year": 2026,
+          "title": "贵州省2026年普通高校招生工作实施细则",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202604/20260414/2293468279-6.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-04-14",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "实施细则明确贵州师范大学承评、按命题机构评分参考制定细则、培训评卷教师、开展试评、网上评卷与复查，并明确评分参考按国家秘密管理。 边界：只记录公开的试评和制度流程；不得请求、存储或展示国家秘密评分参考和执行细则。"
+        },
+        "sha256": "77b8e2e7c2455c6e703ad3fe58ab2c68efdefc3032504cb74890ca284b8a6866"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-guizhou-2026-process",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "77b8e2e7c2455c6e703ad3fe58ab2c68efdefc3032504cb74890ca284b8a6866",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-qinghai-2026-process",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-qinghai-2026-process",
+      "evidenceDepth": "detailed_public_process",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-qinghai-2026-process",
+        "authority_code": "QINGHAI_OFFICIAL_MEDIA",
+        "partition_id": "partition-qinghai",
+        "exam_year": 2026,
+        "title": "青海举办2026年高考“评卷开放日”活动",
+        "source_url": "https://www.qhnews.com/newscenter/system/2026/06/18/030570975.shtml",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-18",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "公开开放日说明全科网上评卷、主观题2+1+1模式、匿名切题分发、封闭管理以及抽检和多轮校验流程。 边界：仅使用公开流程表述；阈值、评分参考和考生答卷均不采集。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "QINGHAI_OFFICIAL_MEDIA",
+          "partition_id": "partition-qinghai",
+          "exam_year": 2026,
+          "title": "青海举办2026年高考“评卷开放日”活动",
+          "source_url": "https://www.qhnews.com/newscenter/system/2026/06/18/030570975.shtml",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-18",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "公开开放日说明全科网上评卷、主观题2+1+1模式、匿名切题分发、封闭管理以及抽检和多轮校验流程。 边界：仅使用公开流程表述；阈值、评分参考和考生答卷均不采集。"
+        },
+        "sha256": "78fe820173eb997443e0164fedff7b5f5381565d3e4fe8ea892de21d636a290e"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-qinghai-2026-process",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "78fe820173eb997443e0164fedff7b5f5381565d3e4fe8ea892de21d636a290e",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    },
+    {
+      "taskId": "review-grading-supplement-qinghai-2026-review-boundary",
+      "status": "pending_human_review",
+      "sourceRecordId": "grading-supplement-qinghai-2026-review-boundary",
+      "evidenceDepth": "review_boundary_only",
+      "subjectScope": "all_subjects",
+      "currentCycle": true,
+      "proposedSourceRow": {
+        "id": "grading-source-qinghai-2026-review-boundary",
+        "authority_code": "QHEEA_VIA_CHSI",
+        "partition_id": "partition-qinghai",
+        "exam_year": 2026,
+        "title": "青海：2026年普通高考成绩发布公告",
+        "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847524.html",
+        "source_kind": "official_public_process",
+        "evidence_scope": "public_marking_process",
+        "published_at": "2026-06-24",
+        "observed_at": 1787846400,
+        "rights_status": "metadata_link_only",
+        "content_capture_status": "link_only_no_content_copy",
+        "formal_scoring_authority": 0,
+        "notes": "公告明确复核只处理身份、扫描、漏评、统分和合成，评分参考及评分细则宽严不在复核范围，考生不得查看答卷。 边界：用于确认访问和复核边界；禁止以任何方式取得或还原未公开评分材料。",
+        "review_status": "pending_review",
+        "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "digestBinding": {
+        "contractVersion": "grading-source-immutable-fields-v1",
+        "canonicalPayload": {
+          "authority_code": "QHEEA_VIA_CHSI",
+          "partition_id": "partition-qinghai",
+          "exam_year": 2026,
+          "title": "青海：2026年普通高考成绩发布公告",
+          "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847524.html",
+          "source_kind": "official_public_process",
+          "evidence_scope": "public_marking_process",
+          "published_at": "2026-06-24",
+          "observed_at": 1787846400,
+          "rights_status": "metadata_link_only",
+          "content_capture_status": "link_only_no_content_copy",
+          "formal_scoring_authority": 0,
+          "notes": "公告明确复核只处理身份、扫描、漏评、统分和合成，评分参考及评分细则宽严不在复核范围，考生不得查看答卷。 边界：用于确认访问和复核边界；禁止以任何方式取得或还原未公开评分材料。"
+        },
+        "sha256": "0ecd2fe6aa292cf6d041a63cbf64f7bfeaae33cead4e7a382a3a6549318e7978"
+      },
+      "entityVersion": "2026:1787846400",
+      "requiredHumanAssertions": [
+        "source_identity_and_publisher_confirmed",
+        "page_is_publicly_accessible_or_archived_by_authority",
+        "metadata_link_only_rights_boundary_accepted",
+        "supported_and_unsupported_claims_confirmed",
+        "no_confidential_rubric_answer_sheet_or_candidate_data_collected",
+        "2026_applicability_confirmed",
+        "general_process_not_math_item_rubric_confirmed"
+      ],
+      "allowedDecisions": [
+        "approved",
+        "rejected",
+        "returned_to_review"
+      ],
+      "reviewEventTemplate": {
+        "entity_type": "source",
+        "entity_key": "grading-source-qinghai-2026-review-boundary",
+        "entity_version": "2026:1787846400",
+        "decision": "<approved|rejected|returned_to_review>",
+        "content_digest": "0ecd2fe6aa292cf6d041a63cbf64f7bfeaae33cead4e7a382a3a6549318e7978",
+        "reviewer_ref": "<traceable-human-reviewer-ref>",
+        "reason": "<scope-and-rights-specific-reason>"
+      },
+      "promotionBoundary": "Source approval alone does not create or approve a regional profile. Profile-source and profile rows require their own digests and latest human review events; product eligibility additionally requires exact approved paper mapping and all linked evidence approved."
+    }
+  ],
+  "blockingFacts": [
+    "本包没有任何公开可用的数学逐题评分细则或评卷样卷。",
+    "吉林仍没有通过本轮定向官方检索的2026普通高考评卷流程新来源。",
+    "湖北2024数学详细流程只属于历史背景，不能提升为2026规则。",
+    "教育部中央平台转载页在批准前仍须由人工确认原发布主体和持续可访问性。"
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "schemaVersion": "gaokao-2026-math-paper-official-primary-audit-v1",
+  "generatedAt": "2026-08-28T06:05:57.967Z",
+  "observedAt": "2026-08-28",
+  "scope": {
+    "gradeStage": "g3",
+    "track": "gaokao",
+    "subject": "math",
+    "examYear": 2026,
+    "coverage": "31_province_level_regions",
+    "evidenceThreshold": "The official source body must directly name the 2026 mathematics assignment or directly place mathematics inside a stated autonomous-command scope."
+  },
+  "governance": {
+    "reviewStatus": "pending_review",
+    "productEligible": false,
+    "formalAssignmentAuthority": false,
+    "promotionRule": "A source may prove only the claim stated in its own text. National context, another subject's paper family, a question's geographic setting and historical continuity must not be converted into a province-level 2026 mathematics paper assignment."
+  },
+  "summary": {
+    "expectedProvinceLevelRegions": 31,
+    "exactRegionCount": 3,
+    "exactRegionCodes": [
+      "CN-11",
+      "CN-12",
+      "CN-33"
+    ],
+    "newExactRegionCodesThisPass": [],
+    "unresolvedRegionCount": 28,
+    "unresolvedRegionCodes": [
+      "CN-13",
+      "CN-14",
+      "CN-15",
+      "CN-21",
+      "CN-22",
+      "CN-23",
+      "CN-31",
+      "CN-32",
+      "CN-34",
+      "CN-35",
+      "CN-36",
+      "CN-37",
+      "CN-41",
+      "CN-42",
+      "CN-43",
+      "CN-44",
+      "CN-45",
+      "CN-46",
+      "CN-50",
+      "CN-51",
+      "CN-52",
+      "CN-53",
+      "CN-54",
+      "CN-61",
+      "CN-62",
+      "CN-63",
+      "CN-64",
+      "CN-65"
+    ],
+    "nationalContextSourceCount": 3,
+    "crossSubjectClueCount": 1,
+    "reviewStatus": "pending_review",
+    "productEligible": false
+  },
+  "contextInput": "reports/official-source-research/central-2026-math-paper-official-evidence.json",
+  "nationalOfficialSources": [
+    {
+      "id": "moe-2026-math-national-i-ii",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "数学",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260608_1439853.html",
+      "sourceTitle": "今年高考命题有何特点",
+      "publisher": "中华人民共和国教育部政府门户网站（采访教育部教育考试院）",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "高考数学全国一卷第7题；全国二卷第15题。",
+      "supportsClaims": [
+        "2026高考数学存在全国一卷",
+        "2026高考数学存在全国二卷"
+      ],
+      "doesNotSupportClaims": [
+        "全国一卷或全国二卷分别适用于哪些省级地区",
+        "任一省级地区的2026数学精确卷型"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_national_context_pending_review"
+    },
+    {
+      "id": "moe-2026-national-paper-analysis",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "数学及全国卷总体",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260610_1440059.html",
+      "sourceTitle": "铸魂育人 引领方向 科学选拔",
+      "publisher": "中华人民共和国教育部政府门户网站（采访教育部教育考试院专家）",
+      "publishedAt": "2026-06-10",
+      "evidenceExcerpt": "数学全国Ⅰ卷第14题、第19题；数学全国Ⅱ卷第18题。",
+      "supportsClaims": [
+        "教育部教育考试院专家分别评析2026数学全国I卷和II卷",
+        "2026文科综合、理科综合仅供西藏、新疆使用"
+      ],
+      "doesNotSupportClaims": [
+        "西藏、新疆或其他地区的数学卷编号",
+        "全国I卷和II卷的省级分配表"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_national_context_pending_review"
+    },
+    {
+      "id": "moe-2026-reform-mode-boundary",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "考试模式",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260608_1439867.html",
+      "sourceTitle": "二〇二六年高考命题保持试题总体难度稳定",
+      "publisher": "中华人民共和国教育部政府门户网站（来源：中国教育报）",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "29个省份已经实行新高考，西藏和新疆最后一年采用“3+1”模式。",
+      "supportsClaims": [
+        "2026年29个省份实行新高考",
+        "西藏和新疆在2026年仍使用文科综合或理科综合模式"
+      ],
+      "doesNotSupportClaims": [
+        "任一省级地区的2026数学全国I卷或II卷归属"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_mode_context_pending_review"
+    }
+  ],
+  "officialCrossSubjectClues": [
+    {
+      "id": "hunan-2026-chinese-national-i",
+      "regionCode": "CN-43",
+      "regionName": "湖南",
+      "subjectScope": "语文作文",
+      "sourceUrl": "https://www.hunan.gov.cn/hnszf/hnyw/sxsp/202606/t20260608_33995238.html",
+      "sourceTitle": "考题在变，关怀不变",
+      "publisher": "湖南省人民政府门户网站",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "今年，湖南考生考的是全国I卷。",
+      "supportsClaims": [
+        "湖南2026语文作文来自全国I卷"
+      ],
+      "doesNotSupportClaims": [
+        "湖南2026数学使用全国I卷",
+        "湖南2026数学精确卷型"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "cross_subject_only_pending_review"
+    }
+  ],
+  "perRegion": [
+    {
+      "regionCode": "CN-11",
+      "regionName": "北京",
+      "exact2026MathAssignment": true,
+      "auditStatus": "candidate_exact_pending_review",
+      "sourceUrl": "https://bjksb.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html",
+      "sourceTitle": "北京市2026年普通高等学校招生工作规定",
+      "publisher": "北京教育考试院（北京考试报）",
+      "publishedAt": "2026-05-08",
+      "evidenceExcerpt": "规定明确北京市受教育部委托实行高考自主命题，统一高考科目含数学。",
+      "supportedClaims": [
+        "北京2026高考数学属于本市自主命题范围"
+      ],
+      "unsupportedClaims": [
+        "具体试题版权可自由使用",
+        "公开逐题评分细则"
+      ],
+      "researchStatus": "candidate_exact",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-12",
+      "regionName": "天津",
+      "exact2026MathAssignment": true,
+      "auditStatus": "candidate_exact_pending_review",
+      "sourceUrl": "https://www.tj.gov.cn/sy/tjxw/202605/t20260508_7294747.html",
+      "sourceTitle": "我市今年高考时间安排公布",
+      "publisher": "天津市人民政府门户网站（来源：天津日报，信息来自市教育招生考试院）",
+      "publishedAt": "2026-05-08",
+      "evidenceExcerpt": "页面列出数学为统一高考科目，并明确天津高考实行自主命题。",
+      "supportedClaims": [
+        "天津2026高考数学属于本市自主命题范围"
+      ],
+      "unsupportedClaims": [
+        "具体试题可复制使用",
+        "逐题评分细则"
+      ],
+      "researchStatus": "candidate_exact",
+      "proposedProvenance": "official_government_republish",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-13",
+      "regionName": "河北",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.hebeea.edu.cn/",
+      "sourceTitle": "河北省教育考试院（本轮官方站点检索入口）",
+      "publisher": "河北省教育考试院",
+      "publishedAt": null,
+      "evidenceExcerpt": "截至检索日，未在河北省教育考试院或省级政府/教育部门官方站点找到可直接证明2026数学具体卷型或命题归属的公开页面。",
+      "supportedClaims": [
+        "本轮官方公开检索没有取得可采信的2026卷型证据"
+      ],
+      "unsupportedClaims": [
+        "河北使用全国新高考I卷",
+        "河北使用全国新高考II卷",
+        "河北自主命题"
+      ],
+      "researchStatus": "missing",
+      "proposedProvenance": "official_site_search_negative",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-14",
+      "regionName": "山西",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260602/2293523977-3.html",
+      "sourceTitle": "山西：2026年普通高校招生工作规定",
+      "publisher": "教育部阳光高考平台（来源：山西招生考试网）",
+      "publishedAt": "2026-06-02",
+      "evidenceExcerpt": "规定明确语文、数学、外语为2026山西普通高校招生全国统一考试科目；没有写全国新高考I卷或II卷，也没有在该章节直接写命题单位。",
+      "supportedClaims": [
+        "山西2026数学属于全国统考科目"
+      ],
+      "unsupportedClaims": [
+        "山西使用全国新高考II卷",
+        "山西使用全国新高考I卷",
+        "数学命题单位"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_central_platform_republish",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-15",
+      "regionName": "内蒙古",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.nm.zsks.cn/ztzl/pagkpt/zcgd/202605/t20260507_46367.html",
+      "sourceTitle": "内蒙古自治区2026年普通高等学校招生工作规定",
+      "publisher": "内蒙古自治区教育考试院",
+      "publishedAt": "2026-05-07",
+      "evidenceExcerpt": "规定明确语文、数学、外语为全国统考科目，全国统考科目由教育部教育考试院命题。",
+      "supportedClaims": [
+        "内蒙古2026高考数学由教育部教育考试院命题"
+      ],
+      "unsupportedClaims": [
+        "内蒙古使用全国新高考II卷",
+        "内蒙古使用全国新高考I卷"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-21",
+      "regionName": "辽宁",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.lnzsks.com/",
+      "sourceTitle": "辽宁招生考试之窗（本轮官方站点检索入口）",
+      "publisher": "辽宁省高中等教育招生考试委员会办公室",
+      "publishedAt": null,
+      "evidenceExcerpt": "2026官方页面可以确认当年高考举行，但本轮未找到直接说明数学命题主体或全国I/II卷型的当年官方原文。",
+      "supportedClaims": [
+        "本轮未取得2026具体卷型官方证据"
+      ],
+      "unsupportedClaims": [
+        "辽宁使用全国新高考II卷",
+        "辽宁使用全国新高考I卷"
+      ],
+      "researchStatus": "missing",
+      "proposedProvenance": "official_site_search_negative",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-22",
+      "regionName": "吉林",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.jleea.com.cn/site1/xiangqingye/202049/",
+      "sourceTitle": "吉林省2026年普通高考报名相关规定",
+      "publisher": "吉林省教育考试院",
+      "publishedAt": "2025-09-08",
+      "evidenceExcerpt": "面向2026考生的报名规定明确语文、数学、外语为全国统一考试科目。",
+      "supportedClaims": [
+        "吉林2026高考数学属于全国统一考试科目"
+      ],
+      "unsupportedClaims": [
+        "吉林使用全国新高考II卷",
+        "命题单位的2026明确表述",
+        "吉林使用全国新高考I卷"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-23",
+      "regionName": "黑龙江",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.hlj.gov.cn/hlj/c107857/202604/c00_31936434.shtml",
+      "sourceTitle": "《黑龙江省2026年普通高等学校招生工作规定》发布",
+      "publisher": "黑龙江省人民政府门户网站（来源：省教育厅）",
+      "publishedAt": "2026-04-28",
+      "evidenceExcerpt": "规定明确数学属于全国统一考试科目；当前可读正文没有直接写明普通高考数学的命题单位，也没有写全国I/II卷。",
+      "supportedClaims": [
+        "黑龙江2026高考数学属于全国统一考试科目"
+      ],
+      "unsupportedClaims": [
+        "黑龙江普通高考数学由教育部教育考试院统一命制",
+        "黑龙江使用全国新高考II卷",
+        "黑龙江使用全国新高考I卷"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_government_primary",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-31",
+      "regionName": "上海",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_04/20260421/b3b06847c5654c53a1167208210430a0.html",
+      "sourceTitle": "上海市教育委员会关于印发《2026年上海市普通高等学校秋季统一考试招生工作办法》的通知",
+      "publisher": "上海市教育委员会",
+      "publishedAt": "2026-04-21",
+      "evidenceExcerpt": "网页及其公开附件确认数学为2026上海统一高考科目，并列入6月“全国统考”安排；全文仍未直接写明数学命题主体，也没有写“上海卷”。",
+      "supportedClaims": [
+        "上海2026统一高考包含数学科目"
+      ],
+      "unsupportedClaims": [
+        "2026数学为上海自主命题",
+        "具体卷型名称"
+      ],
+      "researchStatus": "missing_precise_assignment",
+      "proposedProvenance": "official_education_department_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-32",
+      "regionName": "江苏",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.jseea.cn/webfile/index/index_zcwj/2026-04-22/7452651317257834496.html",
+      "sourceTitle": "省教育厅转发教育部关于做好2026年普通高校招生工作的通知",
+      "publisher": "江苏省教育考试院（文件发文单位：江苏省教育厅）",
+      "publishedAt": "2026-04-22",
+      "evidenceExcerpt": "通知及其公开附件把数学列入江苏2026高考“全国统考科目”，但没有写全国新高考I卷或II卷，也没有在可读正文中写明命题单位。",
+      "supportedClaims": [
+        "江苏2026数学属于全国统考科目"
+      ],
+      "unsupportedClaims": [
+        "江苏使用全国新高考I卷",
+        "江苏使用全国新高考II卷",
+        "江苏数学由教育部命题"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-33",
+      "regionName": "浙江",
+      "exact2026MathAssignment": true,
+      "auditStatus": "candidate_exact_pending_review",
+      "sourceUrl": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "sourceTitle": "浙江2026年高考招生工作通知发布",
+      "publisher": "浙江省教育考试院",
+      "publishedAt": "2026-05-20",
+      "evidenceExcerpt": "通知明确语文、数学、外语由教育部统一命题，使用全国新高考I卷。",
+      "supportedClaims": [
+        "浙江2026数学由教育部统一命题",
+        "浙江2026数学使用全国新高考I卷"
+      ],
+      "unsupportedClaims": [
+        "试题版权可自由复制",
+        "浙江逐题评分细则"
+      ],
+      "researchStatus": "candidate_exact",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-34",
+      "regionName": "安徽",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260519/2293475207-6.html",
+      "sourceTitle": "安徽省2026年普通高校招生工作实施办法",
+      "publisher": "教育部阳光高考平台（来源：安徽省教育招生考试院）",
+      "publishedAt": "2026-05-19",
+      "evidenceExcerpt": "实施办法明确统一高考语文、数学、外语使用全国卷，由教育部教育考试院命题；没有写全国新高考I卷或II卷。",
+      "supportedClaims": [
+        "安徽2026数学使用全国卷",
+        "安徽2026数学由教育部教育考试院命题"
+      ],
+      "unsupportedClaims": [
+        "安徽使用全国新高考I卷",
+        "安徽使用全国新高考II卷"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_central_platform_republish",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-35",
+      "regionName": "福建",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.eeafj.cn/gkptgkgsgg/20250923/14230.html",
+      "sourceTitle": "关于做好2026年普通高等学校招生考试报名工作的通知",
+      "publisher": "福建省教育考试院",
+      "publishedAt": "2025-09-23",
+      "evidenceExcerpt": "面向2026考生的通知确认语文、数学、外语为全国统一考试科目，但没有写全国新高考I卷或II卷。",
+      "supportedClaims": [
+        "福建2026数学属于全国统一考试科目"
+      ],
+      "unsupportedClaims": [
+        "福建使用全国新高考I卷",
+        "福建使用全国新高考II卷",
+        "命题单位的精确表述"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-36",
+      "regionName": "江西",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://edu.ganzhou.gov.cn/gzsjyj/c102991/202604/9931792f07c54fe5b102d3a1671ef122.shtml",
+      "sourceTitle": "《江西省2026年普通高校招生工作实施意见》发布",
+      "publisher": "赣州市教育局（转载江西省2026官方实施意见）",
+      "publishedAt": "2026-04-07",
+      "evidenceExcerpt": "实施意见明确语文、数学、外语为全国统一考试科目，由教育部统一命题；未写全国新高考I卷或II卷。",
+      "supportedClaims": [
+        "江西2026数学由教育部统一命题"
+      ],
+      "unsupportedClaims": [
+        "江西使用全国新高考I卷",
+        "江西使用全国新高考II卷"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_local_education_republish",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-37",
+      "regionName": "山东",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7201",
+      "sourceTitle": "山东省普通高校招生考试政策百问百答（2026版）",
+      "publisher": "山东省教育招生考试院",
+      "publishedAt": "2026-05-18",
+      "evidenceExcerpt": "2026版政策问答明确语文、数学、外语使用全国统一命题试卷；没有写全国新高考I卷或II卷。教育部阳光高考平台的转载页用于交叉核验这项表述。",
+      "supportedClaims": [
+        "山东2026数学使用全国统一命题试卷"
+      ],
+      "unsupportedClaims": [
+        "山东使用全国新高考I卷",
+        "山东使用全国新高考II卷",
+        "具体卷族"
+      ],
+      "researchStatus": "candidate_partial_family_unknown",
+      "proposedProvenance": "official_exam_authority",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-41",
+      "regionName": "河南",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "sourceTitle": "河南省2026年普通高等学校招生工作规定",
+      "publisher": "河南省教育厅／河南省教育考试院",
+      "publishedAt": "2026-04-27",
+      "evidenceExcerpt": "该官方招生文件覆盖2026年高考组织与评卷，但本轮可检索内容未给出河南数学对应全国一卷或全国二卷的明确表述。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "exact_paper_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-42",
+      "regionName": "湖北",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://jyt.hubei.gov.cn/zfxxgk/zc_GK2020/qtzdgkwj_GK2020/202605/t20260522_5942186.shtml",
+      "sourceTitle": "省教育厅关于做好2026年普通高等学校招生工作的通知",
+      "publisher": "湖北省教育厅",
+      "publishedAt": "2026-05-22",
+      "evidenceExcerpt": "官方通知页面可确认2026招生文件存在，但正文主要以图片附件呈现；本轮可检索文本不能确认数学为全国一卷还是全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "exact_paper_family_missing_manual_ocr_needed",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-43",
+      "regionName": "湖南",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/web/ksyzcfg/202606/t20260609_33997105.html",
+      "sourceTitle": "湖南省教育厅关于做好2026年普通高等学校招生工作的通知",
+      "publisher": "湖南省教育厅／湖南省教育考试院",
+      "publishedAt": "2026-06-02",
+      "evidenceExcerpt": "官方招生通知已核到，但本轮公开文本没有明确写出湖南数学采用全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "exact_paper_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-44",
+      "regionName": "广东",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://eea.gd.gov.cn/attachment/0/594/594256/4776227.pdf",
+      "sourceTitle": "广东省2026年普通高校招生统一考试报名工作规定",
+      "publisher": "广东省教育考试院",
+      "publishedAt": "2025-11",
+      "evidenceExcerpt": "官方报名规定说明语文、数学、外语属于统一高考科目，但没有给出数学对应全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "national_unified_scope_confirmed_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-45",
+      "regionName": "广西",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://jyt.gxzf.gov.cn/zfxxgk/fdzdgknr/tzgg_58179/t26056211.shtml",
+      "sourceTitle": "广西2026年普通高校招生考试报名公告",
+      "publisher": "广西壮族自治区教育厅",
+      "publishedAt": "2025-10-16",
+      "evidenceExcerpt": "公告明确2026采用3+1+2，语文、数学、外语为三门全国统考科目；未写明数学全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "national_unified_scope_confirmed_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-46",
+      "regionName": "海南",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": null,
+      "sourceTitle": "未找到2026海南高考数学卷型归属官方一手证据",
+      "publisher": "未找到公开发布主体",
+      "publishedAt": null,
+      "evidenceExcerpt": "海南省考试局、教育厅和政府域名的本轮检索未发现明确写出数学全国一卷或全国二卷的2026文件。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "missing_official_2026_evidence",
+      "proposedProvenance": "missing",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-50",
+      "regionName": "重庆",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://admin.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/zyzc/202604/t20260430_15710749.html",
+      "sourceTitle": "重庆市教育委员会关于印发重庆市2026年普通高等学校招生工作实施办法的通知",
+      "publisher": "重庆市教育委员会／重庆市人民政府",
+      "publishedAt": "2026-04-30",
+      "evidenceExcerpt": "实施办法明确全国统考试卷、参考答案和评分参考由教育部教育考试院命制，但没有写明重庆数学对应全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "national_command_attribution_confirmed_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-51",
+      "regionName": "四川",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "sourceTitle": "关于做好我省2026年普通高校招生工作的通知",
+      "publisher": "四川省教育考试院",
+      "publishedAt": "2026-04",
+      "evidenceExcerpt": "官方招生工作通知说明全国统考及省级评卷安排，但本轮可检索内容没有明确四川数学对应全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "exact_paper_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-52",
+      "regionName": "贵州",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": null,
+      "sourceTitle": "未找到2026贵州高考数学卷型归属官方一手证据",
+      "publisher": "未找到公开发布主体",
+      "publishedAt": null,
+      "evidenceExcerpt": "贵州省招生考试院、教育厅和政府官方域名检索未找到明确写出数学全国一卷或全国二卷的2026文件。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "missing_official_2026_evidence",
+      "proposedProvenance": "missing",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-53",
+      "regionName": "云南",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.ynzs.cn/upload/files/2025/10/6821112d8c3a63f0.pdf",
+      "sourceTitle": "云南省2026年普通高校招生报名工作规定",
+      "publisher": "云南省招生考试院",
+      "publishedAt": "2025-10",
+      "evidenceExcerpt": "规定明确语文、数学、外语为三门全国统考科目，但没有标明云南数学对应全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "national_unified_scope_confirmed_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-54",
+      "regionName": "西藏",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": null,
+      "sourceTitle": "未找到2026西藏高考数学卷型归属官方一手证据",
+      "publisher": "未找到公开发布主体",
+      "publishedAt": null,
+      "evidenceExcerpt": "西藏自治区政府、教育厅和教育考试院官方域名检索未发现明确写出数学全国一卷或全国二卷的2026文件。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "missing_official_2026_evidence",
+      "proposedProvenance": "missing",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-61",
+      "regionName": "陕西",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": null,
+      "sourceTitle": "未找到2026陕西高考数学卷型归属官方一手证据",
+      "publisher": "未找到公开发布主体",
+      "publishedAt": null,
+      "evidenceExcerpt": "陕西省教育考试院、教育厅和政府官方域名检索未找到明确写出数学全国一卷或全国二卷的2026文件。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "missing_official_2026_evidence",
+      "proposedProvenance": "missing",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-62",
+      "regionName": "甘肃",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.ganseea.cn/html/gaokaogaozhao/1884.html",
+      "sourceTitle": "关于做好2026年甘肃省普通高校招生工作的通知",
+      "publisher": "甘肃省教育考试院",
+      "publishedAt": "2026-05",
+      "evidenceExcerpt": "文件覆盖全国统考和甘肃评卷安排，但本轮可检索文本没有明确数学全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "exact_paper_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-63",
+      "regionName": "青海",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": null,
+      "sourceTitle": "未找到2026青海高考数学卷型归属官方一手证据",
+      "publisher": "未找到公开发布主体",
+      "publishedAt": null,
+      "evidenceExcerpt": "青海省教育考试网、教育厅和政府官方域名检索未找到明确写出数学全国一卷或全国二卷的2026文件。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "missing_official_2026_evidence",
+      "proposedProvenance": "missing",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-64",
+      "regionName": "宁夏",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://jyt.nx.gov.cn/zwgk/zfxxgkml/zdgkwj/202605/t20260521_5246662.html",
+      "sourceTitle": "宁夏回族自治区普通高中学业水平选择性考试科目等级赋分办法",
+      "publisher": "宁夏回族自治区教育厅",
+      "publishedAt": "2026-05-21",
+      "evidenceExcerpt": "文件说明2026年3+1+2及选择性考试等级赋分，但数学属于统一高考，不在该等级赋分办法的卷型说明范围；不能确认全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "scheme_context_only_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    },
+    {
+      "regionCode": "CN-65",
+      "regionName": "新疆",
+      "exact2026MathAssignment": false,
+      "auditStatus": "official_primary_exact_not_found",
+      "sourceUrl": "https://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "sourceTitle": "新疆维吾尔自治区2026年普通高校招生工作规定",
+      "publisher": "新疆维吾尔自治区教育考试院",
+      "publishedAt": "2026-05-06",
+      "evidenceExcerpt": "规定明确语文、数学、外语等统考科目以及国家通用语言文字试卷组织要求，但未写明数学对应全国一卷或全国二卷。",
+      "supportedClaims": [],
+      "unsupportedClaims": [],
+      "researchStatus": "national_exam_scope_confirmed_exact_family_missing",
+      "proposedProvenance": "official_primary_partial",
+      "reviewStatus": "pending_review",
+      "productEligible": false
+    }
+  ]
+}

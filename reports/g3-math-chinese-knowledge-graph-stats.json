@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-07-24T11:03:19.776Z",
+  "version": "g3-gaokao-math-chinese-knowledge-graph-v1",
+  "status": "candidate_academic_review_required",
+  "review_boundary": "本版本用于产品效果与数据契约验收；节点、边和视频匹配均须经过学科教研审核后才能成为正式推荐。",
+  "source_basis": [
+    "现有高三数学与语文方法论矩阵",
+    "用户指定教师近十年公开可枚举视频清单",
+    "高中课程模块与近年高考常见题目板块的教研候选整理"
+  ],
+  "inventory_source_files": [
+    "data/methodology/teacher-videos/runs/2026-07-24-follower-refresh-remaining/bilibili-inventory.jsonl",
+    "data/methodology/teacher-videos/runs/2026-07-24-follower-refresh/bilibili-inventory.jsonl",
+    "data/methodology/teacher-videos/runs/2026-07-24/bilibili-inventory.jsonl"
+  ],
+  "subjects": {
+    "math": {
+      "subject": "math",
+      "domains": 12,
+      "children": 66,
+      "nodes": 79,
+      "edges": 143,
+      "inventoryEvents": 1338,
+      "uniqueNativeContentIds": 1338,
+      "high3OrAllTaggedEvents": 734,
+      "specificNodeMatchedEvents": 754,
+      "rootPendingEvents": 584,
+      "candidateMatchEvents": 1669,
+      "teacherInventoryItemsWithExplicitMethods": 7,
+      "curatedMethodContentEvents": 15,
+      "curatedMethods": 15,
+      "approvedMatches": 0,
+      "teachers": {
+        "一数": 696,
+        "赵礼显": 642
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 722,
+        "manifest_topic_ref": 9,
+        "subject_scope_pending_classification": 584,
+        "title_keyword": 354
+      }
+    },
+    "chinese": {
+      "subject": "chinese",
+      "domains": 8,
+      "children": 51,
+      "nodes": 60,
+      "edges": 109,
+      "inventoryEvents": 779,
+      "uniqueNativeContentIds": 779,
+      "high3OrAllTaggedEvents": 369,
+      "specificNodeMatchedEvents": 574,
+      "rootPendingEvents": 205,
+      "candidateMatchEvents": 945,
+      "teacherInventoryItemsWithExplicitMethods": 7,
+      "curatedMethodContentEvents": 11,
+      "curatedMethods": 10,
+      "approvedMatches": 0,
+      "teachers": {
+        "陈焕文": 38,
+        "董腾": 204,
+        "石油": 537
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 457,
+        "manifest_topic_ref": 10,
+        "subject_scope_pending_classification": 205,
+        "title_keyword": 273
+      }
+    }
+  },
+  "total": {
+    "nodes": 139,
+    "edges": 252,
+    "inventory_events": 2117,
+    "unique_native_content_ids": 2113,
+    "candidate_match_events": 2614,
+    "curated_content_match_events": 31,
+    "approved_match_events": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": [],
+    "allNodeIdsUnique": true,
+    "allEdgesResolved": true,
+    "noFallbackTitles": true,
+    "allMatchesCandidate": true,
+    "exhaustiveClaim": false
+  }
+}

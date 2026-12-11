@@ -1,0 +1,68 @@
+智谱 API 密钥本机配置说明
+
+用途
+本说明用于给本地高中教育平台配置智谱 API Key，使上传试卷后的真实图片识别、PDF OCR、试卷分析和 AI 助教可以调用智谱模型。
+密钥只应保存在本机服务端配置 apps\web\.env.local 中，绝不能写入 HTML、源码、文档、截图、聊天或 Git 仓库。
+
+获取或查看 API Key
+智谱官方 API Key 管理页：
+https://bigmodel.cn/usercenter/proj-mgmt/apikeys
+
+官方 HTTP 接入说明（建议使用环境变量或配置文件，不要硬编码）：
+https://docs.bigmodel.cn/cn/guide/develop/http/introduction
+
+本说明只提供链接，不会自动打开、登录或操作你的智谱账号。
+
+推荐方法：使用隐藏输入脚本
+1. 打开 PowerShell。
+2. 复制并运行下面两行命令：
+
+cd "D:\PhD\AI教育"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\set-zhipu-api-key.ps1"
+
+3. 看到“请输入智谱 API Key”后，粘贴密钥并按 Enter。
+   输入和粘贴的字符不会显示，这是正常现象。
+4. 看到“已安全写入本机 .env.local”即配置完成。
+上述 ExecutionPolicy Bypass 只对这一次新启动的 PowerShell 进程生效，不会修改电脑的永久执行策略。
+
+脚本的安全边界
+脚本只替换 apps\web\.env.local 中唯一的 LLM_API_KEY= 行。
+脚本不会显示密钥，不会把密钥写入日志，不会创建含密钥的明文备份，也不会修改其他配置行。
+写入时先在同一目录创建随机临时文件，再尽量使用同卷原子替换；无论失败或成功都不会保留额外临时文件。
+如果 LLM_API_KEY= 缺失、出现多次、输入为空、长度明显不合理或包含空白字符，脚本会停止并保持原文件不变。
+
+手工方法
+1. 用记事本或 VS Code 打开：
+   D:\PhD\AI教育\apps\web\.env.local
+2. 找到且只找到这一行：
+   LLM_API_KEY=
+3. 把密钥粘贴到等号后面，不要加引号，不要增加空格。例如只应形成“变量名=密钥”的一行。
+4. 保存文件并关闭编辑器。
+5. 不要截图，不要把文件上传，不要把密钥复制到聊天中。
+
+配置完成后怎么继续
+在当前 Codex 任务中只发送下面这句话：
+密钥已在本机填好，请重启服务并继续真实验收。
+
+不要把真实密钥发给 Codex。Codex 只需要知道“已经填好”，随后会重启本地服务，检查健康状态，并指导你使用去标识化的 JPG、PNG 或 PDF 测试试卷完成真实纵向验收。
+
+可选：运行安全测试
+下面的测试只使用系统临时目录中的假密钥和假 .env 文件，不会读取或写入真实 apps\web\.env.local：
+
+cd "D:\PhD\AI教育"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\test-set-zhipu-api-key.ps1"
+
+看到 PASS 表示脚本通过隐藏输入静态检查、干跑不写入、只改单行、不泄露密钥、不创建备份、清理临时文件以及无效输入拒绝测试。
+
+常见问题
+1. 为什么粘贴后屏幕没有字符？
+   脚本使用 PowerShell 安全输入，字符不会回显；粘贴后直接按 Enter。
+
+2. 出现“未找到配置文件”怎么办？
+   确认项目路径是 D:\PhD\AI教育，并确认 D:\PhD\AI教育\apps\web\.env.local 已存在。不要把密钥写进 .env.example。
+
+3. 配置后网页仍显示模型未配置怎么办？
+   保存配置不会自动重启正在运行的服务。只需在当前 Codex 任务里说“密钥已在本机填好，请重启服务并继续真实验收”，由 Codex 执行后续检查。
+
+4. 可以把密钥发到聊天里让 Codex 帮我填吗？
+   不可以。真实密钥永远只在本机隐藏输入或本机编辑器中填写。

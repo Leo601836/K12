@@ -1,0 +1,90 @@
+{
+  "version": "methodology-teacher-douyin-public-surface-audit-v1",
+  "observed_at": "2026-07-24T11:16:00+08:00",
+  "platform": "douyin",
+  "scope": {
+    "user_supplied_names": 22,
+    "subject_directives": 24,
+    "rolling_window": "2016-07-24 through 2026-07-24",
+    "task": "public-surface identity/account discovery and enumeration-capability audit only",
+    "acquisition_priority": "highest",
+    "grading_mode": "none"
+  },
+  "results": {
+    "rows": 22,
+    "unique_user_supplied_names": 22,
+    "candidate_or_identity_evidence_records": 31,
+    "evidence_urls": 31,
+    "unique_evidence_urls": 28,
+    "indexed_work_count_snapshots": 24,
+    "exact_public_follower_snapshots": 0,
+    "follower_count_unavailable_records": 31,
+    "primary_accounts_selected_by_follower_count": 0,
+    "verified_or_verified_alias_names": 17,
+    "indirect_or_external_candidate_only_names": 4,
+    "no_exact_public_douyin_author_found_names": 1,
+    "ten_year_fully_pageable_names": 0,
+    "full_video_inventory_rows": 0
+  },
+  "status_counts": {
+    "verified_indexed_author": 11,
+    "verified_indexed_author_matrix": 2,
+    "verified_alias_to_indexed_author": 1,
+    "verified_indexed_author_with_disambiguation": 1,
+    "verified_indexed_author_candidate": 1,
+    "verified_public_name_variant_and_author_matrix": 1,
+    "indirect_douyin_evidence_only": 3,
+    "external_account_candidate_only": 1,
+    "no_exact_public_douyin_author_found": 1
+  },
+  "selection_policy": "highest_public_follower_count_among_subject_compatible_candidates",
+  "selection_result": {
+    "status": "not_applied_public_follower_snapshot_unavailable",
+    "reason": "Public indexed Douyin and Jingxuan surfaces did not expose a stable comparable follower snapshot for any of the 31 candidate or identity-evidence records. Indexed work-count snapshots are not follower counts and were not used to select a primary account.",
+    "follower_count_is_quality_grade": false
+  },
+  "evidence_surface_counts": {
+    "indexed_douyin_jingxuan_author_page": 22,
+    "indexed_douyin_topic_mention": 3,
+    "indexed_douyin_aggregate_page": 1,
+    "indexed_douyin_jingxuan_third_party_mention": 1,
+    "external_public_report_about_douyin_account": 1,
+    "indexed_douyin_jingxuan_author_page_plus_alias_evidence": 1,
+    "external_public_alias_evidence": 1,
+    "indexed_douyin_jingxuan_disambiguation": 1
+  },
+  "enumeration_blocker": "Agent Reach currently has no Douyin-specific backend, and indexed search/Jingxuan pages expose finite snapshots without a stable public cursor. None of the 22 names can be claimed as fully enumerable for the latest ten years.",
+  "important_disambiguations": [
+    "Preserve the user-supplied name 刘勖文老师; public candidate accounts use 刘勖雯.",
+    "Treat 杰哥 as an alias candidate for 一化儿 until an independent account is verified.",
+    "Keep the high-school candidate 清越化学 separate from the mainly junior-high account 清越姐姐的化学课官方账号.",
+    "赵礼显 and 刘勖文老师 have multi-account matrices whose ownership and repost relationships require review."
+  ],
+  "rights_privacy": {
+    "minimal_metadata_only": true,
+    "media_downloaded": 0,
+    "comments_collected": 0,
+    "pii_collected": 0,
+    "login_or_captcha_bypassed": false,
+    "recommendation_status": "pending_review"
+  },
+  "validation": {
+    "jsonl_parse_errors": 0,
+    "duplicate_user_supplied_names": 0,
+    "missing_evidence_url_records": 0,
+    "rows_claiming_ten_year_enumerability": 0,
+    "rows_claiming_exhaustive_inventory": 0,
+    "records_mislabeling_work_count_as_follower_count": 0
+  },
+  "source_snapshots": [
+    {
+      "path": "C:\\tmp\\ai-edu-douyin-surface-audit.jsonl",
+      "sha256": "58BDF5FE7227EF9D9BEE3C412B29F10330504F6BBFB4E26691C4FF4A42A33F4A"
+    },
+    {
+      "path": "C:\\tmp\\ai-edu-douyin-surface-audit-summary.json",
+      "sha256": "CF077BAD59E2CD29DF9895F24CF360D4CDE84FF97677A5D461D788C957653365"
+    }
+  ],
+  "exhaustive_claim": false
+}

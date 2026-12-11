@@ -1,0 +1,82 @@
+{
+  "version": "methodology-teacher-bilibili-gap-probe-v1",
+  "observed_at_start": "2026-07-24T12:24:07.9087662+08:00",
+  "observed_at_end": "2026-07-24T12:32:04.210853+08:00",
+  "accounts_probed": 10,
+  "public_list_available_on_probe": [
+    {
+      "supplied_names": ["一化", "杰哥"],
+      "external_creator_id": "1526560679"
+    },
+    {
+      "supplied_names": ["黄夫人"],
+      "external_creator_id": "23630128"
+    },
+    {
+      "supplied_names": ["金晶"],
+      "external_creator_id": "80398123"
+    },
+    {
+      "supplied_names": ["安迎老师"],
+      "external_creator_id": "492547140"
+    }
+  ],
+  "blocked_http_412": [
+    {
+      "supplied_names": ["赵礼显"],
+      "external_creator_id": "488738478"
+    },
+    {
+      "supplied_names": ["北大跳跳"],
+      "external_creator_id": "439177375"
+    },
+    {
+      "supplied_names": ["万猛"],
+      "external_creator_id": "387800295"
+    },
+    {
+      "supplied_names": ["张鹏"],
+      "external_creator_id": "13891364"
+    },
+    {
+      "supplied_names": ["李林"],
+      "external_creator_id": "229823308"
+    },
+    {
+      "supplied_names": ["羊羊的地理教室"],
+      "external_creator_id": "471009583"
+    }
+  ],
+  "deep_probe": {
+    "supplied_names": ["一化", "杰哥"],
+    "external_creator_id": "1526560679",
+    "reported_public_upload_total": 559,
+    "pages_examined": 1,
+    "uploads_examined": 50,
+    "page_2_status": "blocked_http_412",
+    "prior_account_inventory_rows": 527,
+    "observed_rows_already_present": 48,
+    "delta_inventory_rows": 2,
+    "delta_native_content_ids": [
+      "BV1Ae9eBiEZr",
+      "BV1xngh6xEHx"
+    ],
+    "delta_classification": {
+      "high_school_teaching": 1,
+      "pending_classification": 1
+    },
+    "newest_publication_at": "2026-07-24T04:15:00Z"
+  },
+  "inventory_events_added": 2,
+  "unique_native_content_ids_added": 2,
+  "recency_priority_events_added": 1,
+  "rights_privacy": {
+    "minimal_public_metadata_only": true,
+    "media_downloaded": 0,
+    "comments_collected": 0,
+    "pii_collected": 0,
+    "login_or_captcha_bypass": false
+  },
+  "exhaustive_claim": false,
+  "blocker": "The deep probe reached page 1, then HTTP 412 on page 2. Earlier aggregate exclusions still lack a row-level ledger, so the account remains public_window_incomplete."
+}

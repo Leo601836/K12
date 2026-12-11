@@ -1,0 +1,62 @@
+{
+  "evidenceVersion": "production-readiness-local-synthetic-v2",
+  "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+  "generatedAt": "2026-08-28T12:48:42.154Z",
+  "startedAt": "2026-08-28T12:47:25.900Z",
+  "finishedAt": "2026-08-28T12:48:42.154Z",
+  "evidenceScope": "local_synthetic_single_process_sqlite",
+  "productionDeploymentStatus": "pending_external_environment_acceptance",
+  "reproductionCommand": "cd apps/web && npm.cmd run production:verify:100k",
+  "targetDistinctUsers": 100000,
+  "migrationCount": 69,
+  "lastMigration": "0065_grading_auxiliary_expansion.sql",
+  "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+  "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+  "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+  "machine": {
+    "osPlatform": "win32",
+    "osRelease": "10.0.26200",
+    "architecture": "x64",
+    "nodeVersion": "v25.8.2",
+    "sqliteVersion": "3.52.0",
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics         ",
+    "logicalCpuCount": 12,
+    "totalMemoryBytes": 16468996096,
+    "freeMemoryBytesAtReport": 6342795264,
+    "homeDirectoryRecorded": "present_not_disclosed"
+  },
+  "disclaimer": "通过仅表示此机器上的合成 SQLite/D1 兼容模式验证；不代表 Cloudflare D1、真实身份供应商、真实流量、法规审核、云端 SLO 或公网生产已经验收。",
+  "status": "passed",
+  "policyUnderTest": {
+    "anonymousRetention": "24 hours in existing session policy",
+    "externalAccountRetention": "account managed; explicit erasure required",
+    "legalHold": "separate review state; not simulated as an automatic bypass",
+    "deletionSemantics": "delete subject-owned app_sessions and cascaded learning data; retain only minimized append-only lifecycle evidence"
+  },
+  "tests": {
+    "requestedSubjects": 100,
+    "deletedSubjects": 100,
+    "completedLifecycleEvents": 100,
+    "tombstonedDeletedSubjects": 100,
+    "remainingSessionScopedRows": 0,
+    "remainingSessionTokenRateLimitRows": 0,
+    "remainingSessionIdRateLimitRows": 0,
+    "unaffectedControlSubjects": 100,
+    "appendOnlyMutationRejected": true,
+    "elapsedMs": 15299.94,
+    "subjectsPerSecond": 6.54
+  },
+  "recoveryDrill": {
+    "snapshotCreated": true,
+    "restoredCopyOpened": true,
+    "restoredSubjectCount": 100000,
+    "restoredLearningRoundCount": 100000,
+    "sqliteIntegrityCheck": "ok",
+    "passed": true
+  },
+  "backupArtifactCleanup": "temporary backup and restored copies removed in finally",
+  "limitations": [
+    "对象存储删除仍依赖现有 deletePaperObjects 路径；本负载未生成真实 R2 对象。",
+    "云端备份中的删除传播时限、法律保留和恢复审批仍待真实环境演练。"
+  ]
+}

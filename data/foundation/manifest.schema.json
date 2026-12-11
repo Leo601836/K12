@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zhijing.local/schemas/foundation-manifest.schema.json",
+  "title": "考试基础资料官方来源清单",
+  "type": "object",
+  "required": [
+    "id",
+    "track",
+    "program",
+    "year",
+    "region_code",
+    "subject",
+    "stage",
+    "artifact_type",
+    "title",
+    "publisher",
+    "official_url",
+    "access_status",
+    "rights_status",
+    "collection_status"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 3 },
+    "track": { "enum": ["gaokao", "qiangji", "competition"] },
+    "program": { "type": "string", "minLength": 1 },
+    "year": {
+      "type": "integer",
+      "minimum": 2012,
+      "description": "2012—2026 为首个十五年基线；每日增量任务可追加后续年度，历史记录不得删除。"
+    },
+    "region_code": { "type": "string", "pattern": "^CN(?:-[0-9]{2})?$" },
+    "institution_code": { "type": ["string", "null"] },
+    "subject": { "type": "string", "minLength": 1 },
+    "stage": { "type": "string", "minLength": 1 },
+    "artifact_type": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "publisher": { "type": "string", "minLength": 1 },
+    "official_url": { "type": "string", "format": "uri" },
+    "download_url": { "type": ["string", "null"], "format": "uri" },
+    "published_at": { "type": ["string", "null"] },
+    "access_status": {
+      "enum": [
+        "public_download",
+        "public_page_only",
+        "paid",
+        "login_required",
+        "explicitly_not_public",
+        "not_yet_published",
+        "not_found_on_official_site"
+      ]
+    },
+    "rights_status": {
+      "enum": ["link_only", "cc_by_nc", "public_domain", "permission_required", "unknown"]
+    },
+    "provenance_level": {
+      "enum": ["official_primary", "authorized_mirror", "secondary_verified"]
+    },
+    "collection_status": {
+      "enum": ["downloaded", "verified_link", "unavailable", "download_failed", "not_applicable"]
+    },
+    "local_path": { "type": ["string", "null"] },
+    "mime_type": { "type": ["string", "null"] },
+    "byte_size": { "type": ["integer", "null"], "minimum": 1 },
+    "sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+    "retrieved_at": { "type": ["string", "null"] },
+    "missing_reason": { "type": ["string", "null"] },
+    "content_scope": { "type": ["string", "null"] },
+    "completeness": { "enum": ["complete", "partial", "unknown", null] },
+    "notes": { "type": ["string", "null"] }
+    ,"extraction_status": {
+      "enum": ["not_attempted", "text_extracted", "archive_validated", "ocr_required", "unsupported", "failed"]
+    }
+    ,"extracted_text_path": { "type": ["string", "null"] }
+    ,"extracted_text_sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" }
+    ,"extracted_text_chars": { "type": ["integer", "null"], "minimum": 0 }
+    ,"page_count": { "type": ["integer", "null"], "minimum": 1 }
+    ,"archive_entry_count": { "type": ["integer", "null"], "minimum": 0 }
+    ,"archive_index_path": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

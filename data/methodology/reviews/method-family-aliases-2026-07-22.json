@@ -1,0 +1,15 @@
+{
+  "version": "methodology-family-review-v1",
+  "as_of": "2026-07-22T15:59:00Z",
+  "families": [
+    {
+      "canonical_family": "physics-whole-isolation",
+      "variant_method_keys": [
+        "force-whole-isolate-principles-scenarios",
+        "force-multibody-whole-isolate-framework"
+      ],
+      "relationship": "same_family_different_scope",
+      "reason": "两条内容都讲整体法与隔离法；前者面向基础原理和典型模型，后者面向多物体综合情境。保留两个候选变体，但统计规范方法家族时只能计为一个。"
+    }
+  ]
+}

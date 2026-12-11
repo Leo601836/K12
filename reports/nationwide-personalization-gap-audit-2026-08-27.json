@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "nationwide-personalization-gap-audit-v1",
+  "reportDate": "2026-08-27",
+  "generatedAt": "2026-08-27T17:03:59.822Z",
+  "scope": "Requirements 1-6 nationwide personalization completion gate before requirement 7 (G1 mathematics)",
+  "gate": "BLOCKED",
+  "g1": {
+    "unlocked": false,
+    "requirement": 7,
+    "status": "PAUSED",
+    "reason": "5 hard gate(s) failed; requirement 7 must remain paused."
+  },
+  "inputs": {
+    "paperAssignments": {
+      "path": "data/foundation/mappings/gaokao-paper-assignments.jsonl",
+      "exists": true
+    },
+    "officialManifest": {
+      "path": "data/foundation/manifests/gaokao.official.jsonl",
+      "exists": true
+    },
+    "publicGradingSources": {
+      "path": "data/foundation/sources/gaokao-2026-public-grading-process.official.json",
+      "exists": true
+    },
+    "learningGrowthMigration": {
+      "path": "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+      "exists": true
+    },
+    "gradingMigration": {
+      "path": "apps/web/drizzle/0052_nationwide_grading_standards.sql",
+      "exists": true
+    },
+    "specializationMigration": {
+      "path": "apps/web/drizzle/0053_g3_specialization_programs.sql",
+      "exists": true
+    },
+    "schema": {
+      "path": "apps/web/db/schema.ts",
+      "exists": true
+    },
+    "learningRecordsApi": {
+      "path": "apps/web/app/api/learning-records/route.ts",
+      "exists": true
+    },
+    "growthApi": {
+      "path": "apps/web/app/api/growth/profile/route.ts",
+      "exists": true
+    },
+    "growthAgent": {
+      "path": "apps/web/lib/growth/agent.ts",
+      "exists": true
+    },
+    "adaptiveThresholdAgent": {
+      "path": "apps/web/lib/growth/adaptive-thresholds.ts",
+      "exists": true
+    },
+    "specializationApi": {
+      "path": "apps/web/app/api/specialization/route.ts",
+      "exists": true
+    },
+    "specializationScoring": {
+      "path": "apps/web/lib/specialization.ts",
+      "exists": true
+    },
+    "methodologyCards": {
+      "path": "data/remediation/g3-math-stage-0.5-detailed-methodology.json",
+      "exists": true
+    }
+  },
+  "hardGates": [
+    {
+      "id": "paper_mapping_official_provenance",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "31 地区数学卷型必须齐全且逐地区达到 official_primary。"
+    },
+    {
+      "id": "official_grading_manifest",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "31 地区公开可用的评卷流程/评分资料槽位必须达到门槛；不可得资料不得猜补。"
+    },
+    {
+      "id": "grading_registry_approval",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "地区覆盖、人工批准且 product_eligible 的评分档案必须达标，并关闭公开数据缺口。"
+    },
+    {
+      "id": "feature_foundations",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "学习轮次、成长 Agent、自适应阈值和专项服务端判分基础必须全部存在。"
+    },
+    {
+      "id": "no_henan_runtime_hard_lock",
+      "passed": true,
+      "status": "PASS",
+      "requirement": "面向用户的运行时代码不得继续把地区固定为河南。"
+    },
+    {
+      "id": "arbitrary_topic_data",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "任意用户输入主题必须有已审核内容，或明确保持阻断，不能悄悄套用河南 Demo。"
+    },
+    {
+      "id": "production_100k_readiness",
+      "passed": false,
+      "status": "BLOCKED",
+      "requirement": "必须具备 10 万用户容量、跨用户隔离、保留/删除和压测的独立验收证据。"
+    }
+  ],
+  "failedHardGateCount": 5,
+  "checks": {
+    "paperMapping": {
+      "expectedProvinceLevelRegions": 31,
+      "mappingRowCount": 31,
+      "mappedProvinceLevelRegionCount": 31,
+      "missingRegionCount": 0,
+      "duplicateRegionCodes": [],
+      "provenanceCounts": {
+        "secondary_verified": 31
+      },
+      "verificationStatusCounts": {
+        "verified": 31
+      },
+      "officialPrimaryRegionCount": 0,
+      "secondaryVerifiedRegionCount": 31,
+      "coveragePassed": true,
+      "officialProvenancePassed": false,
+      "passed": false
+    },
+    "gradingManifest": {
+      "expectedScopesPerArtifact": 32,
+      "expectedProvinceLevelScopesPerArtifact": 31,
+      "totalRows": 96,
+      "byArtifact": {
+        "local_scoring_rules": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 0,
+          "unavailableCount": 32,
+          "pendingOrOtherCount": 0,
+          "usableProvinceLevelRegionCount": 0,
+          "missingProvinceLevelRegionCount": 31,
+          "collectionStatusCounts": {
+            "unavailable": 32
+          },
+          "publiclyUsableIds": []
+        },
+        "marking_process": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 2,
+          "unavailableCount": 30,
+          "pendingOrOtherCount": 0,
+          "usableProvinceLevelRegionCount": 1,
+          "missingProvinceLevelRegionCount": 30,
+          "collectionStatusCounts": {
+            "unavailable": 30,
+            "verified_link": 2
+          },
+          "publiclyUsableIds": [
+            "gaokao-cn-2026-marking_process",
+            "gaokao-cn-62-2026-marking_process"
+          ]
+        },
+        "scoring_reference": {
+          "rowCount": 32,
+          "usablePublicEvidenceCount": 0,
+          "unavailableCount": 32,
+          "pendingOrOtherCount": 0,
+          "usableProvinceLevelRegionCount": 0,
+          "missingProvinceLevelRegionCount": 31,
+          "collectionStatusCounts": {
+            "unavailable": 32
+          },
+          "publiclyUsableIds": []
+        }
+      },
+      "completePublicCoveragePassed": false,
+      "passed": false
+    },
+    "gradingRegistry": {
+      "exists": true,
+      "migrationSourceSeedCount": 10,
+      "officialPublicMetadataSourceCount": 10,
+      "sourceCount2026": 9,
+      "nationalScopeSourceCount2026": 3,
+      "provinceLevelSourceRegionCount2026": 5,
+      "provinceLevelSourceRegions2026": [
+        "CN-11",
+        "CN-32",
+        "CN-37",
+        "CN-42",
+        "CN-51"
+      ],
+      "missingProvinceLevelSourceRegionCount2026": 26,
+      "sourceReviewStatusCounts": {
+        "pending_review": 10
+      },
+      "candidateProfileSeedCount": 6,
+      "approvedProfileSeedCount": 0,
+      "productEligibleProfileSeedCount": 0,
+      "openGapCountFromSourceRegistry": 3,
+      "openGapSeedCount": 6,
+      "liveDatabaseQueried": false,
+      "evidenceBoundary": "Counts describe checked-in official-link metadata and migration seeds, not a live D1 approval state. Pending-review public process pages are not item-level scoring rubrics.",
+      "passed": false
+    },
+    "featureFoundations": {
+      "checks": {
+        "learningRoundDatabase": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+            "apps/web/db/schema.ts"
+          ],
+          "note": "learning_rounds and append-only round events"
+        },
+        "clickableRoundHistoryApi": {
+          "passed": true,
+          "paths": [
+            "apps/web/app/api/learning-records/route.ts"
+          ],
+          "note": "round list plus roundId detail contract"
+        },
+        "learnerGrowthDatabaseAndAgent": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0051_learning_rounds_and_growth.sql",
+            "apps/web/lib/growth/agent.ts",
+            "apps/web/app/api/growth/profile/route.ts"
+          ],
+          "note": "growth path, next-step and learning-style candidate agent"
+        },
+        "adaptiveThresholdAgent": {
+          "passed": true,
+          "paths": [
+            "apps/web/lib/growth/adaptive-thresholds.ts"
+          ],
+          "note": "bounded 105-120 score and 75%-88% accuracy thresholds with minimum evidence"
+        },
+        "specializationDatabase": {
+          "passed": true,
+          "paths": [
+            "apps/web/drizzle/0053_g3_specialization_programs.sql",
+            "apps/web/db/schema.ts"
+          ],
+          "note": "specialized path, one-or-many topics and assessment persistence"
+        },
+        "serverSideSpecializationJudgement": {
+          "passed": true,
+          "paths": [
+            "apps/web/app/api/specialization/route.ts",
+            "apps/web/lib/specialization.ts"
+          ],
+          "note": "server-derived eligibility and strict final-assessment judgement"
+        }
+      },
+      "passed": true
+    },
+    "henanHardLocks": {
+      "scanRoots": [
+        "apps/web/app",
+        "apps/web/lib",
+        "apps/web/public/product",
+        "apps/web/public/platform"
+      ],
+      "runtimeHardLockCount": 0,
+      "matches": [],
+      "exclusions": "Historical migrations, tests, reports, docs, generated demo data and source registries are excluded. A 河南 label inside a complete region catalog is not itself a lock.",
+      "passed": true
+    },
+    "arbitraryTopicData": {
+      "checkedInDetailedMethodologyCardCount": 10,
+      "checkedInScope": {
+        "grade": "高三",
+        "track": "普通高考",
+        "subject": "数学",
+        "province": "河南",
+        "year": 2026,
+        "paper": "全国一卷"
+      },
+      "releaseStatus": "demo_only",
+      "arbitraryManualTopicsAllowed": true,
+      "unresolvedTopicStateImplemented": true,
+      "mayReturnPendingContent": true,
+      "allArbitraryTopicsHaveApprovedContentEvidence": false,
+      "gap": "The service correctly preserves unmatched user topics as pending_content/pending_classification, but the checked-in registry has only a finite demo card set and cannot prove approved content for every arbitrary topic.",
+      "passed": false
+    },
+    "productionReadiness": {
+      "targetDistinctUsers": 100000,
+      "currentClaim": "not_production_ready",
+      "evidence": {
+        "capacityPlan": {
+          "path": "reports/production-readiness/100k-capacity-plan.json",
+          "exists": false,
+          "status": null,
+          "targetDistinctUsers": null,
+          "passed": false
+        },
+        "userIsolation": {
+          "path": "reports/production-readiness/multi-user-isolation-acceptance.json",
+          "exists": false,
+          "status": null,
+          "targetDistinctUsers": null,
+          "passed": false
+        },
+        "retentionAndDeletion": {
+          "path": "reports/production-readiness/retention-deletion-acceptance.json",
+          "exists": false,
+          "status": null,
+          "targetDistinctUsers": null,
+          "passed": false
+        },
+        "loadTest": {
+          "path": "reports/production-readiness/100k-load-test.json",
+          "exists": false,
+          "status": null,
+          "targetDistinctUsers": null,
+          "passed": false
+        }
+      },
+      "boundary": "These acceptance artifacts must be independently produced. Schema indexes, session_id columns, TODOs and architecture prose are not substitutes.",
+      "passed": false
+    }
+  },
+  "unresolvedGaps": [
+    {
+      "id": "GAP-PAPER-PROVENANCE-2026-MATH",
+      "severity": "blocking",
+      "scope": "2026 mathematics / 31 province-level regions",
+      "finding": "31 region mappings are secondary_verified; 0 are official_primary.",
+      "nextEvidence": "Province/exam-authority primary sources and dated per-region approval records."
+    },
+    {
+      "id": "GAP-MANIFEST-LOCAL_SCORING_RULES",
+      "severity": "blocking",
+      "scope": "2026 local_scoring_rules",
+      "finding": "0/31 province-level regions have publicly usable evidence; 32 of 32 national-plus-region slots are unavailable.",
+      "nextEvidence": "Keep unavailable/confidential status; use only lawfully public, human-approved evidence and never infer internal rubrics."
+    },
+    {
+      "id": "GAP-MANIFEST-MARKING_PROCESS",
+      "severity": "blocking",
+      "scope": "2026 marking_process",
+      "finding": "1/31 province-level regions have publicly usable evidence; 30 of 32 national-plus-region slots are unavailable.",
+      "nextEvidence": "Continue official public-process collection and human review."
+    },
+    {
+      "id": "GAP-MANIFEST-SCORING_REFERENCE",
+      "severity": "blocking",
+      "scope": "2026 scoring_reference",
+      "finding": "0/31 province-level regions have publicly usable evidence; 32 of 32 national-plus-region slots are unavailable.",
+      "nextEvidence": "Keep unavailable/confidential status; use only lawfully public, human-approved evidence and never infer internal rubrics."
+    },
+    {
+      "id": "GAP-GRADING-REGISTRY-APPROVAL",
+      "severity": "blocking",
+      "scope": "national and regional grading profiles",
+      "finding": "5/31 regions have initial 2026 public metadata; approved profile seeds=0; open checked-in gaps=9.",
+      "nextEvidence": "Complete lawful regional coverage, academic review and product-eligibility approval without reconstructing confidential rules."
+    },
+    {
+      "id": "GAP-ARBITRARY-SPECIALIZATION-CONTENT",
+      "severity": "blocking",
+      "scope": "student-entered or AI-selected G3 mathematics topics",
+      "finding": "The service correctly preserves unmatched user topics as pending_content/pending_classification, but the checked-in registry has only a finite demo card set and cannot prove approved content for every arbitrary topic.",
+      "nextEvidence": "Approved topic taxonomy, content cards, layered exercises and final assessments with a visible pending-content fallback for every uncovered topic."
+    },
+    {
+      "id": "GAP-100K-PRODUCTION-READINESS",
+      "severity": "blocking",
+      "scope": "future public multi-user service",
+      "finding": "No complete accepted evidence set for 100k capacity, user isolation, retention/deletion and load testing.",
+      "nextEvidence": [
+        "reports/production-readiness/100k-capacity-plan.json",
+        "reports/production-readiness/multi-user-isolation-acceptance.json",
+        "reports/production-readiness/retention-deletion-acceptance.json",
+        "reports/production-readiness/100k-load-test.json"
+      ]
+    }
+  ],
+  "policyNotes": [
+    "A public marking-process page is usable only as process context; it is not an item-level scoring reference or a local scoring rule.",
+    "Unavailable or confidential scoring evidence remains a recorded gap and is never reconstructed from third-party material.",
+    "Engineering tables and passing unit tests do not constitute 100,000-user production acceptance.",
+    "Adaptive thresholds are demo path controls, not formal mastery or score predictions."
+  ]
+}

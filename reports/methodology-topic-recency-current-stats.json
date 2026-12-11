@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-24T05:41:39.939Z",
+  "policy_version": "user-priority-teacher-policy-v3",
+  "policy": "newer_publication_year_and_date_higher",
+  "source_cutoff_at": "2026-07-24T04:56:35.713255Z",
+  "computed_at": "2026-07-24T04:56:36.713Z",
+  "inventory_source_files": [
+    "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh-remaining\\bilibili-inventory.jsonl",
+    "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-inventory.jsonl",
+    "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24\\bilibili-inventory.jsonl"
+  ],
+  "delta_source_files": [
+    "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-inventory.jsonl",
+    "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh-remaining\\bilibili-inventory.jsonl"
+  ],
+  "inventory_events": 10961,
+  "affected_topic_keys": [
+    "chemistry|反应速率与平衡",
+    "physics|力与牛顿定律",
+    "physics|电场",
+    "physics|电磁感应",
+    "physics|能量与动量",
+    "physics|运动学"
+  ],
+  "affected_topics": 6,
+  "rerank_snapshot_events": 570,
+  "events_already_present": 570,
+  "events_to_append": 0,
+  "applied": true,
+  "database": {
+    "path": "D:\\PhD\\AI教育\\apps\\web\\.wrangler\\state\\v3\\d1\\miniflare-D1DatabaseObject\\faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "recency_history_events_before_apply": 7509,
+    "recency_history_events": 7509,
+    "current_recency_snapshot_events": 6379,
+    "expected_current_recency_snapshot_events": 6379,
+    "current_snapshot_missing_events": 0,
+    "current_rank_mismatches": 0,
+    "current_state_selector": "maximum computed_at per topic_key"
+  },
+  "append_only": true,
+  "output": "D:\\PhD\\AI教育\\tmp\\methodology-topic-recency-rerank.sql"
+}

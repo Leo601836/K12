@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-07-28T07:28:29.713Z",
+  "version": "g3-gaokao-all-subjects-knowledge-graph-v1",
+  "status": "candidate_academic_review_required",
+  "review_boundary": "本版本用于产品、数据契约和学习路线验收；九科节点、边及方法论匹配均须经过对应学科教研审核后才能成为正式推荐。",
+  "source_basis": [
+    "高三九科差异化教研候选分类源",
+    "用户指定教师滚动近十年公开可枚举视频清单",
+    "项目内通用方法论 manifests、粗知识点映射与细粒度候选标签"
+  ],
+  "inventory_source_files": [
+    "data/methodology/teacher-videos/runs/2026-07-24-follower-refresh-remaining/bilibili-inventory.jsonl",
+    "data/methodology/teacher-videos/runs/2026-07-24-follower-refresh/bilibili-inventory.jsonl",
+    "data/methodology/teacher-videos/runs/2026-07-24/bilibili-inventory.jsonl"
+  ],
+  "subjects": {
+    "math": {
+      "subject": "math",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.7afa38e4235b0e4c",
+      "matcherSnapshotHash": "7afa38e4235b0e4c",
+      "domains": 12,
+      "children": 66,
+      "nodes": 79,
+      "edges": 143,
+      "inventoryEvents": 1338,
+      "uniqueNativeContentIds": 1338,
+      "high3OrAllTaggedEvents": 734,
+      "specificNodeMatchedEvents": 754,
+      "rootPendingEvents": 584,
+      "candidateMatchEvents": 1677,
+      "teacherInventoryItemsWithExplicitMethods": 7,
+      "curatedMethodContentEvents": 15,
+      "curatedMethods": 15,
+      "approvedMatches": 0,
+      "teachers": {
+        "一数": 696,
+        "赵礼显": 642
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 719,
+        "manifest_topic_ref": 9,
+        "subject_scope_pending_classification": 584,
+        "title_keyword": 365
+      }
+    },
+    "chinese": {
+      "subject": "chinese",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.7253338a3d0f06e4",
+      "matcherSnapshotHash": "7253338a3d0f06e4",
+      "domains": 8,
+      "children": 51,
+      "nodes": 60,
+      "edges": 109,
+      "inventoryEvents": 779,
+      "uniqueNativeContentIds": 779,
+      "high3OrAllTaggedEvents": 369,
+      "specificNodeMatchedEvents": 574,
+      "rootPendingEvents": 205,
+      "candidateMatchEvents": 957,
+      "teacherInventoryItemsWithExplicitMethods": 7,
+      "curatedMethodContentEvents": 11,
+      "curatedMethods": 10,
+      "approvedMatches": 0,
+      "teachers": {
+        "陈焕文": 38,
+        "董腾": 204,
+        "石油": 537
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 456,
+        "manifest_topic_ref": 10,
+        "subject_scope_pending_classification": 205,
+        "title_keyword": 286
+      }
+    },
+    "english": {
+      "subject": "english",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.6ea32202baa4b9ce",
+      "matcherSnapshotHash": "6ea32202baa4b9ce",
+      "domains": 10,
+      "children": 56,
+      "nodes": 67,
+      "edges": 121,
+      "inventoryEvents": 1256,
+      "uniqueNativeContentIds": 1256,
+      "high3OrAllTaggedEvents": 1223,
+      "specificNodeMatchedEvents": 651,
+      "rootPendingEvents": 605,
+      "candidateMatchEvents": 1535,
+      "teacherInventoryItemsWithExplicitMethods": 9,
+      "curatedMethodContentEvents": 17,
+      "curatedMethods": 17,
+      "approvedMatches": 0,
+      "teachers": {
+        "李辉": 33,
+        "free": 1223
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 646,
+        "manifest_topic_ref": 12,
+        "subject_scope_pending_classification": 605,
+        "title_keyword": 272
+      }
+    },
+    "physics": {
+      "subject": "physics",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.42666768a3c45e06",
+      "matcherSnapshotHash": "42666768a3c45e06",
+      "domains": 16,
+      "children": 105,
+      "nodes": 122,
+      "edges": 225,
+      "inventoryEvents": 1414,
+      "uniqueNativeContentIds": 1414,
+      "high3OrAllTaggedEvents": 273,
+      "specificNodeMatchedEvents": 954,
+      "rootPendingEvents": 460,
+      "candidateMatchEvents": 1673,
+      "teacherInventoryItemsWithExplicitMethods": 5,
+      "curatedMethodContentEvents": 9,
+      "curatedMethods": 9,
+      "approvedMatches": 0,
+      "teachers": {
+        "北大跳跳": 744,
+        "黄夫人": 670
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 383,
+        "manifest_topic_ref": 7,
+        "subject_scope_pending_classification": 460,
+        "title_keyword": 823
+      }
+    },
+    "chemistry": {
+      "subject": "chemistry",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.77ed7b9420c0290c",
+      "matcherSnapshotHash": "77ed7b9420c0290c",
+      "domains": 15,
+      "children": 106,
+      "nodes": 122,
+      "edges": 226,
+      "inventoryEvents": 2191,
+      "uniqueNativeContentIds": 2191,
+      "high3OrAllTaggedEvents": 900,
+      "specificNodeMatchedEvents": 1098,
+      "rootPendingEvents": 1093,
+      "candidateMatchEvents": 2502,
+      "teacherInventoryItemsWithExplicitMethods": 7,
+      "curatedMethodContentEvents": 9,
+      "curatedMethods": 9,
+      "approvedMatches": 0,
+      "teachers": {
+        "高东辉": 796,
+        "李政": 545,
+        "清越": 321,
+        "一化 / 杰哥": 529
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 534,
+        "manifest_topic_ref": 12,
+        "subject_scope_pending_classification": 1093,
+        "title_keyword": 863
+      }
+    },
+    "biology": {
+      "subject": "biology",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.498c472527ae67d8",
+      "matcherSnapshotHash": "498c472527ae67d8",
+      "domains": 13,
+      "children": 95,
+      "nodes": 109,
+      "edges": 202,
+      "inventoryEvents": 1600,
+      "uniqueNativeContentIds": 1600,
+      "high3OrAllTaggedEvents": 727,
+      "specificNodeMatchedEvents": 713,
+      "rootPendingEvents": 887,
+      "candidateMatchEvents": 1838,
+      "teacherInventoryItemsWithExplicitMethods": 1,
+      "curatedMethodContentEvents": 6,
+      "curatedMethods": 6,
+      "approvedMatches": 0,
+      "teachers": {
+        "金晶": 205,
+        "李林": 657,
+        "万猛": 515,
+        "张鹏": 223
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 484,
+        "subject_scope_pending_classification": 887,
+        "title_keyword": 467
+      }
+    },
+    "history": {
+      "subject": "history",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.a39f54f98582ea48",
+      "matcherSnapshotHash": "a39f54f98582ea48",
+      "domains": 10,
+      "children": 59,
+      "nodes": 70,
+      "edges": 127,
+      "inventoryEvents": 1435,
+      "uniqueNativeContentIds": 1435,
+      "high3OrAllTaggedEvents": 526,
+      "specificNodeMatchedEvents": 550,
+      "rootPendingEvents": 885,
+      "candidateMatchEvents": 1499,
+      "teacherInventoryItemsWithExplicitMethods": 1,
+      "curatedMethodContentEvents": 8,
+      "curatedMethods": 7,
+      "approvedMatches": 0,
+      "teachers": {
+        "定哥": 984,
+        "刘勖文老师": 451
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 347,
+        "manifest_topic_ref": 1,
+        "subject_scope_pending_classification": 885,
+        "title_keyword": 266
+      }
+    },
+    "geography": {
+      "subject": "geography",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.4a3f26fbfe406297",
+      "matcherSnapshotHash": "4a3f26fbfe406297",
+      "domains": 10,
+      "children": 60,
+      "nodes": 71,
+      "edges": 129,
+      "inventoryEvents": 1399,
+      "uniqueNativeContentIds": 1399,
+      "high3OrAllTaggedEvents": 498,
+      "specificNodeMatchedEvents": 483,
+      "rootPendingEvents": 916,
+      "candidateMatchEvents": 1431,
+      "teacherInventoryItemsWithExplicitMethods": 1,
+      "curatedMethodContentEvents": 3,
+      "curatedMethods": 3,
+      "approvedMatches": 0,
+      "teachers": {
+        "安迎老师": 131,
+        "刘勖文老师": 451,
+        "羊羊的地理教室": 817
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 348,
+        "subject_scope_pending_classification": 916,
+        "title_keyword": 167
+      }
+    },
+    "politics": {
+      "subject": "politics",
+      "matcherBaseVersion": "g3-all-subject-methodology-matcher-v3",
+      "matcherVersion": "g3-all-subject-methodology-matcher-v3+snapshot.c402b581a00192d8",
+      "matcherSnapshotHash": "c402b581a00192d8",
+      "domains": 9,
+      "children": 55,
+      "nodes": 65,
+      "edges": 118,
+      "inventoryEvents": 451,
+      "uniqueNativeContentIds": 451,
+      "high3OrAllTaggedEvents": 346,
+      "specificNodeMatchedEvents": 268,
+      "rootPendingEvents": 183,
+      "candidateMatchEvents": 551,
+      "teacherInventoryItemsWithExplicitMethods": 1,
+      "curatedMethodContentEvents": 5,
+      "curatedMethods": 4,
+      "approvedMatches": 0,
+      "teachers": {
+        "刘勖文老师": 451
+      },
+      "matchTypes": {
+        "existing_topic_mapping": 319,
+        "subject_scope_pending_classification": 183,
+        "title_keyword": 49
+      }
+    }
+  },
+  "total": {
+    "nodes": 765,
+    "edges": 1400,
+    "inventory_events": 10961,
+    "subject_inventory_assignments": 11863,
+    "unique_native_content_ids": 10942,
+    "multi_subject_inventory_events": 451,
+    "multi_subject_cardinality": {
+      "3": 451
+    },
+    "cross_account_duplicate_bvid_groups": 16,
+    "cross_account_extra_scope_events": 19,
+    "candidate_match_events": 13663,
+    "curated_content_match_events": 99,
+    "matcher_snapshots": 9,
+    "matcher_activations": 9,
+    "approved_match_events": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": [],
+    "allNodeIdsUnique": true,
+    "allEdgesResolved": true,
+    "noFallbackTitles": true,
+    "allMatchesCandidate": true,
+    "exhaustiveClaim": false
+  }
+}

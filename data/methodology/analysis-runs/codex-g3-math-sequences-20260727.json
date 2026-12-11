@@ -1,0 +1,565 @@
+{
+  "runVersion": "codex-three-agent-analysis-run-v2",
+  "runId": "codex-g3-math-sequences-20260727",
+  "createdAt": "2026-07-27T00:35:20.3897995+08:00",
+  "executionMode": {
+    "orchestrator": "codex_desktop_subagents",
+    "agentCount": 3,
+    "externalLlmApiUsed": false,
+    "formalProviderPipelineExecuted": false,
+    "modelProvider": "openai_codex",
+    "modelName": "gpt-5",
+    "temperatureBoundary": "runtime_temperature_not_exposed_d1_schema_default_zero",
+    "persistence": "candidate_d1_import_manifest",
+    "compatibilityBoundary": "v2_partial_fusion_not_v1_full_method_contract"
+  },
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "subject": "math",
+    "knowledgeGraphReleaseId": "kg-release-g3-gaokao-math-v1",
+    "knowledgeNode": {
+      "id": "g3-math-sequences",
+      "title": "数列"
+    },
+    "coverageBoundary": "one_node_canary_not_all_g3_math"
+  },
+  "inputFile": "data/methodology/analysis-canary/g3-math-sequences-public-evidence-2026-07-27.json",
+  "evidencePacketFile": "data/methodology/evidence/2026-07-27/g3-math-sequences-public-evidence.json",
+  "inputSha256": "ed7cd1706899defff071d1a3cd900fb2829f34034196a2fb1b7ff17dad04ec65",
+  "inventorySnapshotSha256": "1c65a9834c03138d51b48ab40888b44bd27cb46820911aafda0bf77fe816516f",
+  "sourceTrace": [
+    {
+      "suppliedName": "赵礼显",
+      "inventoryEventId": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+      "nativeContentId": "BV1JmYKznErg",
+      "gradeStages": ["g3"],
+      "evidenceRef": "evidence-bv1jmykznerg-public-description-20260727",
+      "supportBoundary": "learning_activity_sequence_only",
+      "recommendationStatus": "pending_review"
+    },
+    {
+      "suppliedName": "一数",
+      "inventoryEventId": "methodology-teacher-video-inventory-28ee682a3a781f0f8a71",
+      "nativeContentId": "BV1cE411E7mx",
+      "gradeStages": ["unknown"],
+      "evidenceRef": "evidence-bv1ce411e7mx-public-chapter-sequence-20260727",
+      "supportBoundary": "course_sequence_and_method_labels_only",
+      "recommendationStatus": "pending_review"
+    }
+  ],
+  "agents": {
+    "extractor": {
+      "role": "codex_extractor",
+      "isolatedFromUpstream": true,
+      "evidenceBearingTeacherCount": 2,
+      "outputs": [
+        {
+          "teacher": "赵礼显",
+          "methodologyKey": "construct_sequence_example_to_analogous_transfer",
+          "candidateType": "learning_activity_sequence",
+          "steps": [
+            "围绕构造数列求通项练习若干例题。",
+            "完成例题练习后再做同类题型。"
+          ],
+          "evidenceRefs": [
+            "evidence-bv1jmykznerg-public-description-20260727"
+          ],
+          "supportBoundary": "learning_activity_sequence_only",
+          "confidenceBps": 7200
+        },
+        {
+          "teacher": "一数",
+          "methodologyKey": "sequence_course_foundations_to_general_term_and_summation",
+          "candidateType": "course_sequence",
+          "gradeStages": ["unknown"],
+          "steps": [
+            "数列概念与表示。",
+            "等差概念、前n项和与习题课。",
+            "等比概念与前n项和。",
+            "累加法、累乘法、待定系数与换元法求通项等公开方法标签。",
+            "和与通项关系、An与Sn混搭，以及公开求和方法标签。"
+          ],
+          "evidenceRefs": [
+            "evidence-bv1ce411e7mx-public-chapter-sequence-20260727"
+          ],
+          "supportBoundary": "course_sequence_and_method_labels_only",
+          "confidenceBps": 8200
+        }
+      ],
+      "forbiddenInferences": [
+        "内部代数算法",
+        "方法选择与切换规则",
+        "自检点与常见错误",
+        "把一数标为高三专属",
+        "学习效果与教师优劣"
+      ]
+    },
+    "fusion": {
+      "role": "codex_fusion",
+      "baselineLockedAt": "2026-07-26T16:23:28.0977791Z",
+      "extractorOutputsSeenBeforeBaseline": false,
+      "teachersWithUsableEvidence": 2,
+      "claimCoverage": "5/5",
+      "mode": "teacher_attributed_complementary_branches_only",
+      "allowNodeLevelFusion": true,
+      "allowMethodLevelInvariantFusion": false,
+      "invariantCore": [],
+      "conditionalBranches": [
+        {
+          "branchId": "zhaolixian-construct-sequence-learning-activity",
+          "teacherRefs": ["赵礼显"],
+          "supportBoundary": "learning_activity_sequence_only",
+          "evidenceRefs": [
+            "evidence-bv1jmykznerg-public-description-20260727"
+          ]
+        },
+        {
+          "branchId": "yishu-public-sequence-course-order",
+          "teacherRefs": ["一数"],
+          "gradeStages": ["unknown"],
+          "supportBoundary": "course_sequence_and_method_labels_only",
+          "evidenceRefs": [
+            "evidence-bv1ce411e7mx-public-chapter-sequence-20260727"
+          ]
+        }
+      ],
+      "emptyBecauseUnsupported": [
+        "unifiedSteps",
+        "selectionMatrix",
+        "selfChecks",
+        "commonErrors",
+        "counterexamples"
+      ],
+      "gaps": [
+        "no_evidenced_cross_teacher_method_overlap",
+        "internal_algorithm_not_evidenced",
+        "selection_rules_not_evidenced",
+        "self_checks_and_failure_modes_not_evidenced",
+        "grade_stage_unresolved_for_yishu",
+        "one_node_canary_only"
+      ]
+    },
+    "reviewer": {
+      "role": "codex_reviewer",
+      "baselineLockedAt": "2026-07-26T16:23:52.2192626Z",
+      "reviewCompletedAt": "2026-07-26T16:28:13.7268686Z",
+      "baselineWasLockedBeforeUpstreamComparison": true,
+      "claimBoundaryViolations": [],
+      "evidenceRefsCompleteness": "complete_for_claimed_scope",
+      "extractorTeacherCoverage": "2/2",
+      "fusionClaimCoverage": "5/5",
+      "initialAgreementStatus": "consistent",
+      "initialProductGateStatus": "blocked",
+      "initialFinalStatus": "candidate_academic_review_required"
+    }
+  },
+  "boundedDiscussion": {
+    "rounds": 1,
+    "disagreementKey": "product_gate_definition",
+    "newImplementationFact": "default-disabled authenticated no-store internal review queue isolated from all student-facing consumers",
+    "resolution": "internal_preview_means_protected_human_review_visibility_only",
+    "agreementStatus": "resolved_after_discussion",
+    "doesNotMean": [
+      "academic approval",
+      "student-facing product application",
+      "publication approval",
+      "teacher or resource recommendation"
+    ]
+  },
+  "resolution": {
+    "agreementStatus": "resolved_after_discussion",
+    "evidenceGateStatus": "ready",
+    "productGateStatus": "internal_preview",
+    "finalStatus": "human_review_required",
+    "recommendationStatus": "pending_review",
+    "allowedUse": "protected_internal_review_queue_only",
+    "studentFacingEligible": false,
+    "publicationEligible": false,
+    "remainingHumanGates": [
+      "academic_claim_review",
+      "rights_and_retention_review",
+      "grade_boundary_review",
+      "recommendation_approval"
+    ]
+  },
+  "d1Import": {
+    "pipeline": {
+      "id": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+      "pipelineVersion": "codex-three-agent-partial-fusion-v2",
+      "subject": "math",
+      "knowledgeGraphReleaseId": "kg-release-g3-gaokao-math-v1",
+      "teacherScope": ["赵礼显", "一数"],
+      "inventorySnapshotHash": "1c65a9834c03138d",
+      "sourceObservedThrough": "2026-07-26T16:11:03.9270242Z",
+      "windowStart": "2016-07-24T00:00:00Z",
+      "windowEnd": "2026-07-24T23:59:59Z",
+      "decisionStatus": "candidate_academic_review_required",
+      "createdAt": "2026-07-26T16:35:20.3897995Z"
+    },
+    "agentRuns": [
+      {
+        "id": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "pipelineId": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+        "agentRole": "extractor",
+        "scopeKey": "math:g3-math-sequences:two-teacher-v2",
+        "agentVersion": "codex-extractor-v2-manual",
+        "promptVersion": "codex-g3-sequence-evidence-v2",
+        "contractVersion": "methodology-partial-fusion-v2",
+        "modelProvider": "openai_codex",
+        "modelName": "gpt-5",
+        "independenceKey": "codex-primary-context-v2",
+        "inputHash": "ed7cd1706899deff",
+        "temperatureMilli": 0,
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-run-fusion-g3-math-sequences-20260727",
+        "pipelineId": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+        "agentRole": "fusion",
+        "scopeKey": "math:g3-math-sequences:two-teacher-v2",
+        "agentVersion": "methodology-fusion-agent-v1",
+        "promptVersion": "codex-g3-sequence-evidence-v2",
+        "contractVersion": "methodology-partial-fusion-v2",
+        "modelProvider": "openai_codex",
+        "modelName": "gpt-5",
+        "independenceKey": "codex-primary-context-v2",
+        "inputHash": "70dba8c03fc628d8",
+        "temperatureMilli": 0,
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-run-reviewer-g3-math-sequences-20260727",
+        "pipelineId": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+        "agentRole": "reviewer",
+        "scopeKey": "math:g3-math-sequences:two-teacher-v2",
+        "agentVersion": "codex-reviewer-v2-manual",
+        "promptVersion": "codex-g3-sequence-evidence-v2",
+        "contractVersion": "methodology-partial-fusion-v2",
+        "modelProvider": "openai_codex",
+        "modelName": "gpt-5",
+        "independenceKey": "codex-reviewer-blind-baseline-v2",
+        "inputHash": "42c41f2ebfd80d46",
+        "temperatureMilli": 0,
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      }
+    ],
+    "stateEvents": [
+      {
+        "id": "methodology-analysis-state-extractor-completed-20260727",
+        "agentRunId": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "state": "completed",
+        "detail": {
+          "evidenceBearingTeachers": 2,
+          "scopeBoundary": "one_node_canary_not_all_g3_math"
+        },
+        "occurredAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-state-fusion-completed-20260727",
+        "agentRunId": "methodology-analysis-run-fusion-g3-math-sequences-20260727",
+        "state": "completed",
+        "detail": {
+          "baselineLockedAt": "2026-07-26T16:23:28.0977791Z",
+          "mode": "teacher_attributed_complementary_branches_only"
+        },
+        "occurredAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-state-reviewer-needs-human-20260727",
+        "agentRunId": "methodology-analysis-run-reviewer-g3-math-sequences-20260727",
+        "state": "needs_human_review",
+        "detail": {
+          "baselineLockedAt": "2026-07-26T16:23:52.2192626Z",
+          "remainingGates": [
+            "academic_claim_review",
+            "rights_and_retention_review",
+            "grade_boundary_review",
+            "recommendation_approval"
+          ]
+        },
+        "occurredAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      }
+    ],
+    "evidenceLinks": [
+      {
+        "id": "methodology-analysis-evidence-zhao-sequence-20260727",
+        "packetId": "evidence-bv1jmykznerg-public-description-20260727",
+        "agentRunId": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "inventoryEventId": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+        "evidenceClass": "public_description",
+        "sourceUrl": "https://www.bilibili.com/video/BV1JmYKznErg",
+        "sourceLocator": {
+          "backend": "agent-reach:bili-cli",
+          "contentId": "BV1JmYKznErg",
+          "field": "data.video.description",
+          "schemaVersion": "1"
+        },
+        "sourceTextLength": 579,
+        "sourceTextSha256": "de5d72ec8fe0dfcc1231082dba7808b2c60268583b5a0818ba8323495fbff131",
+        "summarySha256": "d975bba6391e8e249a2dc14cfb30c2d16a7803c57a9e232d8add6bbabdb5cc2e",
+        "observationSha256": "002ca91bf971e175e42723aed5590eef38ee956448cffe79502eeb4c14bb2c6a",
+        "evidenceDigest": "002ca91bf971e175",
+        "sourceObservedAt": "2026-07-26T16:07:13.4161486Z",
+        "supportsMethodSteps": true,
+        "supportBoundary": "learning_activity_sequence_only",
+        "rightsClass": "link_only",
+        "privacyClass": "public_non_personal_learning_content",
+        "authorized": false,
+        "authorizationBasis": "public_platform_metadata_link_only_no_analysis_license",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-evidence-yishu-sequence-20260727",
+        "packetId": "evidence-bv1ce411e7mx-public-chapter-sequence-20260727",
+        "agentRunId": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "inventoryEventId": "methodology-teacher-video-inventory-28ee682a3a781f0f8a71",
+        "evidenceClass": "public_chapter",
+        "sourceUrl": "https://www.bilibili.com/video/BV1cE411E7mx",
+        "sourceLocator": {
+          "backend": "bilibili-public-api",
+          "contentId": "BV1cE411E7mx",
+          "endpoint": "/x/web-interface/view",
+          "field": "data.pages[].part",
+          "pageRange": [1, 15]
+        },
+        "sourceTextLength": 1130,
+        "sourceTextSha256": "c755be01d41d08f8d58af7b7177c6f2d547b6e8bc9f31a77eb7c43f93b40ff5d",
+        "summarySha256": "d13d6afb585edce30a45eeb8ec952edb9de13c34f1a6671089cb81390f1051de",
+        "observationSha256": "9e7c6d9580360bf7c9bb5b76f17a4479c20cf52f524af8443080f16ffc774109",
+        "evidenceDigest": "9e7c6d9580360bf7",
+        "sourceObservedAt": "2026-07-26T16:11:03.9270242Z",
+        "supportsMethodSteps": true,
+        "supportBoundary": "course_sequence_and_method_labels_only",
+        "rightsClass": "link_only",
+        "privacyClass": "public_non_personal_learning_content",
+        "authorized": false,
+        "authorizationBasis": "public_platform_metadata_link_only_no_analysis_license",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      }
+    ],
+    "outputEvents": [
+      {
+        "id": "methodology-analysis-output-extractor-zhao-sequence-20260727",
+        "agentRunId": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "subject": "math",
+        "teacherName": "赵礼显",
+        "outputKind": "video_extraction",
+        "payload": {
+          "methodologyKey": "construct_sequence_example_to_analogous_transfer",
+          "candidateType": "learning_activity_sequence",
+          "steps": [
+            "围绕构造数列求通项练习若干例题。",
+            "完成例题练习后再做同类题型。"
+          ],
+          "supportBoundary": "learning_activity_sequence_only",
+          "unsupported": [
+            "internal_algorithm",
+            "selection_rules",
+            "self_checks",
+            "effectiveness"
+          ],
+          "gradeStages": ["g3"],
+          "recommendationStatus": "pending_review"
+        },
+        "evidenceLinkIds": [
+          "methodology-analysis-evidence-zhao-sequence-20260727"
+        ],
+        "evidenceCoverageBps": 10000,
+        "confidenceBps": 7200,
+        "decisionStatus": "candidate_academic_review_required",
+        "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+        "producedAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-output-extractor-yishu-sequence-20260727",
+        "agentRunId": "methodology-analysis-run-extractor-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "subject": "math",
+        "teacherName": "一数",
+        "outputKind": "video_extraction",
+        "payload": {
+          "methodologyKey": "sequence_course_foundations_to_general_term_and_summation",
+          "candidateType": "course_sequence",
+          "courseSequence": [
+            "数列概念与表示",
+            "等差数列概念、前n项和与习题",
+            "等比数列概念与前n项和",
+            "通项方法标签",
+            "An与Sn关系及求和方法标签"
+          ],
+          "methodLabels": [
+            "累加法",
+            "累乘法",
+            "待定系数与换元法",
+            "错位相减",
+            "裂项相消",
+            "倒序相加",
+            "分组求和"
+          ],
+          "supportBoundary": "course_sequence_and_method_labels_only",
+          "gradeStages": ["unknown"],
+          "recommendationStatus": "pending_review"
+        },
+        "evidenceLinkIds": [
+          "methodology-analysis-evidence-yishu-sequence-20260727"
+        ],
+        "evidenceCoverageBps": 10000,
+        "confidenceBps": 8200,
+        "decisionStatus": "candidate_academic_review_required",
+        "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+        "producedAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-output-fusion-sequence-20260727",
+        "agentRunId": "methodology-analysis-run-fusion-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "subject": "math",
+        "teacherName": null,
+        "outputKind": "subject_fusion",
+        "payload": {
+          "mode": "teacher_attributed_complementary_branches_only",
+          "allowNodeLevelFusion": true,
+          "allowMethodLevelInvariantFusion": false,
+          "invariantCore": [],
+          "branches": [
+            {
+              "teacher": "赵礼显",
+              "type": "learning_activity_sequence",
+              "supportBoundary": "learning_activity_sequence_only"
+            },
+            {
+              "teacher": "一数",
+              "type": "course_sequence_and_method_labels",
+              "gradeStages": ["unknown"],
+              "supportBoundary": "course_sequence_and_method_labels_only"
+            }
+          ],
+          "unifiedSteps": [],
+          "selectionMatrix": [],
+          "selfChecks": [],
+          "commonErrors": [],
+          "gaps": [
+            "no_evidenced_cross_teacher_method_overlap",
+            "internal_algorithm_not_evidenced",
+            "grade_stage_unresolved_for_yishu",
+            "one_node_canary_only"
+          ],
+          "recommendationStatus": "pending_review"
+        },
+        "evidenceLinkIds": [
+          "methodology-analysis-evidence-zhao-sequence-20260727",
+          "methodology-analysis-evidence-yishu-sequence-20260727"
+        ],
+        "evidenceCoverageBps": 10000,
+        "confidenceBps": 7600,
+        "decisionStatus": "candidate_academic_review_required",
+        "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+        "producedAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      },
+      {
+        "id": "methodology-analysis-output-reviewer-sequence-20260727",
+        "agentRunId": "methodology-analysis-run-reviewer-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "subject": "math",
+        "teacherName": null,
+        "outputKind": "independent_review",
+        "payload": {
+          "baselineLockedBeforeUpstream": true,
+          "claimBoundaryViolations": [],
+          "evidenceRefsCompleteness": "complete_for_claimed_scope",
+          "extractorTeacherCoverage": "2/2",
+          "fusionClaimCoverage": "5/5",
+          "agreementStatus": "resolved_after_discussion",
+          "allowedUse": "protected_internal_review_queue_only",
+          "remainingHumanGates": [
+            "academic_claim_review",
+            "rights_and_retention_review",
+            "grade_boundary_review",
+            "recommendation_approval"
+          ],
+          "recommendationStatus": "pending_review"
+        },
+        "evidenceLinkIds": [
+          "methodology-analysis-evidence-zhao-sequence-20260727",
+          "methodology-analysis-evidence-yishu-sequence-20260727"
+        ],
+        "evidenceCoverageBps": 10000,
+        "confidenceBps": 9000,
+        "decisionStatus": "candidate_academic_review_required",
+        "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+        "producedAt": "2026-07-26T16:35:20.3897995Z",
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      }
+    ],
+    "discussionEvents": [
+      {
+        "id": "methodology-analysis-discussion-internal-preview-gate-20260727",
+        "pipelineId": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+        "reviewerRunId": "methodology-analysis-run-reviewer-g3-math-sequences-20260727",
+        "discussionRound": 1,
+        "speakerRole": "reviewer",
+        "targetRole": "fusion",
+        "disagreementKey": "product_gate_definition",
+        "message": {
+          "newFact": "default-disabled authenticated no-store internal review queue isolated from student-facing consumers",
+          "resolvedMeaning": "internal_preview means protected reviewer visibility only",
+          "notApprovedFor": [
+            "student_product",
+            "publication",
+            "recommendation"
+          ]
+        },
+        "evidenceLinkIds": [
+          "methodology-analysis-evidence-zhao-sequence-20260727",
+          "methodology-analysis-evidence-yishu-sequence-20260727"
+        ],
+        "createdAt": "2026-07-26T16:35:20.3897995Z"
+      }
+    ],
+    "resolutionEvents": [
+      {
+        "id": "methodology-analysis-resolution-g3-math-sequences-20260727",
+        "pipelineId": "methodology-analysis-pipeline-codex-g3-math-sequences-20260727",
+        "reviewerRunId": "methodology-analysis-run-reviewer-g3-math-sequences-20260727",
+        "releaseId": "kg-release-g3-gaokao-math-v1",
+        "nodeId": "g3-math-sequences",
+        "subject": "math",
+        "agreementStatus": "resolved_after_discussion",
+        "resolution": {
+          "analysisConclusion": "two evidence-bearing teachers support attributed complementary branches but no shared internal method",
+          "allowedUse": "protected_internal_review_queue_only",
+          "studentFacingEligible": false,
+          "publicationEligible": false,
+          "recommendationStatus": "pending_review",
+          "gradeBoundary": "一数 remains unknown",
+          "remainingHumanGates": [
+            "academic_claim_review",
+            "rights_and_retention_review",
+            "grade_boundary_review",
+            "recommendation_approval"
+          ]
+        },
+        "finalStatus": "human_review_required",
+        "evidenceGateStatus": "ready",
+        "productGateStatus": "internal_preview",
+        "createdAt": "2026-07-26T16:35:21.3897995Z"
+      }
+    ]
+  }
+}

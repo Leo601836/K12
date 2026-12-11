@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-07-23T01:26:24+08:00",
+  "policy": {
+    "scope": "Independent secondary audit using Bilibili public main title, description, public multipart titles, duration, and public view/favorite metrics only; no subtitle or full-video content review.",
+    "retain_rule": "Retain only when public title or description, supplemented by public multipart titles where present, materially supports the stored method framework and the subject/grade/major/leaf mapping is semantically correct.",
+    "quarantine_rule": "Quarantine when marketing dominates the candidate, the topic mapping is materially too narrow or wrong, or the stored method steps are editorial inference rather than supported public metadata.",
+    "evidence_surface_rule": "evidence_surface=title includes the public main title and public multipart titles; description means the public description; both means both surfaces materially support the method; none means neither does.",
+    "high_rule": "recommended_band=high requires view_count >= 100000 and favorite_count >= 1500.",
+    "medium_rule": "A retained record below either hard high threshold is recommended as medium.",
+    "promotion_rule": "A promotional link alone does not make a substantive multi-part teaching video marketing-dominant, but promotion presence must remain separately reviewable and must not be treated as quality evidence.",
+    "quarantine_band_rule": "Quarantined records receive recommended_band=null until corrected and re-reviewed."
+  },
+  "decisions": [
+    {
+      "native_content_id": "BV14xt2zFE3C",
+      "decision": "retain",
+      "reason": "主标题逐项列出整体法、隔离法、基本原理、受力分析步骤、斜面、细线悬挂和板块问题，简介又明确必修一、高中、牛顿定律；方法框架与g1牛顿运动定律映射均由公开元数据直接支持。播放未达10万硬门槛。",
+      "evidence_surface": "title",
+      "recommended_band": "medium"
+    },
+    {
+      "native_content_id": "BV15izVYPEPK",
+      "decision": "retain",
+      "reason": "标题明确多物体问题、整体隔离法和框架思路，简介进一步称其为高中物理解题底层框架并覆盖常见核心场景；足以支持多物体整体—隔离框架及g3力与运动综合映射。方法应与BV14xt2zFE3C归入同一canonical家族，而不是重复计算为独立方法。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1kjvPzDEVq",
+      "decision": "retain",
+      "reason": "标题公开矢量圆基础画法、解题方法和动态平衡应用，简介再次明确动态平衡、矢量法和例题技巧；三段框架及力与运动综合主题均有公开支撑。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1Zg8MzCEVm",
+      "decision": "retain",
+      "reason": "标题明确标注高中物理、必修三、电场计算，并逐项列出微元法、补偿法、对称法、等效替代和电场线分析；五方法并列框架与g2静电场映射直接成立。",
+      "evidence_surface": "title",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1vPQMBVErw",
+      "decision": "retain",
+      "reason": "标题直接公开变压器等效电阻法的正反向教学，简介再次强调理解使用技巧和在问题中的运用；能够支持正向、反向、应用三段框架及交变电流主题。播放未达10万硬门槛。",
+      "evidence_surface": "both",
+      "recommended_band": "medium"
+    },
+    {
+      "native_content_id": "BV1XezpYxE3c",
+      "decision": "retain",
+      "reason": "主标题明确高中物理力的合成、分解和正交分解，两个公开分P分别为“力的合成与分解”和“正交分解法”；方法框架与g1力的合成与分解映射一致。",
+      "evidence_surface": "title",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1zgqZBHERE",
+      "decision": "retain",
+      "reason": "标题明确高中化学守恒法常考模型，简介直接列出物质的量、质量、元素、电荷和转移电子五大守恒；能够逐项支持五类守恒框架及g3化学计算主题。播放96439，未达10万硬门槛。",
+      "evidence_surface": "both",
+      "recommended_band": "medium"
+    },
+    {
+      "native_content_id": "BV1XzxSeSEgN",
+      "decision": "retain",
+      "reason": "主标题明确氧化还原配平万能通法，五个公开分P逐项对应基础配平、逆向配平、部分变价、缺项或离子方程式配平、整体标零；方法模块与g1氧化还原反应映射准确。简介含付费课链接，但45分钟、5个实质教学分P表明候选本身并非营销主导，推广链接不得计入质量证据。",
+      "evidence_surface": "title",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1nYDAY1Eaz",
+      "decision": "retain",
+      "reason": "标题直接列出电荷守恒、物料守恒和质子守恒三部分，完整支持水溶液三大守恒框架及g3水溶液平衡映射。简介含付费课链接，但23分钟方法课标题与主题足够具体，推广链接本身不作为质量证据。",
+      "evidence_surface": "title",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1ot9ZBoEG2",
+      "decision": "retain",
+      "reason": "标题明确高中生物遗传方式判断，简介逐行公开隐性、伴X隐性、显性、伴X显性以及男女患病差异五组判断线索，并强调理解底层逻辑；方法步骤与g2伴性遗传映射直接成立。播放和收藏未同时达到high硬门槛。",
+      "evidence_surface": "both",
+      "recommended_band": "medium"
+    }
+  ],
+  "summary": {
+    "candidates": 10,
+    "retained": 10,
+    "quarantined": 0,
+    "by_band": {
+      "medium": 4,
+      "high": 6
+    }
+  }
+}

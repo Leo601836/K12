@@ -1,0 +1,2413 @@
+{
+  "schemaVersion": "gaokao-grading-official-expansion-v1",
+  "generatedAt": "2026-08-28T20:05:00+08:00",
+  "observedAt": "2026-08-28T20:05:00+08:00",
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "subject": "math",
+    "purpose": "independent_official_and_public_institution_expansion_inventory_for_grading_process_answering_guidance_score_review_grader_selection_and_confidentiality_boundaries",
+    "yearWindow": "2017-2026_priority_2024-2026",
+    "coverageBoundary": "This expansion does not modify the frozen auxiliary inventory. It adds only URL-deduplicated public leads. Every row remains pending review and cannot affect scoring or product behavior."
+  },
+  "researchExecution": {
+    "skill": "agent-reach",
+    "exaStatus": "attempted_but_free_mcp_rate_limit_429",
+    "jinaStatus": "used_for_direct_content_verification_of_priority_pages",
+    "fallback": "public_search_index_plus_jina_direct_read",
+    "contentCapture": "url_metadata_and_short_paraphrase_only"
+  },
+  "governance": {
+    "reviewStatus": "pending_review",
+    "productEligible": false,
+    "formalScoringAuthority": false,
+    "copyrightedFullPaperCaptured": false,
+    "copyrightedAnswerOrRubricCaptured": false,
+    "allowedSourceTiers": [
+      "official_primary",
+      "official_secondary",
+      "school_or_teaching_research"
+    ],
+    "promotionRule": "A public official link may support process or policy claims after human review, but no public lead in this file is a product approval. Unpublished or protected scoring references, detailed rubrics and sample scripts must not be reconstructed."
+  },
+  "summary": {
+    "recordCount": 59,
+    "uniqueSourceUrlCount": 59,
+    "recordsBySourceTier": {
+      "official_primary": 38,
+      "official_secondary": 16,
+      "school_or_teaching_research": 5
+    },
+    "recordsByArtifactType": {
+      "national_grading_governance": 1,
+      "multi_region_marking_process": 1,
+      "grading_policy": 12,
+      "math_grading_process_media_report": 1,
+      "marking_process_inspection": 2,
+      "score_review_policy": 12,
+      "marking_process_media_report": 2,
+      "marking_process": 6,
+      "grading_process_status": 2,
+      "selection_exam_marking_process": 1,
+      "math_grading_training": 1,
+      "math_grading_preparation": 1,
+      "grading_confidentiality_policy": 3,
+      "grader_selection_and_review_policy": 2,
+      "marking_open_day": 1,
+      "marking_technology_procurement": 2,
+      "marking_process_republication": 1,
+      "math_grading_process": 1,
+      "answering_guidance": 1,
+      "answering_guidance_republication": 1,
+      "grader_selection_notice": 1,
+      "score_review_notice": 3,
+      "multi_region_marking_process_summary": 1
+    },
+    "newDirectOrMultiRegionCoverageCount": 31,
+    "newDirectOrMultiRegionCoverageCodes": [
+      "CN-11",
+      "CN-12",
+      "CN-13",
+      "CN-14",
+      "CN-15",
+      "CN-21",
+      "CN-22",
+      "CN-23",
+      "CN-31",
+      "CN-32",
+      "CN-33",
+      "CN-34",
+      "CN-35",
+      "CN-36",
+      "CN-37",
+      "CN-41",
+      "CN-42",
+      "CN-43",
+      "CN-44",
+      "CN-45",
+      "CN-46",
+      "CN-50",
+      "CN-51",
+      "CN-52",
+      "CN-53",
+      "CN-54",
+      "CN-61",
+      "CN-62",
+      "CN-63",
+      "CN-64",
+      "CN-65"
+    ],
+    "noNewHighQualityIncrementCodes": [],
+    "cumulativeCoverageWithFrozenAuxiliaryCount": 31,
+    "currentCycle2026RecordCount": 16,
+    "priority2024To2026RecordCount": 56,
+    "jinaContentVerifiedCount": 24,
+    "searchIndexVerifiedCount": 35,
+    "rejectedLeadCount": 8,
+    "productEligibleRecordCount": 0,
+    "formalScoringAuthorityRecordCount": 0,
+    "publiclyApprovedItemLevelRubricCount": 0
+  },
+  "records": [
+    {
+      "id": "grading-official-expansion-national-moe-2025-work-rules",
+      "regionCodes": [
+        "CN"
+      ],
+      "regionNames": [
+        "全国"
+      ],
+      "regionCoverageBasis": "national_generic",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202502/t20250219_1179639.html",
+      "title": "教育部关于做好2025年普通高校招生工作的通知",
+      "publisher": "中华人民共和国教育部",
+      "publishedAt": "2025-02-19",
+      "artifactType": "national_grading_governance",
+      "evidenceSummary": "教育部要求省级招委统一组织统考答卷评阅，并由各地结合考生作答实际制定评分细则。",
+      "usableScope": "可作全国评卷职责和治理边界依据；不包含任何地方数学逐题细则。",
+      "supportedClaims": [
+        "教育部要求省级招委统一组织统考答卷评阅，并由各地结合考生作答实际制定评分细则。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-national-moe-2026-process",
+      "regionCodes": [
+        "CN",
+        "CN-11",
+        "CN-53"
+      ],
+      "regionNames": [
+        "全国",
+        "北京",
+        "云南"
+      ],
+      "regionCoverageBasis": "multi_region_summary",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260623_1441388.html",
+      "title": "分数如何“不差分毫”",
+      "publisher": "中华人民共和国教育部",
+      "publishedAt": "2026-06-23",
+      "artifactType": "multi_region_marking_process",
+      "evidenceSummary": "教育部门户报道北京试评、双评、抽检和云南2+1+1流程，并说明数学存在多种解法对应评分办法。",
+      "usableScope": "可作2026北京与云南评卷流程追查入口；不能据此重建未公开评分表。",
+      "supportedClaims": [
+        "教育部门户报道北京试评、双评、抽检和云南2+1+1流程，并说明数学存在多种解法对应评分办法。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-beijing-2026-work-rules",
+      "regionCodes": [
+        "CN-11"
+      ],
+      "regionNames": [
+        "北京"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260508_4641486.html",
+      "title": "高考时间公布！2026年北京高招工作规定出炉",
+      "publisher": "北京市人民政府门户网站",
+      "publishedAt": "2026-05-08",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "北京2026高招规定确认自主命题、考试与评卷按教育部规定执行，并界定成绩复核和保密治理。",
+      "usableScope": "可确认北京2026制度框架；不能替代数学评卷点公开的流程材料。",
+      "supportedClaims": [
+        "北京2026高招规定确认自主命题、考试与评卷按教育部规定执行，并界定成绩复核和保密治理。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-beijing-2026-math-media",
+      "regionCodes": [
+        "CN-11"
+      ],
+      "regionNames": [
+        "北京"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://edu.china.com.cn/2026-06/16/content_118551517.shtml",
+      "title": "2026年北京高考评卷工作媒体开放日数学评卷报道",
+      "publisher": "中国网教育频道",
+      "publishedAt": "2026-06-16",
+      "artifactType": "math_grading_process_media_report",
+      "evidenceSummary": "公开报道北京数学评卷人员、试评、双评、抽检和质量控制信息。",
+      "usableScope": "Jina因证书域名不匹配未直读；仅作待复核媒体旁证，不升级为考试院原始来源。",
+      "supportedClaims": [
+        "公开报道北京数学评卷人员、试评、双评、抽检和质量控制信息。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-tianjin-2026-inspection",
+      "regionCodes": [
+        "CN-12"
+      ],
+      "regionNames": [
+        "天津"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.tj.gov.cn/sy/tjxw/202606/t20260616_7318447.html",
+      "title": "严谨细致科学准确评判 守牢高考公平公正底线",
+      "publisher": "天津政务网",
+      "publishedAt": "2026-06-16",
+      "artifactType": "marking_process_inspection",
+      "evidenceSummary": "天津官方公开2026评卷现场、评判原则、标准执行、保密和过程管理要求。",
+      "usableScope": "可作天津2026评卷治理候选；未公开数学逐题评分细则。",
+      "supportedClaims": [
+        "天津官方公开2026评卷现场、评判原则、标准执行、保密和过程管理要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-tianjin-2025-score-review",
+      "regionCodes": [
+        "CN-12"
+      ],
+      "regionNames": [
+        "天津"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.tj.gov.cn/zmhd/hygqx/202506/t20250624_6964650.html",
+      "title": "多种途径可查询高考成绩",
+      "publisher": "天津政务网",
+      "publishedAt": "2025-06-24",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "天津官方说明成绩复核只核查身份、漏评、漏统和合成差错，不重新评阅试卷。",
+      "usableScope": "可约束天津成绩复核产品话术；不能用于推断评分宽严。",
+      "supportedClaims": [
+        "天津官方说明成绩复核只核查身份、漏评、漏统和合成差错，不重新评阅试卷。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hebei-2025-process",
+      "regionCodes": [
+        "CN-13"
+      ],
+      "regionNames": [
+        "河北"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_30984422",
+      "title": "河北：2025年高考评卷有序展开 确保评卷工作公平公正 科学准确",
+      "publisher": "网信河北经澎湃新闻承载",
+      "publishedAt": "2025-06-14",
+      "artifactType": "marking_process_media_report",
+      "evidenceSummary": "公开报道河北2025三评加终评机制、3000余名评卷员及培训考核和动态质量监控。",
+      "usableScope": "可作河北2025官方媒体旁证；需继续寻找省考试院原始页面。",
+      "supportedClaims": [
+        "公开报道河北2025三评加终评机制、3000余名评卷员及培训考核和动态质量监控。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shanxi-2025-work-rules",
+      "regionCodes": [
+        "CN-14"
+      ],
+      "regionNames": [
+        "山西"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://xxgk.jcgov.gov.cn/szfgzbm/jcsjyj/fdzdgknr_31128/jyggxxgk_jyj/zslqjjy_ggxxgk/202506/t20250601_2149730.shtml",
+      "title": "山西省2025年普通高校招生工作规定",
+      "publisher": "晋城市人民政府教育局",
+      "publishedAt": "2025-06-01",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "山西规定全部科目网上评阅，高校承担主观题评阅并负责评卷教师选派、质量检查和复核。",
+      "usableScope": "可作山西2025制度候选；承载页为市级政府公开，应继续追溯省招考中心原文。",
+      "supportedClaims": [
+        "山西规定全部科目网上评阅，高校承担主观题评阅并负责评卷教师选派、质量检查和复核。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-inner-mongolia-2025-plan",
+      "regionCodes": [
+        "CN-15"
+      ],
+      "regionNames": [
+        "内蒙古"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.nmg.gov.cn/zwgk/zdxxgk/shgysyjs/jyfz/gdjy/202502/t20250208_2663466.html",
+      "title": "内蒙古自治区2025年普通高校考试招生和录取工作实施方案",
+      "publisher": "内蒙古自治区人民政府",
+      "publishedAt": "2025-02-08",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "方案公开原始分与等级转换分构成，并说明考生可按规定申请成绩复核。",
+      "usableScope": "可作内蒙古2025计分与复核边界依据；不含逐题评分细则。",
+      "supportedClaims": [
+        "方案公开原始分与等级转换分构成，并说明考生可按规定申请成绩复核。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-inner-mongolia-2025-review-procedure",
+      "regionCodes": [
+        "CN-15"
+      ],
+      "regionNames": [
+        "内蒙古"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.nm.zsks.cn/kszs/ptgk/ggl/202601/W020260113654780503228.pdf",
+      "title": "关于印发《2025年内蒙古自治区普通高考成绩复核程序》的通知",
+      "publisher": "内蒙古自治区教育考试院",
+      "publishedAt": "2025-05-09",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "考试院公开2025高考成绩复核程序，明确申请、组织和结果反馈流程。",
+      "usableScope": "仅登记PDF链接和元数据；不镜像文件，不将复核程序视为评分标准。",
+      "supportedClaims": [
+        "考试院公开2025高考成绩复核程序，明确申请、组织和结果反馈流程。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-inner-mongolia-2022-process",
+      "regionCodes": [
+        "CN-15"
+      ],
+      "regionNames": [
+        "内蒙古"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2022,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/ss/202206/20220620/2196587819.html",
+      "title": "内蒙古：“三严”确保高考评卷科学准确公平",
+      "publisher": "教育部阳光高考平台（来源：内蒙古教育招生考试中心）",
+      "publishedAt": "2022-06-20",
+      "artifactType": "marking_process",
+      "evidenceSummary": "页面详细说明教师遴选、试评完善评分细则、双评超阈值三评、专家终评和质检抽查。",
+      "usableScope": "可作2022历史流程证据；不得外推到2026具体参数。",
+      "supportedClaims": [
+        "页面详细说明教师遴选、试评完善评分细则、双评超阈值三评、专家终评和质检抽查。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-liaoning-2025-inspection",
+      "regionCodes": [
+        "CN-21"
+      ],
+      "regionNames": [
+        "辽宁"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.ln.gov.cn/jyt/gk/zfxxgk/fdzdgknr/jdjc/2025070411205479051/index.shtml",
+      "title": "王庆东检查指导我省2025年高考评卷工作",
+      "publisher": "辽宁省教育厅",
+      "publishedAt": "2025-06-18",
+      "artifactType": "marking_process_inspection",
+      "evidenceSummary": "辽宁公开评卷流程、评分标准执行、宽严适度和保密纪律要求。",
+      "usableScope": "可作辽宁2025治理旁证；不支持逐题采分点。",
+      "supportedClaims": [
+        "辽宁公开评卷流程、评分标准执行、宽严适度和保密纪律要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-jilin-2025-start",
+      "regionCodes": [
+        "CN-22"
+      ],
+      "regionNames": [
+        "吉林"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://jl.people.com.cn/n2/2025/0611/c349771-41256259.html",
+      "title": "吉林省高考评卷工作启动",
+      "publisher": "人民网吉林频道",
+      "publishedAt": "2025-06-11",
+      "artifactType": "grading_process_status",
+      "evidenceSummary": "中央媒体地方频道报道吉林2025各科扫描阅卷启动及成绩发布时间。",
+      "usableScope": "只作评卷启动和时间线旁证，不能支撑评分机制或地方风格。",
+      "supportedClaims": [
+        "中央媒体地方频道报道吉林2025各科扫描阅卷启动及成绩发布时间。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-heilongjiang-2026-score-review",
+      "regionCodes": [
+        "CN-23"
+      ],
+      "regionNames": [
+        "黑龙江"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.hlj.gov.cn/hlj/c107857/202606/c00_31952486.shtml",
+      "title": "黑龙江省2026年普通高考考生成绩复核须知",
+      "publisher": "黑龙江省人民政府（来源：省教育厅）",
+      "publishedAt": "2026-06-24",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "公开考生申请复核的材料、时限和考试院附件入口。",
+      "usableScope": "Jina直读超时但搜索索引与官方页面元数据一致；仅作复核流程候选。",
+      "supportedClaims": [
+        "公开考生申请复核的材料、时限和考试院附件入口。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-heilongjiang-2025-work-rules",
+      "regionCodes": [
+        "CN-23"
+      ],
+      "regionNames": [
+        "黑龙江"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.hlj.gov.cn/hlj/c107857/202504/c00_31834455.shtml",
+      "title": "黑龙江省2025年普通高等学校招生工作规定发布",
+      "publisher": "黑龙江省人民政府",
+      "publishedAt": "2025-04",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "规定计算机网上评阅，并由评卷高校结合评分参考和实际作答制定评分细则。",
+      "usableScope": "可作黑龙江2025制度依据；评分细则正文并未公开。",
+      "supportedClaims": [
+        "规定计算机网上评阅，并由评卷高校结合评分参考和实际作答制定评分细则。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shanghai-2026-score-review",
+      "regionCodes": [
+        "CN-31"
+      ],
+      "regionNames": [
+        "上海"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.shmeea.edu.cn/page/08000/20260617/20355.html",
+      "title": "上海市2026年普通高校招生全国统一考试成绩将于6月23日公布",
+      "publisher": "上海市教育考试院",
+      "publishedAt": "2026-06-17",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "考试院公开语文、数学、外语成绩复核流程，并明确不重新评阅答卷。",
+      "usableScope": "可用于上海2026成绩复核说明；不能推断评分宽严。",
+      "supportedClaims": [
+        "考试院公开语文、数学、外语成绩复核流程，并明确不重新评阅答卷。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-jiangsu-2026-party-media",
+      "regionCodes": [
+        "CN-32"
+      ],
+      "regionNames": [
+        "江苏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://www.zgjssw.gov.cn/yaowen/202606/t20260617_8578648.shtml",
+      "title": "“四评制”确保公正，启用AI智能质检 全省2700多名评卷员为高考“加分”",
+      "publisher": "中共江苏省委新闻网",
+      "publishedAt": "2026-06-17",
+      "artifactType": "marking_process_media_report",
+      "evidenceSummary": "页面公开答题卡扫描、数学评卷点、四评制、AI质检、教师遴选和培训考核。",
+      "usableScope": "可作独立承载旁证；与省政府同事件应标注同源报道，不能算独立机制证据。",
+      "supportedClaims": [
+        "页面公开答题卡扫描、数学评卷点、四评制、AI质检、教师遴选和培训考核。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-jiangsu-2025-process",
+      "regionCodes": [
+        "CN-32"
+      ],
+      "regionNames": [
+        "江苏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.jiangsu.gov.cn/art/2025/6/15/art_88758_11582928.html",
+      "title": "阅卷人须经考核，主观题要过“四评” 高考分数是这样出炉的",
+      "publisher": "江苏省人民政府",
+      "publishedAt": "2025-06-15",
+      "artifactType": "marking_process",
+      "evidenceSummary": "江苏公开评卷点分工、跨市样卷调阅、试评完善细则、四评制和教师考核。",
+      "usableScope": "可作江苏2025历史流程证据；不应与2026页面合并为一个独立来源。",
+      "supportedClaims": [
+        "江苏公开评卷点分工、跨市样卷调阅、试评完善细则、四评制和教师考核。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-zhejiang-2025-selection-process",
+      "regionCodes": [
+        "CN-33"
+      ],
+      "regionNames": [
+        "浙江"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://www.hzzx.gov.cn/cshz/content/2025-01/15/content_8842101.htm",
+      "title": "记者探营2025年浙江高考选考评卷现场",
+      "publisher": "杭州市政协门户网站",
+      "publishedAt": "2025-01-15",
+      "artifactType": "selection_exam_marking_process",
+      "evidenceSummary": "页面说明浙江选考评卷教师资历、试评合格上岗、评分细则完善和实时质量监测。",
+      "usableScope": "对象为选考科目，不是数学；只能支持浙江选择考流程背景。",
+      "supportedClaims": [
+        "页面说明浙江选考评卷教师资历、试评合格上岗、评分细则完善和实时质量监测。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-anhui-2024-work-rules",
+      "regionCodes": [
+        "CN-34"
+      ],
+      "regionNames": [
+        "安徽"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://sjtj.huainan.gov.cn/public/118319840/1260220663.html",
+      "title": "安徽省高等学校招生委员会关于做好2024年普通高校招生工作的通知",
+      "publisher": "淮南市教育体育局",
+      "publishedAt": "2024",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "安徽规定全部科目网上评卷、完善评分细则、遴选和培训评卷教师并由省考试院组织复核。",
+      "usableScope": "可作安徽2024制度候选；承载为市级官方公开，应追溯省级原文。",
+      "supportedClaims": [
+        "安徽规定全部科目网上评卷、完善评分细则、遴选和培训评卷教师并由省考试院组织复核。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-anhui-2025-work-rules",
+      "regionCodes": [
+        "CN-34"
+      ],
+      "regionNames": [
+        "安徽"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.ahjx.gov.cn/Jczwgk/show/3537620.html",
+      "title": "关于做好2025年普通高校招生工作的通知",
+      "publisher": "泾县人民政府标准化公开专题",
+      "publishedAt": "2025",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "官方承载页公开安徽2025网上评卷、评分细则、评卷教师遴选和培训要求。",
+      "usableScope": "可作2025制度候选；需继续核对省级原文及页面乱码。",
+      "supportedClaims": [
+        "官方承载页公开安徽2025网上评卷、评分细则、评卷教师遴选和培训要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-anhui-2026-math-mobilization",
+      "regionCodes": [
+        "CN-34"
+      ],
+      "regionNames": [
+        "安徽"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "math",
+      "sourceTier": "school_or_teaching_research",
+      "sourceUrl": "https://www.ahjzu.edu.cn/2026/0612/c19a271412/page.htm",
+      "title": "安徽省2026年高考数学科目网上评卷工作动员大会在安徽建筑大学举行",
+      "publisher": "安徽建筑大学",
+      "publishedAt": "2026-06-13",
+      "artifactType": "math_grading_training",
+      "evidenceSummary": "学校公开数学评卷标准、业务培训、统一尺度、规范操作和质量监控要求。",
+      "usableScope": "可作安徽2026数学评卷点旁证；不得引用未公开标准内容。",
+      "supportedClaims": [
+        "学校公开数学评卷标准、业务培训、统一尺度、规范操作和质量监控要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "school_public_link_only_rights_unreviewed",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-anhui-2026-math-preparation",
+      "regionCodes": [
+        "CN-34"
+      ],
+      "regionNames": [
+        "安徽"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "math",
+      "sourceTier": "school_or_teaching_research",
+      "sourceUrl": "https://www.ahjzu.edu.cn/2026/0526/c19a270552/page.htm",
+      "title": "学校召开2026年高考网评工作会议",
+      "publisher": "安徽建筑大学",
+      "publishedAt": "2026-05-27",
+      "artifactType": "math_grading_preparation",
+      "evidenceSummary": "学校公开2026数学网上评卷职责、准备节点、全员培训和质量安全部署。",
+      "usableScope": "可作评卷准备与组织证据；不能用于推断实际给分风格。",
+      "supportedClaims": [
+        "学校公开2026数学网上评卷职责、准备节点、全员培训和质量安全部署。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "school_public_link_only_rights_unreviewed",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-fujian-2025-score-review",
+      "regionCodes": [
+        "CN-35"
+      ],
+      "regionNames": [
+        "福建"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.eeafj.cn/gkptgkgsgg/20250624/14051.html",
+      "title": "福建省2025年普通高校招生考试成绩复核实施办法",
+      "publisher": "福建省教育考试院",
+      "publishedAt": "2025-06-24",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "办法明确复核不重新评卷，评分标准和细则宽严不在复核范围，并设置复审机制。",
+      "usableScope": "可约束福建2025复核边界；不能支持地方评分尺度。",
+      "supportedClaims": [
+        "办法明确复核不重新评卷，评分标准和细则宽严不在复核范围，并设置复审机制。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-fujian-2025-four-review",
+      "regionCodes": [
+        "CN-35"
+      ],
+      "regionNames": [
+        "福建"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.fj.gov.cn/xwdt/mszx/202506/t20250612_6924091.htm",
+      "title": "所有科目评卷继续实行“四评制”",
+      "publisher": "福建省人民政府",
+      "publishedAt": "2025-06-12",
+      "artifactType": "marking_process",
+      "evidenceSummary": "政府页面说明福建2025所有科目网上评卷、四评制、试评和评分细则完善。",
+      "usableScope": "可作福建2025评卷流程候选；不公开具体阈值或逐题细则。",
+      "supportedClaims": [
+        "政府页面说明福建2025所有科目网上评卷、四评制、试评和评分细则完善。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shandong-2026-grader-policy",
+      "regionCodes": [
+        "CN-37"
+      ],
+      "regionNames": [
+        "山东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202605/20260519/2293475210-8.html",
+      "title": "山东省2026年普通高等学校考试招生（夏季高考）工作实施办法：评卷与成绩汇总",
+      "publisher": "教育部阳光高考平台（来源：山东省教育招生考试院）",
+      "publishedAt": "2026-05-19",
+      "artifactType": "grader_selection_and_review_policy",
+      "evidenceSummary": "页面公开双评、评卷员聘任与审核、质量检查和成绩复核时限。",
+      "usableScope": "可作山东2026制度依据；不含数学逐题评分数据。",
+      "supportedClaims": [
+        "页面公开双评、评卷员聘任与审核、质量检查和成绩复核时限。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shandong-2026-open-day",
+      "regionCodes": [
+        "CN-37"
+      ],
+      "regionNames": [
+        "山东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.jinan.gov.cn/col/col1812/art/2026/art_706811e24c2b42d681ce0c6f9f47fe9d.html",
+      "title": "6月25日15时将公布高考成绩",
+      "publisher": "济南市人民政府",
+      "publishedAt": "2026-06",
+      "artifactType": "marking_open_day",
+      "evidenceSummary": "页面详细公开数学评卷点、教师资格复核、样卷试评、题级得分点细化、双盲双评和三级质检。",
+      "usableScope": "可作山东2026流程强候选；评分细则核心材料明确不公开。",
+      "supportedClaims": [
+        "页面详细公开数学评卷点、教师资格复核、样卷试评、题级得分点细化、双盲双评和三级质检。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shandong-2024-work-rules",
+      "regionCodes": [
+        "CN-37"
+      ],
+      "regionNames": [
+        "山东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jnjy.jining.gov.cn/art/2024/4/23/art_59666_2708835_1.html",
+      "title": "关于印发山东省2024年普通高等学校考试招生工作实施办法的通知",
+      "publisher": "济宁市教育局",
+      "publishedAt": "2024-04-23",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "官方页面明确评卷细则按国家秘密事项管理，并规定成绩复核范围。",
+      "usableScope": "可作山东2024保密与复核边界；不能提供细则正文。",
+      "supportedClaims": [
+        "官方页面明确评卷细则按国家秘密事项管理，并规定成绩复核范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-henan-2026-technology-procurement",
+      "regionCodes": [
+        "CN-41"
+      ],
+      "regionNames": [
+        "河南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://zhoukou.zfcg.henan.gov.cn/cmsweb81e27e/henan/rootfiles/2026/01/05/002c66cc5964465b8fc6fb8f7045582a.pdf",
+      "title": "河南省教育考试院网上评卷技术服务项目",
+      "publisher": "河南省政府采购网周口分网",
+      "publishedAt": "2026-01",
+      "artifactType": "marking_technology_procurement",
+      "evidenceSummary": "采购文件公开2026至2027部分高考科目答题卡设计、扫描、非选择题网上评卷、成绩复核和AI辅助质检服务范围。",
+      "usableScope": "仅用于技术流程和采购范围研究；不证明AI自动决定分数，也不含数学科目范围。",
+      "supportedClaims": [
+        "采购文件公开2026至2027部分高考科目答题卡设计、扫描、非选择题网上评卷、成绩复核和AI辅助质检服务范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-henan-2025-process-news",
+      "regionCodes": [
+        "CN-41"
+      ],
+      "regionNames": [
+        "河南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "school_or_teaching_research",
+      "sourceUrl": "https://www.hnuit.edu.cn/p101/zxxx/20250606/92615.html",
+      "title": "省政府新闻办发布会：省教育考试院、省教育厅负责人答记者问",
+      "publisher": "河南工学院招生信息网转载",
+      "publishedAt": "2025-06-06",
+      "artifactType": "marking_process_republication",
+      "evidenceSummary": "学校转载官方发布会信息，说明正式评卷前制定题目答案要点和得分点，并由系统记录评卷进度和评分情况。",
+      "usableScope": "只作转载追查入口；必须找到原始发布会页面后才能提高来源置信度。",
+      "supportedClaims": [
+        "学校转载官方发布会信息，说明正式评卷前制定题目答案要点和得分点，并由系统记录评卷进度和评分情况。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "school_public_link_only_rights_unreviewed",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hubei-2025-score-review",
+      "regionCodes": [
+        "CN-42"
+      ],
+      "regionNames": [
+        "湖北"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://media.hubei.gov.cn/zyxmt/push/weixin/202506/t20250620_5699575.shtml",
+      "title": "高考生必看！湖北2025高考成绩公布时间及复核办法",
+      "publisher": "湖北省人民政府（来源：湖北省教育考试院）",
+      "publishedAt": "2025-06-20",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "政府页面公开身份、扫描图像、漏评和漏统复核范围，并排除评分标准执行宽严。",
+      "usableScope": "可作湖北2025复核制度依据；不公开评分标准。",
+      "supportedClaims": [
+        "政府页面公开身份、扫描图像、漏评和漏统复核范围，并排除评分标准执行宽严。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hubei-2017-process",
+      "regionCodes": [
+        "CN-42"
+      ],
+      "regionNames": [
+        "湖北"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2017,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.hubei.gov.cn/bmdt/gxhptlm/mtjj/201706/t20170615_439448.shtml",
+      "title": "湖北省2017年普通高考评卷工作公开报道",
+      "publisher": "湖北省教育厅",
+      "publishedAt": "2017-06-15",
+      "artifactType": "marking_process",
+      "evidenceSummary": "教育厅历史页面公开网上评卷、试评、多评和质量检查流程。",
+      "usableScope": "仅作2017历史基线；不得视为当前流程。",
+      "supportedClaims": [
+        "教育厅历史页面公开网上评卷、试评、多评和质量检查流程。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hubei-2025-answering",
+      "regionCodes": [
+        "CN-42"
+      ],
+      "regionNames": [
+        "湖北"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.hbqj.gov.cn/sjyj/xwzx/gsgg/202506/t20250603_5677512.html",
+      "title": "2025年普通高考规范答题提醒",
+      "publisher": "潜江市人民政府教育局",
+      "publishedAt": "2025-06-03",
+      "artifactType": "answering_guidance",
+      "evidenceSummary": "官方提醒答题卡填涂、书写区域、条形码与答题规范，解释不规范作答可能影响扫描评卷。",
+      "usableScope": "只用于答题规范和OCR边界；不是评分尺度资料。",
+      "supportedClaims": [
+        "官方提醒答题卡填涂、书写区域、条形码与答题规范，解释不规范作答可能影响扫描评卷。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hubei-2024-governance",
+      "regionCodes": [
+        "CN-42"
+      ],
+      "regionNames": [
+        "湖北"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.hubei.gov.cn/norms/202406/W020250312627189723633.pdf",
+      "title": "湖北省普通高校招生工作规范性文件",
+      "publisher": "湖北省教育厅",
+      "publishedAt": "2024",
+      "artifactType": "grading_confidentiality_policy",
+      "evidenceSummary": "规范性文件明确评分参考细则保密、骨干教师推荐和网上评卷业务培训要求。",
+      "usableScope": "仅登记PDF链接和短释义；不复制受保护的附件内容。",
+      "supportedClaims": [
+        "规范性文件明确评分参考细则保密、骨干教师推荐和网上评卷业务培训要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hunan-2025-score-review",
+      "regionCodes": [
+        "CN-43"
+      ],
+      "regionNames": [
+        "湖南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.hunan.gov.cn/jyt/sjyt/xxgk/2017zwgk/gxxx/202505/t20250529_33692066.html",
+      "title": "关于印发《湖南省2025年普通高等学校招生全国统一考试成绩复核实施办法》的通知",
+      "publisher": "湖南省教育考试院",
+      "publishedAt": "2025-05-29",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "公开扫描完整性、漏评漏阅、漏统和等级赋分复核范围，并排除评分宽严。",
+      "usableScope": "可作2025制度对照；不应与2026页面重复计为同一年度证据。",
+      "supportedClaims": [
+        "公开扫描完整性、漏评漏阅、漏统和等级赋分复核范围，并排除评分宽严。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hunan-2024-process",
+      "regionCodes": [
+        "CN-43"
+      ],
+      "regionNames": [
+        "湖南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.hunan.gov.cn/sjyt/hnsjyksy/web/ksyzkzx/202406/t20240620_33332682.html",
+      "title": "湖南高考评卷实施“四严”举措",
+      "publisher": "湖南省教育考试院",
+      "publishedAt": "2024-06-20",
+      "artifactType": "marking_process",
+      "evidenceSummary": "页面公开人员选聘、涉密材料管理、试评、评分细则、多级抽检和数据校验。",
+      "usableScope": "可作湖南2024历史流程候选；不能外推具体阈值。",
+      "supportedClaims": [
+        "页面公开人员选聘、涉密材料管理、试评、评分细则、多级抽检和数据校验。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hunan-2025-work-rules",
+      "regionCodes": [
+        "CN-43"
+      ],
+      "regionNames": [
+        "湖南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.hunan.gov.cn/jyt/sjyt/xxgk/tzgg/202505/t20250530_1160548.html",
+      "title": "湖南省教育厅关于印发《湖南省2025年普通高等学校招生工作实施办法》的通知",
+      "publisher": "湖南省教育厅",
+      "publishedAt": "2025-05-30",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "办法确认高考各科答卷均采取计算机网上评阅并规定组织治理。",
+      "usableScope": "可确认2025评卷方式；不提供题级评分数据。",
+      "supportedClaims": [
+        "办法确认高考各科答卷均采取计算机网上评阅并规定组织治理。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guangdong-2025-work-rules",
+      "regionCodes": [
+        "CN-44"
+      ],
+      "regionNames": [
+        "广东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://eea.gd.gov.cn/attachment/0/579/579760/4708819.pdf",
+      "title": "广东省2025年普通高等学校招生工作规定",
+      "publisher": "广东省教育考试院",
+      "publishedAt": "2025",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "文件规定高考评卷规范、评卷教师选派、网上评卷和成绩复查框架。",
+      "usableScope": "仅登记PDF链接和元数据；不镜像全文或内部材料。",
+      "supportedClaims": [
+        "文件规定高考评卷规范、评卷教师选派、网上评卷和成绩复查框架。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guangdong-2026-answering",
+      "regionCodes": [
+        "CN-44"
+      ],
+      "regionNames": [
+        "广东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "school_or_teaching_research",
+      "sourceUrl": "https://xxgk.gzist.edu.cn/info/2020/4225.htm",
+      "title": "广东省2026年普通高考温馨提醒",
+      "publisher": "广州理工学院信息公开专栏（来源：广东省教育考试院）",
+      "publishedAt": "2026-06-03",
+      "artifactType": "answering_guidance_republication",
+      "evidenceSummary": "学校转载考试院提醒，公开答题卡信息点规范、书写用具和结束停笔要求。",
+      "usableScope": "仅作广东2026答题规范追查入口；承载页不是考试院原始URL。",
+      "supportedClaims": [
+        "学校转载考试院提醒，公开答题卡信息点规范、书写用具和结束停笔要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "school_public_link_only_rights_unreviewed",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guangdong-2017-process",
+      "regionCodes": [
+        "CN-44"
+      ],
+      "regionNames": [
+        "广东"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2017,
+      "subject": "math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.gd.gov.cn/hdjl/hygq/content/post_78159.html",
+      "title": "省教育考试院回应高考阅卷问题",
+      "publisher": "广东省人民政府",
+      "publishedAt": "2017",
+      "artifactType": "math_grading_process",
+      "evidenceSummary": "政府页面公开试评、考核样卷、一人评一题、数学填空双评和抽检机制。",
+      "usableScope": "仅作2017历史案例；不得外推到当前年份或其他数学题型。",
+      "supportedClaims": [
+        "政府页面公开试评、考核样卷、一人评一题、数学填空双评和抽检机制。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guangxi-2025-score-review",
+      "regionCodes": [
+        "CN-45"
+      ],
+      "regionNames": [
+        "广西"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.gxeea.cn/view/content_619_31586.htm",
+      "title": "广西2025年普通高校招生统一考试成绩复核实施办法",
+      "publisher": "广西招生考试院",
+      "publishedAt": "2025",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "办法公开申请、复核、复审流程并界定成绩核查范围。",
+      "usableScope": "Jina直读超时但搜索索引可核验；不涉及评分宽严。",
+      "supportedClaims": [
+        "办法公开申请、复核、复审流程并界定成绩核查范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guangxi-2025-work-rules",
+      "regionCodes": [
+        "CN-45"
+      ],
+      "regionNames": [
+        "广西"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://jyt.gxzf.gov.cn/zfxxgk/fdzdgknr/tzgg_58179/t21156100.shtml",
+      "title": "广西2025年普通高等学校招生工作实施细则",
+      "publisher": "广西壮族自治区教育厅",
+      "publishedAt": "2025",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "细则公开自治区统一组织评卷和统分、全部科目网上评卷及成绩复核入口。",
+      "usableScope": "可作广西2025制度候选；不提供逐题评分细则。",
+      "supportedClaims": [
+        "细则公开自治区统一组织评卷和统分、全部科目网上评卷及成绩复核入口。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-chongqing-2026-process",
+      "regionCodes": [
+        "CN-50"
+      ],
+      "regionNames": [
+        "重庆"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.cq.gov.cn/ywdt/jrcq/202606/t20260614_15751727_app.html",
+      "title": "重庆近126万份高考试卷怎样打分 实时监控 主观题严格实行“四评制”",
+      "publisher": "重庆市人民政府",
+      "publishedAt": "2026-06-14",
+      "artifactType": "marking_process",
+      "evidenceSummary": "官方页面公开扫描切割、主观题四评、实时监控、质检和成绩独立合成校验。",
+      "usableScope": "可作重庆2026流程强候选；不公开每题评分阈值。",
+      "supportedClaims": [
+        "官方页面公开扫描切割、主观题四评、实时监控、质检和成绩独立合成校验。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-chongqing-2025-work-rules",
+      "regionCodes": [
+        "CN-50"
+      ],
+      "regionNames": [
+        "重庆"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jy1/jyzt/qggk/zkdt/202505/t20250529_14668419.html",
+      "title": "重庆市2025年普通高等学校招生工作实施办法",
+      "publisher": "重庆市人民政府",
+      "publishedAt": "2025-05-29",
+      "artifactType": "grading_confidentiality_policy",
+      "evidenceSummary": "办法明确评分参考及据此制定的评分细则在规定期限内按国家秘密事项管理，并规定统一评卷组织。",
+      "usableScope": "用于证明资料不可公开获取的边界；不能用来反推评分细则。",
+      "supportedClaims": [
+        "办法明确评分参考及据此制定的评分细则在规定期限内按国家秘密事项管理，并规定统一评卷组织。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-chongqing-2025-grader-notice",
+      "regionCodes": [
+        "CN-50"
+      ],
+      "regionNames": [
+        "重庆"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "school_or_teaching_research",
+      "sourceUrl": "https://www.swu.edu.cn/info/1066/24883.htm",
+      "title": "关于2025年普通高考评卷教师报名的通知",
+      "publisher": "西南大学",
+      "publishedAt": "2025",
+      "artifactType": "grader_selection_notice",
+      "evidenceSummary": "评卷高校公开语文、数学等科目评卷时间、教师报名和资格组织安排。",
+      "usableScope": "仅作重庆评卷人员组织旁证；不能支持评分尺度。",
+      "supportedClaims": [
+        "评卷高校公开语文、数学等科目评卷时间、教师报名和资格组织安排。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "school_public_link_only_rights_unreviewed",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-sichuan-2026-score-review",
+      "regionCodes": [
+        "CN-51"
+      ],
+      "regionNames": [
+        "四川"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.sceea.cn/Html/202606/Newsdetail_4847.html",
+      "title": "考生注意！我省2026年高考成绩查询方式公布",
+      "publisher": "四川省教育考试院",
+      "publishedAt": "2026-06-22",
+      "artifactType": "score_review_notice",
+      "evidenceSummary": "考试院公开高考成绩查询渠道、成绩单打印和成绩复核登记时限。",
+      "usableScope": "可作四川2026复核入口候选；页面未细述复核范围。",
+      "supportedClaims": [
+        "考试院公开高考成绩查询渠道、成绩单打印和成绩复核登记时限。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-guizhou-2025-work-rules",
+      "regionCodes": [
+        "CN-52"
+      ],
+      "regionNames": [
+        "贵州"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202505/20250516/2293379143.html",
+      "title": "贵州省教育高质量发展委员会关于做好2025年普通高校招生工作的通知",
+      "publisher": "教育部阳光高考平台（来源：贵州省有关部门）",
+      "publishedAt": "2025-05-16",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "页面承载贵州2025普通高校招生工作规定及评卷组织治理要求。",
+      "usableScope": "可作省级制度追查入口；需在原始附件核验评卷章节。",
+      "supportedClaims": [
+        "页面承载贵州2025普通高校招生工作规定及评卷组织治理要求。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-tibet-2026-multi-region-republication",
+      "regionCodes": [
+        "CN-11",
+        "CN-12",
+        "CN-37",
+        "CN-50",
+        "CN-52",
+        "CN-53"
+      ],
+      "regionNames": [
+        "北京",
+        "天津",
+        "山东",
+        "重庆",
+        "贵州",
+        "云南"
+      ],
+      "regionCoverageBasis": "multi_region_summary",
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://www.shannan.gov.cn/hdjl/hygq/202606/t20260626_171829.html",
+      "title": "你的试卷怎么打分",
+      "publisher": "山南市人民政府转载新华社",
+      "publishedAt": "2026-06-26",
+      "artifactType": "multi_region_marking_process_summary",
+      "evidenceSummary": "新华社报道北京、天津、山东、重庆、贵州、云南的教师遴选、试评、多评、质检和成绩校验线索。",
+      "usableScope": "这是同一篇跨地区报道，只能作原始来源追查入口，不能让一个转载页算作六份独立证据。",
+      "supportedClaims": [
+        "新华社报道北京、天津、山东、重庆、贵州、云南的教师遴选、试评、多评、质检和成绩校验线索。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-shaanxi-2025-start",
+      "regionCodes": [
+        "CN-61"
+      ],
+      "regionNames": [
+        "陕西"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.sneea.cn/info/1027/16395.htm",
+      "title": "2025年陕西省普通高考顺利结束",
+      "publisher": "陕西省教育考试院",
+      "publishedAt": "2025-06-09",
+      "artifactType": "grading_process_status",
+      "evidenceSummary": "考试院确认陕西2025高考评卷从6月10日起启动及成绩发布时间。",
+      "usableScope": "只支持启动和时间线；陕西详细流程仍应使用冻结库既有官方页面。",
+      "supportedClaims": [
+        "考试院确认陕西2025高考评卷从6月10日起启动及成绩发布时间。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-gansu-2025-score-review",
+      "regionCodes": [
+        "CN-62"
+      ],
+      "regionNames": [
+        "甘肃"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.ganseea.cn/gaokaogaozhao/1517.html",
+      "title": "关于2025年甘肃省普通高校招生统一考试成绩复核的公告",
+      "publisher": "甘肃省教育考试院",
+      "publishedAt": "2025",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "公告公开扫描完整性、漏评漏阅、双评覆盖和阈值合规等复核范围。",
+      "usableScope": "可作甘肃2025复核流程候选；不公开阈值数值。",
+      "supportedClaims": [
+        "公告公开扫描完整性、漏评漏阅、双评覆盖和阈值合规等复核范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-ningxia-2025-policy",
+      "regionCodes": [
+        "CN-64"
+      ],
+      "regionNames": [
+        "宁夏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/news/file.do?attach=true&hist=false&id=2293385235&method=downFile",
+      "title": "宁夏2025年普通高校招生政策",
+      "publisher": "教育部阳光高考平台（来源：宁夏教育考试院）",
+      "publishedAt": "2025",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "公开复核、终核流程，并明确考生不得查看答卷、评分细则及评分宽严不在复核范围。",
+      "usableScope": "仅登记附件链接和短释义；不能获取或复用评分细则。",
+      "supportedClaims": [
+        "公开复核、终核流程，并明确考生不得查看答卷、评分细则及评分宽严不在复核范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_republication_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-ningxia-2024-procurement",
+      "regionCodes": [
+        "CN-64"
+      ],
+      "regionNames": [
+        "宁夏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://www.ccgp-ningxia.gov.cn/public/NXGPPNEW/dynamic/contents/CGGG/ZHBGG/content.jsp?cid=317&id=8b80b27b92934a8a0192940410f80742&sid=1&type=ZB",
+      "title": "宁夏教育考试院网上评卷服务项目中标公告",
+      "publisher": "宁夏政府采购网",
+      "publishedAt": "2024-10-17",
+      "artifactType": "marking_technology_procurement",
+      "evidenceSummary": "政府采购公告说明集中统一扫描、统一部署服务器和统一网上评卷的技术服务模式。",
+      "usableScope": "只作技术与采购范围证据；不支持评分规则或系统准确率结论。",
+      "supportedClaims": [
+        "政府采购公告说明集中统一扫描、统一部署服务器和统一网上评卷的技术服务模式。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-xinjiang-2025-score-review",
+      "regionCodes": [
+        "CN-65"
+      ],
+      "regionNames": [
+        "新疆"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_primary",
+      "sourceUrl": "https://xjzk.gov.cn/c/2025-06-23/494371.shtml",
+      "title": "新疆2025年普通高考成绩拟于6月25日16时公布",
+      "publisher": "新疆教育考试院",
+      "publishedAt": "2025-06-23",
+      "artifactType": "score_review_notice",
+      "evidenceSummary": "考试院公开成绩复核申请时限和身份、漏评、漏统及成绩合成核查范围。",
+      "usableScope": "可作新疆2025复核边界；不涉及评分宽严。",
+      "supportedClaims": [
+        "考试院公开成绩复核申请时限和身份、漏评、漏统及成绩合成核查范围。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化当地当前评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_exa_rate_limit",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hainan-2025-work-rules-secondary",
+      "regionCodes": [
+        "CN-46"
+      ],
+      "regionNames": [
+        "海南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202506/20250603/2293384636.html",
+      "title": "海南省2025年普通高校招生实施办法",
+      "publisher": "教育部阳光高考信息平台（转载海南省考试局）",
+      "publishedAt": "2025-06-03",
+      "artifactType": "grading_policy",
+      "evidenceSummary": "海南公开规定各学科网上评卷、评卷点职责、评卷教师选聘以及高校、中学选派骨干教师参加评卷。",
+      "usableScope": "可作海南评卷组织和教师选聘依据；不含数学逐题评分细则。",
+      "supportedClaims": [
+        "海南2025高考实行网上评卷，并公开评卷点职责和评卷教师选聘安排。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化海南评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-hainan-2025-score-review-secondary",
+      "regionCodes": [
+        "CN-46"
+      ],
+      "regionNames": [
+        "海南"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202506/20250625/2293392814.html",
+      "title": "海南：2025年普通高考成绩发布及查询公告",
+      "publisher": "教育部阳光高考信息平台（转载海南省考试局）",
+      "publishedAt": "2025-06-25",
+      "artifactType": "score_review_notice",
+      "evidenceSummary": "海南公开复核身份、漏评、漏统、合分、成绩转换及成绩一致性等范围。",
+      "usableScope": "可作海南2025成绩复核边界；不涉及重新评卷或评分宽严。",
+      "supportedClaims": [
+        "海南2025成绩复核限定在身份、漏评漏统、合分和成绩转换等准确性事项。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "复核会重新评阅答卷或调整评分尺度",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-jiangxi-2025-grader-selection-secondary",
+      "regionCodes": [
+        "CN-36"
+      ],
+      "regionNames": [
+        "江西"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202504/20250424/2293379503-5.html",
+      "title": "江西：2025年普通高校招生工作实施意见",
+      "publisher": "教育部阳光高考信息平台（转载江西省教育考试院）",
+      "publishedAt": "2025-04-24",
+      "artifactType": "grader_selection_and_review_policy",
+      "evidenceSummary": "江西公开全部文化统考科目计算机网上评卷，并由评卷点从高校、中学推荐入库人员中择优遴选评卷教师。",
+      "usableScope": "可作江西评卷组织和评卷员选聘依据；不含数学评分细则正文。",
+      "supportedClaims": [
+        "江西2025普通高考实行网上评卷，并公开评卷教师推荐入库和择优遴选机制。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "可据此量化江西评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-tibet-2025-score-review-secondary",
+      "regionCodes": [
+        "CN-54"
+      ],
+      "regionNames": [
+        "西藏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202506/20250625/2293390712.html",
+      "title": "西藏：2025年普通高等学校招生全国统一考试成绩复查方式",
+      "publisher": "教育部阳光高考信息平台（转载西藏自治区教育考试院）",
+      "publishedAt": "2025-06-25",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "西藏公开复查身份、漏评、漏统和合分事项，并明确不涉及评分标准掌握的宽严问题。",
+      "usableScope": "可作西藏2025成绩复查范围和评分宽严排除边界。",
+      "supportedClaims": [
+        "西藏2025成绩复查不涉及评分标准掌握的宽严问题。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "复查会重新评阅答卷",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-tibet-2025-work-rules-secondary",
+      "regionCodes": [
+        "CN-54"
+      ],
+      "regionNames": [
+        "西藏"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2025,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202506/20250603/2293383313-7.html",
+      "title": "西藏：2025年普通高等学校招生规定",
+      "publisher": "教育部阳光高考信息平台（转载西藏自治区教育考试院）",
+      "publishedAt": "2025-06-03",
+      "artifactType": "grading_confidentiality_policy",
+      "evidenceSummary": "西藏公开所有统考科目网上评卷，同时明确评分参考、答题卡扫描图像和评卷信息按保密要求管理。",
+      "usableScope": "可作西藏网上评卷和保密边界；不能据此取得受保护评分参考。",
+      "supportedClaims": [
+        "西藏2025统考科目实行网上评卷，评分参考及评卷信息受保密管理。"
+      ],
+      "unsupportedClaims": [
+        "可公开获取或重建受保护评分参考",
+        "可据此量化西藏评分宽严",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "content_verified",
+      "verificationMethod": "agent_reach_jina_reader_and_public_search_index",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-qinghai-2024-score-review-secondary",
+      "regionCodes": [
+        "CN-63"
+      ],
+      "regionNames": [
+        "青海"
+      ],
+      "regionCoverageBasis": "direct_region_source",
+      "year": 2024,
+      "subject": "all_subjects_with_math",
+      "sourceTier": "official_secondary",
+      "sourceUrl": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202406/20240625/2293300122.html",
+      "title": "青海：关于做好2024年普通高考成绩复核工作的通知",
+      "publisher": "教育部阳光高考信息平台（转载青海省教育考试网）",
+      "publishedAt": "2024-06-25",
+      "artifactType": "score_review_policy",
+      "evidenceSummary": "青海公开复核和复审流程、人员构成及漏评漏统等核查范围，并明确评分细则和评分宽严不在复核范围。",
+      "usableScope": "可作青海2024成绩复核边界；Jina正文为空，本轮仅按公开搜索索引核验。",
+      "supportedClaims": [
+        "青海2024成绩复核不涵盖评分细则及评分宽严程度。"
+      ],
+      "unsupportedClaims": [
+        "公开取得数学逐题评分细则或样卷",
+        "复核会重新评阅答卷",
+        "候选资料已获产品或教研批准"
+      ],
+      "rightsStatus": "official_public_link_only",
+      "rightsReviewBoundary": "仅保留公开URL、元数据和短释义；不复制、下载归档或重建未公开试卷、答卷、样卷、评分参考及评分细则。",
+      "verificationStatus": "search_index_verified",
+      "verificationMethod": "public_search_index_after_agent_reach_jina_returned_empty_content",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "pending_review",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    }
+  ],
+  "rejectedLeads": [
+    {
+      "id": "grading-official-expansion-rejected-hainan-2026-teacher-qualification",
+      "regionCodes": [
+        "CN-46"
+      ],
+      "regionNames": [
+        "海南"
+      ],
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceUrl": "https://ea.hainan.gov.cn/ywdt/shks/202512/t20251225_4000564.html",
+      "title": "海南省2026年上半年中小学教师资格考试报名及相关事项公告",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于教师资格考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-hainan-2024-junior-high",
+      "regionCodes": [
+        "CN-46"
+      ],
+      "regionNames": [
+        "海南"
+      ],
+      "year": 2024,
+      "subject": "math",
+      "sourceUrl": "https://ea.hainan.gov.cn/ywdt/mtpj/202405/t20240521_3666700.html",
+      "title": "2024年海南省初中学业水平考试实施细则",
+      "rejectionStatus": "rejected_out_of_scope_stage",
+      "rejectionReason": "属于初中学业水平考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-qinghai-adult-rule",
+      "regionCodes": [
+        "CN-63"
+      ],
+      "regionNames": [
+        "青海"
+      ],
+      "year": 2021,
+      "subject": "all_subjects_with_math",
+      "sourceUrl": "https://jxjy.qhu.edu.cn/__local/0/AD/CB/5F5B295F6F2F78513D0F6CC4877_4244232A_290178.pdf",
+      "title": "青海省高等学校招生委员会文件青招委〔2021〕42号",
+      "rejectionStatus": "rejected_exam_scope_ambiguous",
+      "rejectionReason": "搜索摘录指向成人高校评卷章节，不能当作普通高考资料。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-jilin-postgraduate",
+      "regionCodes": [
+        "CN-22"
+      ],
+      "regionNames": [
+        "吉林"
+      ],
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceUrl": "https://yjsy.jlu.edu.cn/info/1011/6341.htm",
+      "title": "吉林大学2026年硕士研究生招生考试初试成绩查询及复核公告",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于硕士研究生招生考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-zhejiang-teacher-qualification",
+      "regionCodes": [
+        "CN-33"
+      ],
+      "regionNames": [
+        "浙江"
+      ],
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceUrl": "https://www.zjzs.net/art/2026/4/16/art_61_12196.html",
+      "title": "2026年上半年中小学教师资格考试成绩复核通告",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于教师资格考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-hebei-single-recruit",
+      "regionCodes": [
+        "CN-13"
+      ],
+      "regionNames": [
+        "河北"
+      ],
+      "year": 2024,
+      "subject": "math",
+      "sourceUrl": "https://zs.hevute.edu.cn/docs/2024-10/748739290a6047009c6cd92f36243771.pdf",
+      "title": "河北省普通高等职业教育单独招生数学科目考试说明",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于高职单招，不是普通高考数学。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-guizhou-university-course",
+      "regionCodes": [
+        "CN-52"
+      ],
+      "regionNames": [
+        "贵州"
+      ],
+      "year": 2025,
+      "subject": "math",
+      "sourceUrl": "https://math.gzu.edu.cn/2025/1224/c9533a263518/page.htm",
+      "title": "贵州大学数学与统计学院期末考试安排",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于大学校内课程考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    },
+    {
+      "id": "grading-official-expansion-rejected-yunnan-postgraduate",
+      "regionCodes": [
+        "CN-53"
+      ],
+      "regionNames": [
+        "云南"
+      ],
+      "year": 2026,
+      "subject": "all_subjects_with_math",
+      "sourceUrl": "https://xkypzx.qjnu.edu.cn/upload/files/2026/2/b4ee49871c9e6d84.pdf",
+      "title": "云南省2026年全国硕士研究生招生考试成绩复核办法",
+      "rejectionStatus": "rejected_out_of_scope_exam",
+      "rejectionReason": "属于硕士研究生招生考试，不是普通高考。",
+      "sourceTier": "official_or_school_lead",
+      "observedAt": "2026-08-28T20:05:00+08:00",
+      "reviewStatus": "rejected",
+      "productEligible": false,
+      "formalScoringAuthority": false
+    }
+  ]
+}

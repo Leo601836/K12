@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "gaokao-public-grading-process-v1",
+  "observedAt": "2026-08-27T00:00:00+08:00",
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "examYear": 2026,
+    "coverage": "initial_authoritative_source_set_not_exhaustive"
+  },
+  "governance": {
+    "sourceKind": "official_public_process",
+    "rightsStatus": "metadata_link_only",
+    "contentCaptureStatus": "link_only_no_content_copy",
+    "reviewStatus": "pending_review",
+    "formalScoringAuthority": false,
+    "boundary": "These pages may support public-process context only. They do not constitute a complete item-level scoring rubric and must not be used to infer, store, or request confidential marking rules."
+  },
+  "sources": [
+    {
+      "id": "grading-source-moe-2026-design",
+      "authorityCode": "MOE",
+      "partitionId": "partition-national",
+      "regionCode": "CN",
+      "examYear": 2026,
+      "title": "教育部：2026年高考命题特点",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260608_1439853.html",
+      "evidenceScope": "exam_design_public_commentary",
+      "publishedAt": "2026-06-08",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-moe-2026-marking",
+      "authorityCode": "MOE",
+      "partitionId": "partition-national",
+      "regionCode": "CN",
+      "examYear": 2026,
+      "title": "教育部：2026年高考评卷报道",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260623_1441388.html",
+      "evidenceScope": "public_marking_process",
+      "publishedAt": "2026-06-23",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-moe-2026-analysis",
+      "authorityCode": "MOE",
+      "partitionId": "partition-national",
+      "regionCode": "CN",
+      "examYear": 2026,
+      "title": "教育部：2026年高考试题分析",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260610_1440059.html",
+      "evidenceScope": "exam_design_public_commentary",
+      "publishedAt": "2026-06-10",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-beijing-2026-admission",
+      "authorityCode": "BEIJING_GOV",
+      "partitionId": "partition-beijing",
+      "regionCode": "CN-11",
+      "examYear": 2026,
+      "title": "北京市2026年普通高等学校招生工作规定",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260508_4641486.html",
+      "evidenceScope": "public_admission_rules",
+      "publishedAt": "2026-05-08",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-beijing-2026-marking",
+      "authorityCode": "BEIJING_GOV",
+      "partitionId": "partition-beijing",
+      "regionCode": "CN-11",
+      "examYear": 2026,
+      "title": "北京市2026年高考评卷公开报道",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260617_4704450.html",
+      "evidenceScope": "public_marking_process",
+      "publishedAt": "2026-06-17",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-jiangsu-2026-marking",
+      "authorityCode": "JIANGSU_GOV",
+      "partitionId": "partition-jiangsu",
+      "regionCode": "CN-32",
+      "examYear": 2026,
+      "title": "江苏省2026年高考评卷公开报道",
+      "url": "https://www.jiangsu.gov.cn/art/2026/6/17/art_31260_11790876.html",
+      "evidenceScope": "public_marking_process",
+      "publishedAt": "2026-06-17",
+      "status": "pending_review"
+    },
+    {
+      "id": "grading-source-shandong-2026-open-day",
+      "authorityCode": "SDZK",
+      "partitionId": "partition-shandong",
+      "regionCode": "CN-37",
+      "examYear": 2026,
+      "title": "山东省2026年高考评卷开放日公开信息",
+      "url": "https://cdn.sdzk.cn/NewsInfo.aspx?NewsID=7238",
+      "evidenceScope": "public_marking_process",
+      "publishedAt": null,
+      "status": "pending_review",
+      "gap": "published_date_pending_page_review"
+    },
+    {
+      "id": "grading-source-hubei-2026-answering",
+      "authorityCode": "HBEA",
+      "partitionId": "partition-hubei",
+      "regionCode": "CN-42",
+      "examYear": 2026,
+      "title": "湖北省2026年普通高考答题规范",
+      "url": "https://www.hbea.edu.cn/html/2026-05/15866.html",
+      "evidenceScope": "public_answering_guidance",
+      "publishedAt": null,
+      "status": "pending_review",
+      "gap": "published_date_pending_page_review"
+    },
+    {
+      "id": "grading-source-hubei-2016-marking-faq",
+      "authorityCode": "HBEA",
+      "partitionId": "partition-hubei",
+      "regionCode": "CN-42",
+      "examYear": 2016,
+      "title": "湖北省高考评卷公开问答（历史）",
+      "url": "https://www.hbea.edu.cn/html/2016-06/11386.shtml",
+      "evidenceScope": "historical_public_marking_faq",
+      "publishedAt": null,
+      "status": "pending_review",
+      "gap": "historical_context_only_not_2026_policy"
+    },
+    {
+      "id": "grading-source-sichuan-2026-rules",
+      "authorityCode": "SCEEA",
+      "partitionId": "partition-sichuan",
+      "regionCode": "CN-51",
+      "examYear": 2026,
+      "title": "四川省2026年普通高校招生考试规定",
+      "url": "https://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "evidenceScope": "public_exam_rules",
+      "publishedAt": null,
+      "status": "pending_review",
+      "gap": "published_date_pending_page_review"
+    }
+  ],
+  "gapLedger": [
+    {
+      "scope": "CN and five sampled regions",
+      "gapType": "complete_item_level_rubric_not_in_initial_public_source_set",
+      "status": "open",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "scope": "nationwide province-by-province coverage",
+      "gapType": "not_exhaustively_collected",
+      "status": "open",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "scope": "paper regime and subject issuer mapping",
+      "gapType": "official_mapping_pending",
+      "status": "open",
+      "reviewStatus": "pending_review"
+    }
+  ]
+}

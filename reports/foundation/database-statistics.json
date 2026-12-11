@@ -1,0 +1,4135 @@
+{
+  "generatedAt": "2026-07-26T11:13:49.628Z",
+  "importSqlApplied": true,
+  "tables": [
+    {
+      "item": "partitions",
+      "n": 32
+    },
+    {
+      "item": "authorities",
+      "n": 40
+    },
+    {
+      "item": "programs",
+      "n": 7
+    },
+    {
+      "item": "institutions",
+      "n": 39
+    },
+    {
+      "item": "source_documents",
+      "n": 478
+    },
+    {
+      "item": "source_assets",
+      "n": 223
+    },
+    {
+      "item": "acquisition_record_assets",
+      "n": 228
+    },
+    {
+      "item": "acquisition_records",
+      "n": 8667
+    },
+    {
+      "item": "expected_artifacts",
+      "n": 7472
+    },
+    {
+      "item": "acquisition_runs",
+      "n": 65
+    },
+    {
+      "item": "paper_assignments",
+      "n": 597
+    },
+    {
+      "item": "institution_province_standards",
+      "n": 8364
+    }
+  ],
+  "partitions": [
+    {
+      "scope_type": "province",
+      "n": 31
+    },
+    {
+      "scope_type": "national",
+      "n": 1
+    }
+  ],
+  "programs": [
+    {
+      "track": "competition",
+      "n": 5
+    },
+    {
+      "track": "gaokao",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "n": 1
+    }
+  ],
+  "expectedByTrack": [
+    {
+      "track": "competition",
+      "n": 377
+    },
+    {
+      "track": "gaokao",
+      "n": 2415
+    },
+    {
+      "track": "qiangji",
+      "n": 4680
+    }
+  ],
+  "expectedStatus": [
+    {
+      "collection_status": "unavailable",
+      "n": 3408
+    },
+    {
+      "collection_status": "not_applicable",
+      "n": 2551
+    },
+    {
+      "collection_status": "verified_link",
+      "n": 1453
+    },
+    {
+      "collection_status": "expected",
+      "n": 32
+    },
+    {
+      "collection_status": "downloaded",
+      "n": 28
+    }
+  ],
+  "expectedByTrackStatus": [
+    {
+      "track": "competition",
+      "collection_status": "downloaded",
+      "n": 19
+    },
+    {
+      "track": "competition",
+      "collection_status": "expected",
+      "n": 30
+    },
+    {
+      "track": "competition",
+      "collection_status": "unavailable",
+      "n": 186
+    },
+    {
+      "track": "competition",
+      "collection_status": "verified_link",
+      "n": 142
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "downloaded",
+      "n": 2
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "not_applicable",
+      "n": 7
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "unavailable",
+      "n": 2394
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "verified_link",
+      "n": 10
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "downloaded",
+      "n": 7
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "not_applicable",
+      "n": 2544
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "unavailable",
+      "n": 828
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "verified_link",
+      "n": 1301
+    }
+  ],
+  "expectedByType": [
+    {
+      "track": "competition",
+      "artifact_type": "paper",
+      "n": 77
+    },
+    {
+      "track": "competition",
+      "artifact_type": "answer",
+      "n": 75
+    },
+    {
+      "track": "competition",
+      "artifact_type": "rules",
+      "n": 75
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_standard",
+      "n": 75
+    },
+    {
+      "track": "competition",
+      "artifact_type": "syllabus",
+      "n": 75
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "local_scoring_rules",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "marking_process",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "paper",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "reference_answer",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "scoring_reference",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "n": 15
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "answer",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "brochure",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_arrangement",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_subjects",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "paper",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "score_formula",
+      "n": 585
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "scoring_standard",
+      "n": 585
+    }
+  ],
+  "sourcesByType": [
+    {
+      "document_type": "brochure",
+      "n": 262
+    },
+    {
+      "document_type": "official_analysis",
+      "n": 34
+    },
+    {
+      "document_type": "answer",
+      "n": 29
+    },
+    {
+      "document_type": "paper_and_reference_answer",
+      "n": 23
+    },
+    {
+      "document_type": "province_admission_standard",
+      "n": 22
+    },
+    {
+      "document_type": "paper",
+      "n": 20
+    },
+    {
+      "document_type": "annual_syllabus",
+      "n": 12
+    },
+    {
+      "document_type": "rules",
+      "n": 12
+    },
+    {
+      "document_type": "marking_process",
+      "n": 10
+    },
+    {
+      "document_type": "syllabus",
+      "n": 10
+    },
+    {
+      "document_type": "test_data",
+      "n": 8
+    },
+    {
+      "document_type": "source_registry",
+      "n": 7
+    },
+    {
+      "document_type": "annual_syllabus_excerpt_page",
+      "n": 4
+    },
+    {
+      "document_type": "policy",
+      "n": 4
+    },
+    {
+      "document_type": "score_review_policy",
+      "n": 4
+    },
+    {
+      "document_type": "supplementary_training_plan",
+      "n": 4
+    },
+    {
+      "document_type": "paper_assignment_map",
+      "n": 3
+    },
+    {
+      "document_type": "exam_subjects",
+      "n": 2
+    },
+    {
+      "document_type": "award_policy",
+      "n": 1
+    },
+    {
+      "document_type": "curriculum_standard",
+      "n": 1
+    },
+    {
+      "document_type": "exam_framework",
+      "n": 1
+    },
+    {
+      "document_type": "local_scoring_rules",
+      "n": 1
+    },
+    {
+      "document_type": "official_analysis_sample",
+      "n": 1
+    },
+    {
+      "document_type": "paper_structure",
+      "n": 1
+    },
+    {
+      "document_type": "physical_test_standard",
+      "n": 1
+    },
+    {
+      "document_type": "test_data_and_scoring_reference",
+      "n": 1
+    }
+  ],
+  "sourceStatus": [
+    {
+      "review_status": "verified",
+      "n": 478
+    }
+  ],
+  "availability": [
+    {
+      "availability_status": "public",
+      "n": 478
+    }
+  ],
+  "rights": [
+    {
+      "rights_status": "link_only",
+      "n": 474
+    },
+    {
+      "rights_status": "cc_by_nc",
+      "n": 4
+    }
+  ],
+  "sourceAssets": [
+    {
+      "mime_type": "image/jpeg",
+      "validation_status": "verified",
+      "extraction_status": "ocr_required",
+      "n": 114,
+      "bytes": 30796577
+    },
+    {
+      "mime_type": "application/pdf",
+      "validation_status": "verified",
+      "extraction_status": "text_extracted",
+      "n": 89,
+      "bytes": 62807543
+    },
+    {
+      "mime_type": "application/zip",
+      "validation_status": "verified",
+      "extraction_status": "archive_validated",
+      "n": 20,
+      "bytes": 501222216
+    }
+  ],
+  "sourceAssetsByTrack": [
+    {
+      "track": "competition",
+      "files": 136,
+      "bytes": 499082662
+    },
+    {
+      "track": "gaokao",
+      "files": 57,
+      "bytes": 84686674
+    },
+    {
+      "track": "qiangji",
+      "files": 30,
+      "bytes": 11057000
+    }
+  ],
+  "sourceAssetsByArtifact": [
+    {
+      "track": "competition",
+      "artifact_type": "answer_key",
+      "files": 5,
+      "bytes": 531361
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_rules",
+      "files": 1,
+      "bytes": 263138
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_paper",
+      "files": 11,
+      "bytes": 16361455
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_framework",
+      "files": 1,
+      "bytes": 117990
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_guide",
+      "files": 5,
+      "bytes": 9491081
+    },
+    {
+      "track": "competition",
+      "artifact_type": "source_page_image",
+      "files": 98,
+      "bytes": 18972780
+    },
+    {
+      "track": "competition",
+      "artifact_type": "test_data",
+      "files": 19,
+      "bytes": 462624173
+    },
+    {
+      "track": "competition",
+      "artifact_type": "work_regulations",
+      "files": 1,
+      "bytes": 211765
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "files": 24,
+      "bytes": 6388764
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus_excerpt_page",
+      "files": 16,
+      "bytes": 11823797
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "curriculum_standard",
+      "files": 1,
+      "bytes": 38598043
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis",
+      "files": 14,
+      "bytes": 18568599
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis_sample",
+      "files": 2,
+      "bytes": 9307471
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "admission_brochure",
+      "files": 3,
+      "bytes": 1006995
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "physical_test_standard",
+      "files": 1,
+      "bytes": 216506
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "files": 4,
+      "bytes": 232213
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "supplementary_training_plan",
+      "files": 22,
+      "bytes": 9601286
+    }
+  ],
+  "sourceUniqueContent": [
+    {
+      "files": 223,
+      "bytes": 594826336
+    }
+  ],
+  "acquisitionRecordsByManifestStatus": [
+    {
+      "manifest_name": "competition.official.jsonl",
+      "collection_status": "downloaded",
+      "n": 141
+    },
+    {
+      "manifest_name": "competition.official.jsonl",
+      "collection_status": "not_applicable",
+      "n": 30
+    },
+    {
+      "manifest_name": "competition.official.jsonl",
+      "collection_status": "unavailable",
+      "n": 195
+    },
+    {
+      "manifest_name": "competition.official.jsonl",
+      "collection_status": "verified_link",
+      "n": 161
+    },
+    {
+      "manifest_name": "gaokao.official.jsonl",
+      "collection_status": "downloaded",
+      "n": 57
+    },
+    {
+      "manifest_name": "gaokao.official.jsonl",
+      "collection_status": "not_applicable",
+      "n": 7
+    },
+    {
+      "manifest_name": "gaokao.official.jsonl",
+      "collection_status": "unavailable",
+      "n": 2397
+    },
+    {
+      "manifest_name": "gaokao.official.jsonl",
+      "collection_status": "verified_link",
+      "n": 49
+    },
+    {
+      "manifest_name": "gaokao.secondary-verified.jsonl",
+      "collection_status": "verified_link",
+      "n": 326
+    },
+    {
+      "manifest_name": "qiangji.official.jsonl",
+      "collection_status": "downloaded",
+      "n": 30
+    },
+    {
+      "manifest_name": "qiangji.official.jsonl",
+      "collection_status": "not_applicable",
+      "n": 2862
+    },
+    {
+      "manifest_name": "qiangji.official.jsonl",
+      "collection_status": "unavailable",
+      "n": 849
+    },
+    {
+      "manifest_name": "qiangji.official.jsonl",
+      "collection_status": "verified_link",
+      "n": 1563
+    }
+  ],
+  "acquisitionRecordsByTrackStatus": [
+    {
+      "track": "competition",
+      "collection_status": "downloaded",
+      "n": 141
+    },
+    {
+      "track": "competition",
+      "collection_status": "not_applicable",
+      "n": 30
+    },
+    {
+      "track": "competition",
+      "collection_status": "unavailable",
+      "n": 195
+    },
+    {
+      "track": "competition",
+      "collection_status": "verified_link",
+      "n": 161
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "downloaded",
+      "n": 57
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "not_applicable",
+      "n": 7
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "unavailable",
+      "n": 2397
+    },
+    {
+      "track": "gaokao",
+      "collection_status": "verified_link",
+      "n": 375
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "downloaded",
+      "n": 30
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "not_applicable",
+      "n": 2862
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "unavailable",
+      "n": 849
+    },
+    {
+      "track": "qiangji",
+      "collection_status": "verified_link",
+      "n": 1563
+    }
+  ],
+  "acquisitionRecordsByArtifact": [
+    {
+      "track": "competition",
+      "artifact_type": "answer_key",
+      "collection_status": "downloaded",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "artifact_type": "answer_key",
+      "collection_status": "not_applicable",
+      "n": 15
+    },
+    {
+      "track": "competition",
+      "artifact_type": "answer_key",
+      "collection_status": "unavailable",
+      "n": 24
+    },
+    {
+      "track": "competition",
+      "artifact_type": "answer_key",
+      "collection_status": "verified_link",
+      "n": 33
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_analysis",
+      "collection_status": "verified_link",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_charter",
+      "collection_status": "unavailable",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_charter",
+      "collection_status": "verified_link",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_rules",
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_rules",
+      "collection_status": "unavailable",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "artifact_type": "competition_rules",
+      "collection_status": "verified_link",
+      "n": 21
+    },
+    {
+      "track": "competition",
+      "artifact_type": "implementation_rules",
+      "collection_status": "unavailable",
+      "n": 7
+    },
+    {
+      "track": "competition",
+      "artifact_type": "implementation_rules",
+      "collection_status": "verified_link",
+      "n": 4
+    },
+    {
+      "track": "competition",
+      "artifact_type": "provincial_award_and_scoring_policy",
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_and_test_data_status",
+      "collection_status": "unavailable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_answer_scoring_status",
+      "collection_status": "unavailable",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_paper",
+      "collection_status": "downloaded",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_paper",
+      "collection_status": "unavailable",
+      "n": 36
+    },
+    {
+      "track": "competition",
+      "artifact_type": "question_paper",
+      "collection_status": "verified_link",
+      "n": 33
+    },
+    {
+      "track": "competition",
+      "artifact_type": "rules",
+      "collection_status": "verified_link",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_framework",
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_guide",
+      "collection_status": "downloaded",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_guide",
+      "collection_status": "not_applicable",
+      "n": 15
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_guide",
+      "collection_status": "unavailable",
+      "n": 48
+    },
+    {
+      "track": "competition",
+      "artifact_type": "scoring_guide",
+      "collection_status": "verified_link",
+      "n": 8
+    },
+    {
+      "track": "competition",
+      "artifact_type": "source_page_image",
+      "collection_status": "downloaded",
+      "n": 98
+    },
+    {
+      "track": "competition",
+      "artifact_type": "syllabus",
+      "collection_status": "unavailable",
+      "n": 32
+    },
+    {
+      "track": "competition",
+      "artifact_type": "syllabus",
+      "collection_status": "verified_link",
+      "n": 28
+    },
+    {
+      "track": "competition",
+      "artifact_type": "syllabus_and_competition_structure",
+      "collection_status": "unavailable",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "artifact_type": "syllabus_and_competition_structure",
+      "collection_status": "verified_link",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "artifact_type": "test_data",
+      "collection_status": "downloaded",
+      "n": 19
+    },
+    {
+      "track": "competition",
+      "artifact_type": "test_data",
+      "collection_status": "verified_link",
+      "n": 8
+    },
+    {
+      "track": "competition",
+      "artifact_type": "test_data_and_scoring_appeal",
+      "collection_status": "verified_link",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "artifact_type": "test_data_and_scoring_reference",
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "artifact_type": "work_regulations",
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "artifact_type": "work_regulations",
+      "collection_status": "unavailable",
+      "n": 10
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "collection_status": "downloaded",
+      "n": 24
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "collection_status": "not_applicable",
+      "n": 7
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "collection_status": "unavailable",
+      "n": 3
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus",
+      "collection_status": "verified_link",
+      "n": 16
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus_excerpt_page",
+      "collection_status": "downloaded",
+      "n": 16
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "curriculum_standard",
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "exam_framework",
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "local_scoring_rules",
+      "collection_status": "unavailable",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "local_scoring_rules",
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "marking_process",
+      "collection_status": "unavailable",
+      "n": 471
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "marking_process",
+      "collection_status": "verified_link",
+      "n": 9
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis",
+      "collection_status": "downloaded",
+      "n": 14
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis",
+      "collection_status": "unavailable",
+      "n": 3
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis",
+      "collection_status": "verified_link",
+      "n": 19
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis_sample",
+      "collection_status": "downloaded",
+      "n": 2
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "paper",
+      "collection_status": "unavailable",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "paper_and_reference_answer",
+      "collection_status": "verified_link",
+      "n": 326
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "paper_structure",
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "reference_answer",
+      "collection_status": "unavailable",
+      "n": 480
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "score_review_policy",
+      "collection_status": "verified_link",
+      "n": 2
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "scoring_reference",
+      "collection_status": "unavailable",
+      "n": 480
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "admission_brochure",
+      "collection_status": "downloaded",
+      "n": 3
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "admission_brochure",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "admission_brochure",
+      "collection_status": "unavailable",
+      "n": 5
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "admission_brochure",
+      "collection_status": "verified_link",
+      "n": 259
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "answer_key",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "answer_key",
+      "collection_status": "unavailable",
+      "n": 267
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "detailed_scoring_rubric",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "detailed_scoring_rubric",
+      "collection_status": "unavailable",
+      "n": 267
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_arrangement",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_arrangement",
+      "collection_status": "unavailable",
+      "n": 6
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_arrangement",
+      "collection_status": "verified_link",
+      "n": 261
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_subjects_and_format",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_subjects_and_format",
+      "collection_status": "unavailable",
+      "n": 6
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "exam_subjects_and_format",
+      "collection_status": "verified_link",
+      "n": 261
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "physical_test_standard",
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "collection_status": "downloaded",
+      "n": 4
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "collection_status": "unavailable",
+      "n": 4
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "province_admission_standard",
+      "collection_status": "verified_link",
+      "n": 259
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "score_formula",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "score_formula",
+      "collection_status": "unavailable",
+      "n": 6
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "score_formula",
+      "collection_status": "verified_link",
+      "n": 261
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "supplementary_training_plan",
+      "collection_status": "downloaded",
+      "n": 22
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "supplementary_training_plan",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "supplementary_training_plan",
+      "collection_status": "unavailable",
+      "n": 21
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "supplementary_training_plan",
+      "collection_status": "verified_link",
+      "n": 262
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "test_paper",
+      "collection_status": "not_applicable",
+      "n": 318
+    },
+    {
+      "track": "qiangji",
+      "artifact_type": "test_paper",
+      "collection_status": "unavailable",
+      "n": 267
+    }
+  ],
+  "partialEntityRecords": [
+    {
+      "track": "gaokao",
+      "artifact_type": "annual_syllabus_excerpt_page",
+      "n": 16
+    },
+    {
+      "track": "gaokao",
+      "artifact_type": "official_analysis_sample",
+      "n": 2
+    }
+  ],
+  "acquisition": [
+    {
+      "track": "competition",
+      "status": "collecting",
+      "n": 1
+    },
+    {
+      "track": "competition",
+      "status": "planned",
+      "n": 31
+    },
+    {
+      "track": "gaokao",
+      "status": "audited_with_gaps",
+      "n": 31
+    },
+    {
+      "track": "gaokao",
+      "status": "collecting",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "status": "audited_with_gaps",
+      "n": 1
+    }
+  ],
+  "acquisitionWindows": [
+    {
+      "track": "competition",
+      "scope_type": "national",
+      "min_year": 2012,
+      "max_year": 2026,
+      "runs": 1
+    },
+    {
+      "track": "competition",
+      "scope_type": "province",
+      "min_year": 2012,
+      "max_year": 2026,
+      "runs": 31
+    },
+    {
+      "track": "gaokao",
+      "scope_type": "national",
+      "min_year": 2012,
+      "max_year": 2026,
+      "runs": 1
+    },
+    {
+      "track": "gaokao",
+      "scope_type": "province",
+      "min_year": 2012,
+      "max_year": 2026,
+      "runs": 31
+    },
+    {
+      "track": "qiangji",
+      "scope_type": "national",
+      "min_year": 2012,
+      "max_year": 2026,
+      "runs": 1
+    }
+  ],
+  "expectedByTrackYearStatus": [
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "verified_link",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "verified_link",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "verified_link",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "unavailable",
+      "n": 15
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "verified_link",
+      "n": 8
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "unavailable",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "verified_link",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "unavailable",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "verified_link",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "unavailable",
+      "n": 14
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "verified_link",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "verified_link",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "verified_link",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "downloaded",
+      "n": 3
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "downloaded",
+      "n": 3
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "downloaded",
+      "n": 4
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 8
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "downloaded",
+      "n": 4
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 8
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "downloaded",
+      "n": 5
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "expected",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 8
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2012,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2012,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2013,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2013,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "expected",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "expected",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2018,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2018,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2021,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2022,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 158
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 2
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2012,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2013,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2014,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2015,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2016,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2017,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2018,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2019,
+      "collection_status": "not_applicable",
+      "n": 312
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "not_applicable",
+      "n": 24
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "verified_link",
+      "n": 171
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "not_applicable",
+      "n": 24
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 126
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "verified_link",
+      "n": 162
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "verified_link",
+      "n": 194
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "downloaded",
+      "n": 2
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 193
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "downloaded",
+      "n": 3
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "verified_link",
+      "n": 192
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 194
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 195
+    }
+  ],
+  "acquisitionRecordsByTrackYearStatus": [
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2012,
+      "collection_status": "verified_link",
+      "n": 6
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2013,
+      "collection_status": "verified_link",
+      "n": 6
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "unavailable",
+      "n": 18
+    },
+    {
+      "track": "competition",
+      "exam_year": 2014,
+      "collection_status": "verified_link",
+      "n": 6
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "unavailable",
+      "n": 15
+    },
+    {
+      "track": "competition",
+      "exam_year": 2015,
+      "collection_status": "verified_link",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "unavailable",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2016,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "unavailable",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2017,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2018,
+      "collection_status": "verified_link",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "unavailable",
+      "n": 14
+    },
+    {
+      "track": "competition",
+      "exam_year": 2019,
+      "collection_status": "verified_link",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "exam_year": 2020,
+      "collection_status": "verified_link",
+      "n": 17
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2021,
+      "collection_status": "verified_link",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "downloaded",
+      "n": 32
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "collection_status": "verified_link",
+      "n": 14
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "downloaded",
+      "n": 21
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 11
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "downloaded",
+      "n": 34
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "collection_status": "verified_link",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "downloaded",
+      "n": 45
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 10
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 12
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "downloaded",
+      "n": 9
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "not_applicable",
+      "n": 2
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 13
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 8
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2012,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2012,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2013,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2013,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "collection_status": "downloaded",
+      "n": 4
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "collection_status": "verified_link",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "downloaded",
+      "n": 13
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "collection_status": "verified_link",
+      "n": 3
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "downloaded",
+      "n": 13
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "unavailable",
+      "n": 159
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "collection_status": "verified_link",
+      "n": 3
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "collection_status": "downloaded",
+      "n": 12
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "collection_status": "verified_link",
+      "n": 67
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2018,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2018,
+      "collection_status": "verified_link",
+      "n": 48
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "collection_status": "downloaded",
+      "n": 12
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "collection_status": "verified_link",
+      "n": 37
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "collection_status": "verified_link",
+      "n": 35
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2021,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2021,
+      "collection_status": "verified_link",
+      "n": 35
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2022,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2022,
+      "collection_status": "verified_link",
+      "n": 38
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 42
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "downloaded",
+      "n": 2
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 160
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "collection_status": "verified_link",
+      "n": 41
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 161
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 12
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "not_applicable",
+      "n": 1
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 158
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 11
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2012,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2013,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2014,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2015,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2016,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2017,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2018,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2019,
+      "collection_status": "not_applicable",
+      "n": 351
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "not_applicable",
+      "n": 27
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "unavailable",
+      "n": 118
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2020,
+      "collection_status": "verified_link",
+      "n": 206
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "not_applicable",
+      "n": 27
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "unavailable",
+      "n": 130
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2021,
+      "collection_status": "verified_link",
+      "n": 194
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "downloaded",
+      "n": 12
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "unavailable",
+      "n": 125
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "collection_status": "verified_link",
+      "n": 233
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "downloaded",
+      "n": 2
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "collection_status": "verified_link",
+      "n": 232
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "downloaded",
+      "n": 3
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "collection_status": "verified_link",
+      "n": 231
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "downloaded",
+      "n": 1
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "unavailable",
+      "n": 125
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "collection_status": "verified_link",
+      "n": 233
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "collection_status": "downloaded",
+      "n": 12
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "collection_status": "unavailable",
+      "n": 117
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "collection_status": "verified_link",
+      "n": 234
+    }
+  ],
+  "entityFilesByTrackYear": [
+    {
+      "track": "competition",
+      "exam_year": 2022,
+      "files": 31,
+      "bytes": 7182893
+    },
+    {
+      "track": "competition",
+      "exam_year": 2023,
+      "files": 20,
+      "bytes": 5665763
+    },
+    {
+      "track": "competition",
+      "exam_year": 2024,
+      "files": 33,
+      "bytes": 307025433
+    },
+    {
+      "track": "competition",
+      "exam_year": 2025,
+      "files": 44,
+      "bytes": 124049321
+    },
+    {
+      "track": "competition",
+      "exam_year": 2026,
+      "files": 8,
+      "bytes": 55159252
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2014,
+      "files": 4,
+      "bytes": 5337442
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2015,
+      "files": 13,
+      "bytes": 13407473
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2016,
+      "files": 13,
+      "bytes": 11647481
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2017,
+      "files": 12,
+      "bytes": 2927138
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2019,
+      "files": 12,
+      "bytes": 3461626
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2020,
+      "files": 1,
+      "bytes": 38598043
+    },
+    {
+      "track": "gaokao",
+      "exam_year": 2024,
+      "files": 2,
+      "bytes": 9307471
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2022,
+      "files": 12,
+      "bytes": 5205063
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2023,
+      "files": 2,
+      "bytes": 366515
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2024,
+      "files": 3,
+      "bytes": 285900
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2025,
+      "files": 1,
+      "bytes": 540973
+    },
+    {
+      "track": "qiangji",
+      "exam_year": 2026,
+      "files": 12,
+      "bytes": 4658549
+    }
+  ],
+  "authorityCoverage": [
+    {
+      "total_documents": 478,
+      "attributed_documents": 381,
+      "unattributed_documents": 97
+    }
+  ],
+  "documentCycleCoverage": [
+    {
+      "links": 815,
+      "linked_documents": 465,
+      "multi_year_documents": 12
+    }
+  ],
+  "paperFamilies": [
+    {
+      "official_name": "未知",
+      "n": 156
+    },
+    {
+      "official_name": "省级或经省级授权的选择性考试卷",
+      "n": 103
+    },
+    {
+      "official_name": "全国卷II",
+      "n": 44
+    },
+    {
+      "official_name": "全国卷I",
+      "n": 39
+    },
+    {
+      "official_name": "全国二卷",
+      "n": 34
+    },
+    {
+      "official_name": "全国乙卷",
+      "n": 32
+    },
+    {
+      "official_name": "全国一卷",
+      "n": 22
+    },
+    {
+      "official_name": "新课标II卷",
+      "n": 20
+    },
+    {
+      "official_name": "全国卷III",
+      "n": 19
+    },
+    {
+      "official_name": "全国甲卷",
+      "n": 19
+    },
+    {
+      "official_name": "新课标I卷",
+      "n": 19
+    },
+    {
+      "official_name": "新高考全国I卷",
+      "n": 15
+    },
+    {
+      "official_name": "上海卷",
+      "n": 10
+    },
+    {
+      "official_name": "北京卷",
+      "n": 10
+    },
+    {
+      "official_name": "天津卷",
+      "n": 10
+    },
+    {
+      "official_name": "广东英语听说考试卷",
+      "n": 10
+    },
+    {
+      "official_name": "新课标文理综合卷",
+      "n": 10
+    },
+    {
+      "official_name": "新高考全国II卷",
+      "n": 7
+    },
+    {
+      "official_name": "浙江卷",
+      "n": 6
+    },
+    {
+      "official_name": "全国文理综合卷",
+      "n": 4
+    },
+    {
+      "official_name": "江苏卷",
+      "n": 4
+    },
+    {
+      "official_name": "海南卷",
+      "n": 3
+    },
+    {
+      "official_name": "山东卷",
+      "n": 1
+    }
+  ],
+  "paperAssignmentVerification": [
+    {
+      "verification_status": "historical_source_gap",
+      "n": 155
+    },
+    {
+      "verification_status": "unknown_source_conflict",
+      "n": 1
+    },
+    {
+      "verification_status": "verified",
+      "n": 441
+    }
+  ],
+  "unresolvedPaperAssignments": [
+    {
+      "official_name": "未知",
+      "region_code": "CN-11",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-12",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-13",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-14",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-15",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-21",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-22",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-23",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-31",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-32",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-33",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-34",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-35",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-36",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-37",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-41",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-42",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-43",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-44",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-45",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-46",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-50",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-51",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-52",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-53",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-61",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-62",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-63",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-64",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-65",
+      "exam_year": 2012,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-11",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-12",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-13",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-14",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-15",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-21",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-22",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-23",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-31",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-32",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-33",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-34",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-35",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-36",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-37",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-41",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-42",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-43",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-44",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-45",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-46",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-50",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-51",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-52",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-53",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-61",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-62",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-63",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-64",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-65",
+      "exam_year": 2013,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-11",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-12",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-13",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-14",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-15",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-21",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-22",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-23",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-31",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-32",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-33",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-34",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-35",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-36",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-37",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-41",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-42",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-43",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-44",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-45",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-46",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-50",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-51",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-52",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-53",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-61",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-62",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-63",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-64",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-65",
+      "exam_year": 2014,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-11",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-12",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-13",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-14",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-15",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-21",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-22",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-23",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-31",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-32",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-33",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-34",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-35",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-36",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-37",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-41",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-42",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-43",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-44",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-45",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-46",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-50",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-51",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-52",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-53",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-61",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-62",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-63",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-64",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-65",
+      "exam_year": 2015,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-11",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-12",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-13",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-14",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-15",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-21",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-22",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-23",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-31",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-32",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-33",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-34",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-35",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-36",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-37",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-41",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-42",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-43",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-44",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-45",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-46",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-50",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-51",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-52",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-53",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-61",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-62",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-63",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-64",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-65",
+      "exam_year": 2016,
+      "subject": "all_gaokao_subjects",
+      "verification_status": "historical_source_gap"
+    },
+    {
+      "official_name": "未知",
+      "region_code": "CN-54",
+      "exam_year": 2023,
+      "subject": "all_exam_subjects",
+      "verification_status": "unknown_source_conflict"
+    }
+  ],
+  "qiangjiProvinceStandards": [
+    {
+      "review_status": "official_page_verified",
+      "n": 68
+    },
+    {
+      "review_status": "registry_verified_values_unavailable",
+      "n": 8153
+    },
+    {
+      "review_status": "source_text_verified",
+      "n": 143
+    }
+  ],
+  "qiangjiProvinceEvidence": [
+    {
+      "evidence_kind": "official_page_extracted",
+      "n": 68
+    },
+    {
+      "evidence_kind": "official_pdf_extracted",
+      "n": 143
+    },
+    {
+      "evidence_kind": "official_registry_value_unavailable",
+      "n": 8153
+    }
+  ],
+  "qiangjiProvince": [
+    {
+      "name": "北京市基础资料库",
+      "region_code": "CN-11",
+      "n": 8
+    },
+    {
+      "name": "上海市基础资料库",
+      "region_code": "CN-31",
+      "n": 4
+    },
+    {
+      "name": "湖南省基础资料库",
+      "region_code": "CN-43",
+      "n": 3
+    },
+    {
+      "name": "陕西省基础资料库",
+      "region_code": "CN-61",
+      "n": 3
+    },
+    {
+      "name": "天津市基础资料库",
+      "region_code": "CN-12",
+      "n": 2
+    },
+    {
+      "name": "辽宁省基础资料库",
+      "region_code": "CN-21",
+      "n": 2
+    },
+    {
+      "name": "江苏省基础资料库",
+      "region_code": "CN-32",
+      "n": 2
+    },
+    {
+      "name": "山东省基础资料库",
+      "region_code": "CN-37",
+      "n": 2
+    },
+    {
+      "name": "湖北省基础资料库",
+      "region_code": "CN-42",
+      "n": 2
+    },
+    {
+      "name": "广东省基础资料库",
+      "region_code": "CN-44",
+      "n": 2
+    },
+    {
+      "name": "四川省基础资料库",
+      "region_code": "CN-51",
+      "n": 2
+    },
+    {
+      "name": "吉林省基础资料库",
+      "region_code": "CN-22",
+      "n": 1
+    },
+    {
+      "name": "黑龙江省基础资料库",
+      "region_code": "CN-23",
+      "n": 1
+    },
+    {
+      "name": "浙江省基础资料库",
+      "region_code": "CN-33",
+      "n": 1
+    },
+    {
+      "name": "安徽省基础资料库",
+      "region_code": "CN-34",
+      "n": 1
+    },
+    {
+      "name": "福建省基础资料库",
+      "region_code": "CN-35",
+      "n": 1
+    },
+    {
+      "name": "重庆市基础资料库",
+      "region_code": "CN-50",
+      "n": 1
+    },
+    {
+      "name": "甘肃省基础资料库",
+      "region_code": "CN-62",
+      "n": 1
+    }
+  ],
+  "quality": [
+    {
+      "total": 478,
+      "missing_url": 0,
+      "missing_title": 0,
+      "missing_publish_date": 117
+    }
+  ]
+}

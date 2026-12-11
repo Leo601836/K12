@@ -1,0 +1,98 @@
+真实模型纵向验收说明
+
+用途
+
+这个工具验证真实的本地学生产品闭环：健康检查、私有试卷上传、智谱视觉/OCR 解析、人工核对、智谱结构化分析、补弱计划、专项练习、再测、学习档案以及带试卷/分析/计划上下文的 AI 助教。
+
+它不会模拟模型结果。缺少真实密钥、模型配置、服务、数据库或文件存储时，结果一定是 NO_GO。
+
+隐私边界
+
+1. 只使用已经移除姓名、学校、班级、学号、二维码、电话、地址等身份信息的 JPG、PNG 或 PDF。
+2. 不要把 API 密钥发到聊天中。测试副本密钥只通过 test/scripts/set-zhipu-api-key.ps1 隐藏写入本机 test/.env.local。
+3. 安全报告只保存文件 SHA-256、内部 ID、状态、题目数量、provider/model、应用 runId、耗时和断言；不保存原始路径、文件名、完整 OCR、题干、作答、批注、会话 Cookie 或密钥。
+4. prepare 生成的 review.json 是唯一包含解析文字的临时人工核对文件。它位于已被 Git 忽略的 test/outputs/live-acceptance/ 下，仅限本机使用。continue 成功后默认删除它。
+5. 当前公开 API 返回的是应用 runId，用作可追踪 requestId；provider 自身的 request_id 没有通过公开 API 暴露，报告不会伪称二者相同。
+6. state.json 为了让两阶段请求保持同一匿名会话，临时包含本地会话凭据；不要分享该文件。PASS 后工具会自动删除 state.json，只保留不含凭据的安全报告。
+
+前置条件
+
+1. 推荐在项目根目录运行隐藏输入脚本，不要直接在命令或聊天中写密钥：
+
+   cd "D:\PhD\AI教育\test"
+   powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\set-zhipu-api-key.ps1"
+
+   看到提示后在本机粘贴密钥并按 Enter。输入不会显示是正常现象。完整说明见测试目录的“平台测试版打开说明.txt”。
+2. 在 test 文件夹启动网站：
+
+   npm run build
+   npm run start -- --port 8790
+
+3. 浏览器能打开 http://127.0.0.1:8790/ 。
+4. 准备至少一个去标识化 JPG、PNG 或 PDF 的绝对路径。首次技术联调可先用项目自带的明确合成样卷：
+
+   D:\PhD\AI教育\output\pdf\gaokao_math_answered_acceptance_sample.pdf
+
+   它只用于验证接口是否跑通，不能替代后续匿名真实作答样卷的产品质量验收。
+
+第一阶段：真实上传与解析
+
+在新的 PowerShell 窗口进入 test，然后执行：
+
+  npm run accept:live -- prepare --base-url http://127.0.0.1:8790 --file "D:\试卷\匿名试卷.pdf" --privacy-accepted
+
+多张图片时重复 --file：
+
+  npm run accept:live -- prepare --base-url http://127.0.0.1:8790 --file "D:\试卷\第1页.png" --file "D:\试卷\第2页.png" --privacy-accepted
+
+只有在确认文件已经去标识化后才可以添加 --privacy-accepted。健康检查未通过时，工具会在上传前停止。
+工具会在读取文件正文前检查数量和文件大小：最多 8 个文件，单个不超过 10 MB，总量不超过 40 MB。
+
+成功解析后，命令会显示 state.json 和 review.json 的完整路径，状态为 NEEDS_HUMAN_CONFIRMATION。这不是失败，而是为了禁止脚本越过人工确认。
+
+人工核对
+
+用记事本或 VS Code 打开 review.json：
+
+1. 逐题对照原卷，核对并直接修正 questionNumber、promptText、studentAnswer、teacherMark、awardedScore、maxScore 和 pageNumber。
+2. needsExtraAttention=true 表示置信度低于 0.8 或模型没有给出有效置信度，需要重点核对；即使为 false，也必须人工核对。
+3. 确认整个材料仍然没有身份信息后，把：
+
+   "reviewedAllItems": false
+   "confirmedDeidentified": false
+
+   都改成 true。
+4. 亲自完成 practice 和 retest 中的两道题，分别填写 answer、reasoning 和真实 durationSeconds。两道题必须不同；不要查看或伪造正确答案。
+5. tutor.message 可以保留默认问题，也可以改成不包含个人信息的真实追问。
+6. 保存文件，并保持 JSON 引号、逗号和括号格式正确。
+
+第二阶段：分析到档案与 AI 助教
+
+复制第一阶段输出的 state.json 路径，执行：
+
+  npm run accept:live -- continue --state "D:\PhD\AI教育\test\outputs\live-acceptance\<run-id>\state.json"
+
+continue 会按顺序执行：确认人工核对版本、真实 LLM 分析、创建并启动计划、提交专项练习、用刚写入的练习记录完成一个计划任务、提交不同题再测、读取学习档案、调用带 paper/analysis/plan 来源的真实 AI 助教、从数据库读回结果。
+
+continue 只允许读写本工具创建的 outputs/live-acceptance/<run-id>/state.json、review.json 和 report.json；若状态文件中的路径被修改为其他位置，工具会拒绝执行，避免覆盖或删除无关文件。
+
+PASS 后可审计报告位于同目录 report.json。包含会话凭据的 state.json 和包含试卷文字的 review.json 会自动删除。如因排查问题确实需要临时保留 review.json，可添加 --keep-review；排查完成后请手动删除。
+
+结果说明
+
+PASS：完整真实纵向链路和安全断言通过。
+NEEDS_HUMAN_CONFIRMATION：第一阶段成功，等待人工核对和真实作答。
+NO_GO：真实环境、provider、API 合约或持久化链路没有满足验收条件；不会伪造成功结果。
+INVALID_INPUT：命令参数、状态文件或人工核对文件格式不正确。
+
+常见问题
+
+provider_not_configured：重新运行 test/scripts/set-zhipu-api-key.ps1，随后停止并重新启动 npm run start。健康接口只证明已配置；只有本工具完成真实调用才证明可用。
+
+service_unreachable：启动服务的 PowerShell 窗口已经关闭。重新运行 npm run start -- --port 8790，并保持窗口不要关闭。
+
+human_confirmation_required：review.json 的两项人工确认尚未设为 true，或还没有填写真实练习/再测作答。
+
+paper_extract_failed / paper_analysis_failed：查看报告中的 HTTP 状态和稳定错误码。不要把密钥或试卷内容复制到聊天中。
+
+重新执行：continue 失败时保留 state.json 和 review.json，可修正后重试；但若分析或计划已经成功，服务端可能因防重复规则拒绝再次创建。此时保留报告，由验收人员判断，不要直接篡改数据库。

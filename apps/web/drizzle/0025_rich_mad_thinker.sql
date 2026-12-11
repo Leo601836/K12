@@ -1,0 +1,1 @@
+ALTER TABLE `exam_source_assets` ADD `archive_index_key` text;

@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-07-22T15:59:00Z",
+  "policy": {
+    "scope": "Bilibili public title, description, and public multipart metadata only; no subtitles, comments, downloads, or full-video content review.",
+    "retain_rule": "Retain only when the stored method name and the stored 3-6 item framework are materially supported by the public title, description, or multipart labels, and the subject/grade/topic mapping is semantically accurate.",
+    "quarantine_rule": "Quarantine when only a numbered method or template count is public but the stored step content is editorially inferred, when the topic mapping is inaccurate, or when marketing dominates the public evidence surface.",
+    "high_rule": "recommended_band=high requires view_count >= 100000 and favorite_count >= 1500.",
+    "medium_rule": "A retained record below the hard high threshold must satisfy the existing methodology medium gate.",
+    "quarantine_band_rule": "Quarantined records receive recommended_band=null until corrected and re-reviewed."
+  },
+  "decisions": [
+    {
+      "native_content_id": "BV15r421n7uN",
+      "decision": "quarantine",
+      "reason": "标题只公开“经济大题四步法”，简介并列“底层逻辑、金句话术、独家方法、真题演练”，但没有声明这四项就是四步，也未公开每一步的具体动作。候选把它改写成提炼逻辑、按设问组织金句、完成材料作答、检查答题链条，其中“按设问”“材料作答”“检查链条”均超出公开元数据，且第三步仍以未展开的“四步法”自指。经济大题主题映射和 high 指标成立，但具体 explicit_steps 不成立。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV16N4y1d7G9",
+      "decision": "quarantine",
+      "reason": "标题和简介能证明财政/货币政策传导题、链条法、两句口诀与传导链这一方法家族，但没有公开“先区分政策工具—口诀定起点—连接影响—逐段检查因果和对象”的顺序。候选中的定起点、相邻因果检查和作用对象检查属于编辑推演；应缩减为公开框架后再审。主题和 high 指标成立。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1fC4y1e7KK",
+      "decision": "quarantine",
+      "reason": "标题和简介明确“主体识别扫雷法”、49组易错辨析、排错与锁定答案，但没有公开候选所写的圈定材料主体、标出选项主语与职责、核对主体权限、排除职责错配的五步流程。特别是“职责/权限”只是可能的内容解释，不能由公开文字直接验证。必修三主题和 high 指标成立，但 explicit_steps 需隔离。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV12C4y1S7cS",
+      "decision": "retain",
+      "reason": "标题与简介共同明确高中政治必修四哲学大题、“一招”锁定原理范围以及“8模板”组织答案。候选仅把公开关系整理为读设问、锁范围、匹配模板、检查范围一致性的高层框架，没有杜撰八个模板的名称或内部内容；以 explicit_framework 而非 explicit_steps 保存是可接受的。主题映射准确，播放340832、收藏18396满足 high 硬门槛，高中高考是主要受众。",
+      "evidence_surface": "both",
+      "recommended_band": "high"
+    },
+    {
+      "native_content_id": "BV1Dw4m1e7he",
+      "decision": "quarantine",
+      "reason": "标题能证明高中政治哲学大题的“拆分组合技”和“原理结合材料”，简介只补充“不抄材料也拿分”。候选进一步写成拆设问、提材料、逐项配对、组合答案单元、检查无材料支撑原理的五步流程，公开元数据没有给出这些步骤或顺序；方法家族与主题正确，但当前具体框架属于编辑推演。指标只应为 medium，隔离后 band 置空。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    },
+    {
+      "native_content_id": "BV1fe411Z7HW",
+      "decision": "quarantine",
+      "reason": "标题公开“两张图”及主要矛盾、矛盾主要方面，简介列出同一性、斗争性、普遍性、特殊性等六个概念；但没有说明第一张图对应主要矛盾、第二张图对应主要方面，也没有公开候选所写的识别—两图定位—属性核对—排除混淆项顺序。唯物辩证法主题和 high 指标成立，但当前五步框架无法由公开元数据直接复核。",
+      "evidence_surface": "both",
+      "recommended_band": null
+    }
+  ],
+  "summary": {
+    "candidates": 6,
+    "retained": 1,
+    "quarantined": 5,
+    "by_band": {
+      "high": 1
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "runVersion": "codex-three-agent-analysis-run-v1",
+  "runId": "codex-g3-math-sequences-20260726",
+  "createdAt": "2026-07-26T19:57:03.2589525+08:00",
+  "executionMode": {
+    "orchestrator": "codex_desktop_subagents",
+    "agentCount": 3,
+    "externalLlmApiUsed": false,
+    "formalProviderPipelineExecuted": false,
+    "persistence": "not_applied",
+    "compatibilityBoundary": "audited_manual_canary_not_a_methodology_analysis_d1_import"
+  },
+  "scope": {
+    "track": "gaokao",
+    "gradeStage": "g3",
+    "subject": "math",
+    "knowledgeNode": {
+      "id": "g3-math-sequences",
+      "title": "数列",
+      "analysisFocus": "数列求通项中的构造数列"
+    },
+    "coverageBoundary": "one_node_canary_not_all_g3_math"
+  },
+  "inputRef": "data/methodology/analysis-canary/g3-math-sequences-public-description-2026-07-26.json",
+  "sourceTrace": [
+    {
+      "suppliedName": "赵礼显",
+      "inventoryEventId": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+      "nativeContentId": "BV1JmYKznErg",
+      "inventoryRef": "data/methodology/teacher-videos/runs/2026-07-24/bilibili-inventory.jsonl:10338",
+      "matchRef": "data/knowledge-graph/generated/g3-math-chinese-methodology-matches.jsonl:308",
+      "evidenceRefs": [
+        "evidence-bv1jmykznerg-public-description-20260726"
+      ],
+      "recommendationStatus": "pending_review",
+      "rightsClass": "link_only"
+    },
+    {
+      "suppliedName": "一数",
+      "inventoryEventId": "methodology-teacher-video-inventory-0c34704dd7184b5bd955",
+      "nativeContentId": "BV1E4c4ePEJT",
+      "inventoryRef": "data/methodology/teacher-videos/runs/2026-07-24/bilibili-inventory.jsonl:1111",
+      "matchRef": "data/knowledge-graph/generated/g3-math-chinese-methodology-matches.jsonl:492",
+      "evidenceRefs": [
+        "evidence-bv1e4c4epejt-public-description-20260726"
+      ],
+      "recommendationStatus": "pending_review",
+      "rightsClass": "link_only"
+    }
+  ],
+  "independenceProtocol": [
+    "Extractor independently inspected the canary input and source traces.",
+    "Fusion locked a raw-evidence pre-assessment before receiving Extractor conclusions.",
+    "Reviewer locked a blind raw-evidence baseline before receiving either upstream conclusion.",
+    "Reviewer compared claims after both upstream stages and opened one bounded discussion round.",
+    "Fusion corrected contract metadata without expanding any method claim; Reviewer then resolved the discussion."
+  ],
+  "agents": {
+    "extractor": {
+      "role": "codex_extractor",
+      "status": "candidate_academic_review_required",
+      "stylePolicy": "method_structure_without_identity_or_voice_imitation",
+      "outputs": [
+        {
+          "suppliedName": "赵礼显",
+          "inventoryEventId": "methodology-teacher-video-inventory-b4b8e3390bb99db10fa2",
+          "evidenceSufficiency": "partial",
+          "confidenceBps": 6000,
+          "methodologyCandidates": [
+            {
+              "methodologyKey": "construct_sequence_example_to_analogous_transfer",
+              "methodologyName": "构造数列例题与同类题迁移练习",
+              "problemSignals": [
+                "学习数列求通项中的构造数列方法"
+              ],
+              "steps": [
+                "围绕数列求通项中的构造数列方法进行例题练习。",
+                "在例题练习后进行同类题迁移。"
+              ],
+              "applicability": [
+                "准高三学生",
+                "开始学习数列的新高二学生"
+              ],
+              "selectionRules": [],
+              "selfChecks": [],
+              "commonMistakes": [],
+              "evidenceRefs": [
+                "evidence-bv1jmykznerg-public-description-20260726"
+              ],
+              "evidenceSufficiency": "partial"
+            }
+          ],
+          "guardrail": "该候选只证明训练活动结构，不证明构造对象、代数变形、公式、条件、选择规则、自检或错误处理。"
+        },
+        {
+          "suppliedName": "一数",
+          "inventoryEventId": "methodology-teacher-video-inventory-0c34704dd7184b5bd955",
+          "evidenceSufficiency": "insufficient",
+          "confidenceBps": 2000,
+          "methodologyCandidates": [],
+          "gap": "公开简介没有可验证的方法步骤；标题和公开指标不能补足证据。"
+        }
+      ]
+    },
+    "fusion": {
+      "role": "codex_fusion",
+      "agentVersion": "methodology-fusion-agent-v1",
+      "schemaVersion": "methodology-fusion-result-v1",
+      "status": "candidate_academic_review_required",
+      "reviewDisposition": "human_review_required",
+      "evidenceCoverage": {
+        "sourceResultCount": 2,
+        "supportedSourceResultCount": 1,
+        "teacherCount": 2,
+        "teachersWithUsableEvidence": 1,
+        "totalClaimCount": 6,
+        "supportedClaimCount": 6,
+        "ratioBps": 10000,
+        "interpretation": "引用覆盖率只说明已抽取的六项主张均有白名单证据引用，不说明内容完整、跨教师共识、教学质量或批准状态。"
+      },
+      "decision": {
+        "allowFusion": false,
+        "singleTeacherCandidatePreserved": true,
+        "singleTeacherCandidateProductEligible": false,
+        "reason": "只有一位教师具有证据关联方法主张，未达到两位 evidence-bearing teachers 的门槛。"
+      },
+      "fusedMethod": {
+        "invariantCore": [],
+        "conditionalBranches": [],
+        "steps": [],
+        "selectionMatrix": [],
+        "selfChecks": [],
+        "commonErrors": [],
+        "counterexamples": [],
+        "teacherAttributions": []
+      },
+      "gaps": [
+        {
+          "code": "insufficient_evidence_bearing_teachers",
+          "required": 2,
+          "observed": 1
+        },
+        {
+          "code": "incomplete_public_description_provenance",
+          "missing": [
+            "independent_page_snapshot",
+            "observed_at",
+            "stable_summary_hash",
+            "privacy_class"
+          ]
+        }
+      ]
+    },
+    "reviewer": {
+      "role": "codex_reviewer",
+      "baselineLockedBeforeUpstream": true,
+      "substantiveAlignment": "aligned",
+      "discussionResolution": "resolved_after_discussion",
+      "resolvedDisagreementKeys": [
+        "fusion_gap_taxonomy.teacher_vs_evidence_bearing_teacher",
+        "fusion_evidence_coverage.denominator",
+        "evidence_provenance.completeness"
+      ],
+      "contractAcceptable": true,
+      "finalResolution": "human_review_required",
+      "methodologyFusion": "blocked",
+      "productEligible": false
+    }
+  },
+  "boundedDiscussion": {
+    "rounds": 1,
+    "status": "resolved_after_discussion",
+    "changes": [
+      "Replaced insufficient_teacher_coverage with insufficient_evidence_bearing_teachers.",
+      "Recomputed claim coverage as 6 supported claims out of 6 total claims and removed the incorrect insufficient_evidence_coverage gap.",
+      "Added incomplete_public_description_provenance without expanding the method candidate."
+    ],
+    "underlyingEvidenceGapStillOpen": true
+  },
+  "resolution": {
+    "status": "candidate_academic_review_required",
+    "reviewDisposition": "human_review_required",
+    "recommendationStatus": "pending_review",
+    "threeAgentCanary": "completed_and_contract_acceptable",
+    "crossTeacherFusion": "not_produced",
+    "d1Persistence": "not_applied",
+    "productApplication": "blocked_by_evidence_and_human_review_gates"
+  },
+  "remainingHumanGates": [
+    "核对公开简介原文及来源一致性",
+    "补齐独立页面快照、observed_at、稳定摘要哈希和 privacy_class",
+    "取得第二位教师的 method-ready 证据",
+    "学科教研审核",
+    "版权审核",
+    "隐私审核"
+  ]
+}

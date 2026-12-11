@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `exam_expected_artifacts_identity_without_institution_uq` ON `exam_expected_artifacts` (`program_id`,`partition_id`,`exam_year`,`subject`,`stage`,`artifact_type`) WHERE "exam_expected_artifacts"."institution_id" IS NULL;

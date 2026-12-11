@@ -1,0 +1,56 @@
+{
+  "observedAt": "2026-10-20T12:13:56.198Z",
+  "model": "glm-4-flash-250414",
+  "syntheticOnly": true,
+  "tutor": {
+    "status": "passed",
+    "elapsedMs": 3591,
+    "provider": "zhipu",
+    "model": "glm-4-flash-250414",
+    "verdict": "partial",
+    "inputTokens": 764,
+    "outputTokens": 167
+  },
+  "analysis": {
+    "status": "passed",
+    "elapsedMs": 6497,
+    "provider": "zhipu",
+    "model": "glm-4-flash-250414",
+    "inputTokens": 1859,
+    "outputTokens": 373,
+    "providerRequestCount": 1,
+    "logicalAttemptCount": 1,
+    "strengths": 1,
+    "findings": 1,
+    "nextSteps": 1,
+    "evidenceRefs": 2,
+    "fixtureIdsRestored": true,
+    "totals": {
+      "headline": "高三数学试卷分析",
+      "overallAssessment": "学生整体表现良好，但在解题的完整性和细节处理上仍有提升空间。",
+      "totalAwardedScore": 7,
+      "totalMaxScore": 10,
+      "limitations": []
+    }
+  },
+  "phase": "final",
+  "httpEvidence": "llm-fix-http-2026-10-20.json",
+  "uiEvidence": "llm-fix-ui-2026-10-20.png",
+  "uiRuns": [
+    {
+      "id": "f7e8a063-5976-447a-ae95-98afe9a538e7",
+      "provider": "zhipu",
+      "model": "glm-4-flash-250414",
+      "status": "succeeded",
+      "error_code": null,
+      "latency_ms": 3639
+    }
+  ],
+  "unitTests": {
+    "total": 276,
+    "passed": 276,
+    "failed": 0,
+    "skipped": 0
+  },
+  "scope": "Text tutor and confirmed synthetic paper analysis. OCR and original user paper not revalidated."
+}

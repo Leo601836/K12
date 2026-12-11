@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `study_plans_analysis_version_uq` ON `study_plans` (`analysis_id`,`version`);

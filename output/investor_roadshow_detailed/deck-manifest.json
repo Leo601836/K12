@@ -1,0 +1,73 @@
+{
+  "title": "智胜高中 AI｜融资路演",
+  "slides": 60,
+  "minutes": 60,
+  "noDiscussionSegment": true,
+  "images": [
+    {
+      "key": "cover",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/platform-hero.png"
+    },
+    {
+      "key": "productContext",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-context.png"
+    },
+    {
+      "key": "studentHero",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/student-hero.png"
+    },
+    {
+      "key": "productStepUpload",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-step-upload.png"
+    },
+    {
+      "key": "studentCards",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/student-home-cards.png"
+    },
+    {
+      "key": "productFlow",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-learning-flow.png"
+    },
+    {
+      "key": "knowledgeGraph",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/student-knowledge-graph.png"
+    },
+    {
+      "key": "paper",
+      "source": "D:/PhD/AI教育/output/acceptance-samples/gaokao_math_answered_sample_page1.png"
+    },
+    {
+      "key": "learningArchive",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-learning-archive.png"
+    },
+    {
+      "key": "aiPanel",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-ai-panel.png"
+    },
+    {
+      "key": "quotaBoundary",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/product-quota-boundary.png"
+    },
+    {
+      "key": "platformTracks",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/platform-tracks.png"
+    },
+    {
+      "key": "platformHero",
+      "source": "D:/PhD/AI教育/tmp/teacher_ai_talk_20260824/platform-hero.png"
+    },
+    {
+      "key": "platformValues",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/platform-values.png"
+    },
+    {
+      "key": "needComposer",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/platform-need-composer.png"
+    },
+    {
+      "key": "platformProducts",
+      "source": "D:/PhD/AI教育/tmp/investor_roadshow_20260824/assets/platform-products.png"
+    }
+  ],
+  "pptx": "D:/PhD/AI教育/output/investor_roadshow_detailed/智胜高中AI_融资路演_60分钟详细版_60页.pptx"
+}

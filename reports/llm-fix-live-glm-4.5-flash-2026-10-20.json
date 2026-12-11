@@ -1,0 +1,39 @@
+{
+  "observedAt": "2026-10-20T12:10:16.011Z",
+  "model": "glm-4.5-flash",
+  "syntheticOnly": true,
+  "tutor": {
+    "status": "passed",
+    "elapsedMs": 3491,
+    "provider": "zhipu",
+    "model": "glm-4.5-flash",
+    "verdict": "understood",
+    "inputTokens": 694,
+    "outputTokens": 95
+  },
+  "analysis": {
+    "status": "passed",
+    "elapsedMs": 12834,
+    "provider": "zhipu",
+    "model": "glm-4.5-flash",
+    "inputTokens": 1787,
+    "outputTokens": 420,
+    "providerRequestCount": 1,
+    "logicalAttemptCount": 1,
+    "strengths": 1,
+    "findings": 1,
+    "nextSteps": 1,
+    "evidenceRefs": 2,
+    "fixtureIdsRestored": true,
+    "totals": {
+      "headline": "数学试卷诊断分析",
+      "overallAssessment": "学生在基础数学概念掌握上表现良好，但在解题完整性和全面性方面存在不足。",
+      "totalAwardedScore": 7,
+      "totalMaxScore": 10,
+      "limitations": [
+        "仅分析了2道题目，样本量有限",
+        "缺乏更多题目信息以全面评估学生能力"
+      ]
+    }
+  }
+}

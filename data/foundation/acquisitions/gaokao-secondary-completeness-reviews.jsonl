@@ -1,0 +1,1 @@
+{"id":"gaokao-secondary-2024-national_a-chinese","status":"incomplete","reviewed_at":"2026-07-19T16:05:00+08:00","method":"visual_first_and_last_page_review","evidence":"试卷首末页连续；答案序列最后正文图片明确显示‘第11页/共12页’，来源未提供第12页。","reason":"content_completeness_visual_check_failed: 来源答案序列最后一张明确标注‘第11页/共12页’，公开条目缺少第12页；该ZIP仅保留为partial evidence，不计入downloaded实体。"}

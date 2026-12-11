@@ -1,0 +1,36 @@
+{
+  "version": "methodology-teacher-account-follower-match-v1",
+  "generated_at": "2026-07-24T04:11:55.000Z",
+  "user_supplied_names": 22,
+  "unique_selected_accounts": 21,
+  "subject_directives": 24,
+  "candidate_accounts_compared": 66,
+  "exact_public_follower_snapshots": 22,
+  "scope_changes": 0,
+  "new_ten_year_account_enumerations_required": 0,
+  "identity_events_existing": 0,
+  "identity_events_to_append": 24,
+  "incompatible_higher_follower_candidates": [
+    {
+      "user_supplied_name": "清越",
+      "selected_uid": "1407319999",
+      "selected_followers": 1886783,
+      "excluded_uid": "334990508",
+      "excluded_followers": 3161102,
+      "reason": "粉丝更多但公开视频明确九上、九下、中考，主要为初中学段，与本任务高中范围冲突"
+    }
+  ],
+  "selection_policy": "highest_public_follower_count_among_subject_compatible_candidates",
+  "quality_and_approval_boundary": {
+    "follower_count_is_quality_grade": false,
+    "acquisition_priority": "highest",
+    "grading_mode": "none",
+    "recommendation_status": "pending_review"
+  },
+  "source_files": [
+    "C:\\tmp\\ai-edu-follower-humanities.jsonl",
+    "C:\\tmp\\ai-edu-follower-math-physics.jsonl",
+    "C:\\tmp\\ai-edu-follower-sciences-geo.jsonl"
+  ],
+  "exhaustive_claim": false
+}

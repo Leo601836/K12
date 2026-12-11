@@ -1,0 +1,25 @@
+{
+  "observedAt": "2026-10-20T12:20:52.788Z",
+  "syntheticOnly": true,
+  "fixtureSetup": "two confirmed synthetic items in an isolated test session; no OCR or user paper",
+  "status": 201,
+  "elapsedMs": 8153,
+  "paperId": "41d5857a-0302-466c-898a-b4eb9f819ef7",
+  "analysisId": "093a07ff-4cd9-4d57-8553-f5e700a566f1",
+  "resultStatus": "succeeded",
+  "provenance": {
+    "aiGenerated": true,
+    "provider": "zhipu",
+    "model": "glm-4-flash-250414",
+    "promptVersion": "paper-analysis-v1",
+    "contentVersion": "paper-analysis-v1:grading-context-content-v2:CN:2026:dcbfc33c10570b591944bb6d4f29a0f961ec05e9b6973d340a53a5b8fe10174a",
+    "runId": "de74bfb6-8726-4610-8b04-c99b0b9aa371",
+    "logicalAttemptCount": 1,
+    "providerRequestCount": 1
+  },
+  "evidenceRefs": 2,
+  "fixtureIdsRestored": true,
+  "totalAwardedScore": 7,
+  "totalMaxScore": 10,
+  "errorCode": null
+}

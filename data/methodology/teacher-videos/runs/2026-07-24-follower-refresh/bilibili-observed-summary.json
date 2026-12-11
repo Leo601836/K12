@@ -1,0 +1,78 @@
+{
+  "version": "methodology-teacher-video-inventory-v1",
+  "generated_at": "2026-07-24T04:32:04.210853Z",
+  "window_start": "2016-07-24T00:00:00+08:00",
+  "window_end": "2026-07-24T23:59:59.999+08:00",
+  "collection_scope": "all_publicly_enumerable_high_school_teaching_videos",
+  "grading_mode": "none",
+  "acquisition_priority": "highest",
+  "freshness_policy": "newer_publication_year_and_date_higher_within_same_topic",
+  "teacher_names": 2,
+  "unique_public_accounts": 1,
+  "inventory_events": 50,
+  "unique_native_content_ids": 50,
+  "duplicate_native_content_groups": 0,
+  "cross_account_association_events": 0,
+  "unique_inventory_rows": 50,
+  "duplicate_within_account_rows_merged": 0,
+  "duplicate_alias_rows_merged": 0,
+  "classification_counts": {
+    "high_school_teaching": 48,
+    "pending_classification": 2
+  },
+  "exclusion_ledger_rows": 0,
+  "exclusion_counts": {},
+  "topic_mapped_rows": 28,
+  "recency_ranked_rows": 28,
+  "pagination_complete_accounts": 0,
+  "pagination_incomplete_accounts": 1,
+  "teachers": [
+    {
+      "collection_run_id": "methodology-teacher-video-run-078c76474b77c5730e0e",
+      "teacher_scope_id": "methodology-teacher-video-scope-bilibili-1526560679-20160724-20260724",
+      "supplied_name": "一化",
+      "supplied_names": [
+        "一化",
+        "杰哥"
+      ],
+      "subjects": [
+        "chemistry"
+      ],
+      "platform": "bilibili",
+      "external_creator_id": "1526560679",
+      "resolved_display_name": "一化儿",
+      "reported_public_upload_total": 559,
+      "pages_examined": 1,
+      "uploads_examined": 50,
+      "within_window_uploads_examined": 50,
+      "outside_window_uploads": 0,
+      "date_unknown_uploads": 0,
+      "missing_native_id_uploads": 0,
+      "window_inventory_rows": 50,
+      "exclusion_ledger_rows": 0,
+      "classification_counts": {
+        "high_school_teaching": 48,
+        "pending_classification": 2
+      },
+      "exclusion_counts": {},
+      "newest_seen_at": "2026-07-24T04:15:00Z",
+      "oldest_seen_at": "2026-03-13T13:40:52Z",
+      "ten_year_boundary_reached": false,
+      "pagination_complete": false,
+      "gap_reason": "page_2_failed:NetworkException:网络错误，状态码：412 - <!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"ble",
+      "started_at": "2026-07-24T04:32:00.796925Z",
+      "completed_at": "2026-07-24T04:32:04.210853Z"
+    }
+  ],
+  "surface_count_audit": {
+    "account_reported_upload_total": 559,
+    "uploads_examined": 50,
+    "account_reported_vs_examined_gap": 509,
+    "within_window_uploads_examined": 50,
+    "exclusion_ledger_rows": 0,
+    "exclusion_audit_status": "row_level_ledger_written",
+    "exclusion_ledger_path": "D:\\PhD\\AI教育\\data\\methodology\\teacher-videos\\runs\\2026-07-24-follower-refresh\\bilibili-observed-exclusions.jsonl"
+  },
+  "exhaustive_claim": false,
+  "exhaustive_boundary": "Only public uploads enumerable from each resolved Bilibili account are covered. Private, deleted, region-restricted, hidden, unindexed, and other-platform videos are not claimed as collected."
+}

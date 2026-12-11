@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#3f46d7">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>智胜高中 AI · 教育服务平台</title>
+  <meta name="description" content="把中国高中教育供给组织为可匹配、可履约、可验收的学习服务。">
+  <link rel="stylesheet" href="/platform/platform.css">
+</head>
+<body data-current-view="home">
+  <a class="skip-link" href="#mainContent">跳到主要内容</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="/platform/" aria-label="返回平台首页">
+        <span class="brand__mark" aria-hidden="true">智</span>
+        <span><strong>智胜高中 AI</strong><small>教育服务平台</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="平台主导航">
+        <button class="nav-button is-active" type="button" data-view="home" aria-current="page">首页</button>
+        <button class="nav-button" type="button" data-view="discover">找服务</button>
+        <button class="nav-button" type="button" data-view="products">平台自营</button>
+        <button class="nav-button" type="button" data-view="mine">我的学习</button>
+      </nav>
+
+      <button class="header-cta" type="button" data-focus-need>
+        <span>发布学习需求</span><span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="context-ribbon" aria-labelledby="contextTitle">
+    <div class="context-ribbon__inner">
+      <div class="context-summary">
+        <small id="contextTitle">当前学习场景</small>
+        <strong id="contextReadable">高三 · 普通高考 · 数学 · 河南</strong>
+      </div>
+      <div class="grade-switch" aria-label="选择年级">
+        <button type="button" data-context-choice="grade" data-value="g1">高一</button>
+        <button type="button" data-context-choice="grade" data-value="g2">高二</button>
+        <button type="button" data-context-choice="grade" data-value="g3">高三</button>
+      </div>
+      <div class="context-controls">
+        <label><span>学科</span><select id="contextSubject" data-context-key="subject"></select></label>
+        <label><span>地区 / 卷型</span><select id="contextRegion" data-context-key="region"></select></label>
+        <label class="sr-only"><span>年级</span><select id="contextGrade" data-context-key="grade"></select></label>
+        <label class="sr-only"><span>赛道</span><select id="contextTrack" data-context-key="track"></select></label>
+      </div>
+    </div>
+  </section>
+
+  <div class="notice" id="platformDisclosure" role="note">
+    <strong>当前开放范围：</strong>
+    <span>平台先用自营产品验证教育服务闭环；外部老师、机构和博主尚未入驻。</span>
+  </div>
+
+  <main id="mainContent" class="page" tabindex="-1">
+    <section class="view is-active" id="view-home" data-view-panel="home" aria-labelledby="homeTitle">
+      <section class="promo-hero">
+        <div class="promo-hero__copy">
+          <span class="eyebrow">面向中国高中学习的结果型教育平台</span>
+          <h1 id="homeTitle">把分散的教育资源，<br>组织成一条真正能走完的学习路径</h1>
+          <p>平台把课程、资料、视频、教师与机构组织成可匹配、可履约、可验收的教育服务。先从平台自营三赛道建立标准，再逐步开放真实教育供给。</p>
+          <div class="promo-actions">
+            <button class="button button--light" type="button" data-go-view="discover">开始找服务 <span aria-hidden="true">→</span></button>
+            <button class="button button--ghost-light" type="button" data-go-view="products">查看自营三赛道</button>
+          </div>
+          <div class="service-loop" aria-label="教育服务闭环">
+            <span>提出需求</span><i>→</i><span>诊断匹配</span><i>→</i><span>开始服务</span><i>→</i><span>结果验收</span>
+          </div>
+          <div class="hero-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroMatch">正在读取当前可用服务…</span>
+          </div>
+        </div>
+        <aside class="promo-hero__panel" aria-label="平台能力概览">
+          <div class="promo-panel__head"><span>智胜高中 AI</span><strong>教育服务标准</strong></div>
+          <div class="promo-signal"><span>01</span><div><strong>三赛道分开设计</strong><small>普通高考、强基计划、学科竞赛不共用一套模板</small></div></div>
+          <div class="promo-signal"><span>02</span><div><strong>地区与卷型适配</strong><small>考纲、题型与评分证据按地区管理</small></div></div>
+          <div class="promo-signal"><span>03</span><div><strong>真实学习证据</strong><small>试卷、计划、练习与再测形成可回读过程</small></div></div>
+          <div class="promo-signal"><span>04</span><div><strong>结果验收与纠偏</strong><small>不以完成课程代替掌握结果</small></div></div>
+        </aside>
+      </section>
+
+      <section class="content-section promo-values" aria-labelledby="promoValueTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">平台为什么存在</span><h2 id="promoValueTitle">不只是汇总内容，而是组织教育结果</h2></div>
+          <span class="count-label">平台自营标准先行</span>
+        </div>
+        <div class="promo-value-grid">
+          <article><span>01</span><h3>先判断是否适合</h3><p>年级、赛道、学科、地区和学习目标先做硬匹配，不把热门当作适合。</p></article>
+          <article><span>02</span><h3>看见学了什么</h3><p>重点知识节点、试卷证据、计划进度和再测结果共同构成学习档案。</p></article>
+          <article><span>03</span><h3>知道下一步做什么</h3><p>AI 不只回答问题，还参与讲解、试卷分析、计划建议和学习纠偏。</p></article>
+          <article><span>04</span><h3>以结果完成服务</h3><p>履约结束后继续验收，未达到约定结果就进入下一轮纠偏。</p></article>
+        </div>
+      </section>
+
+      <section class="content-section promo-tracks" aria-labelledby="promoTracksTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">三条不同学习路线</span><h2 id="promoTracksTitle">同一名学生，不同目标需要不同产品</h2></div>
+          <button class="text-button" type="button" data-go-view="products">查看自营产品 <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="promo-track-grid">
+          <article data-track-theme="gaokao"><small>普通高考</small><h3>从考试证据走向稳定得分</h3><p>高一从知识节点建立基础，高三从真实试卷定位失分，并根据地区卷型组织补弱与再测。</p><button type="button" data-track-channel="gaokao">查看普通高考服务</button></article>
+          <article data-track-theme="qiangji"><small>强基计划</small><h3>从校内能力走向选拔要求</h3><p>把高考基础、学科拓展、校测准备和能力证明组织为递进路径。</p><button type="button" data-track-channel="qiangji">查看强基服务</button></article>
+          <article data-track-theme="competition"><small>学科竞赛</small><h3>从概念理解走向方法迁移</h3><p>基础知识、通俗详解、针对作业、题型方法和综合训练依次推进。</p><button type="button" data-track-channel="competition">查看竞赛服务</button></article>
+        </div>
+      </section>
+
+      <section class="promo-cta" aria-labelledby="promoCtaTitle">
+        <div><span class="section-kicker">从一个真实问题开始</span><h2 id="promoCtaTitle">先找到适合你的服务，再决定学什么</h2><p>当前先开放平台自营真实切片；外部教师、机构和博主将在完成审核与治理能力后逐步进入。</p></div>
+        <button class="button button--primary" type="button" data-go-view="discover">进入找服务</button>
+      </section>
+    </section>
+
+    <section class="view" id="view-discover" data-view-panel="discover" aria-labelledby="discoverTitle" hidden>
+      <div class="page-heading market-heading">
+        <div><span class="section-kicker">教育服务中心</span><h1 id="discoverTitle">找适合当前学习目标的服务</h1><p>平台自营服务优先展示；再按需求、赛道、年级、学科和地区完成匹配。</p></div>
+        <span class="service-priority-badge">平台自营优先</span>
+      </div>
+
+      <section class="service-need-layout" aria-labelledby="needTitle">
+        <div class="service-need-intro">
+          <span class="section-kicker">不知道选哪一个？</span>
+          <h2>先说清楚要解决什么，再由平台匹配</h2>
+          <p>需求单会记录你的主动选择和目标。证据不足时，平台不会声称已经识别薄弱点。</p>
+          <ol><li>选择学习场景</li><li>描述目标或问题</li><li>获得条件匹配结果</li><li>激活服务并开始履约</li></ol>
+        </div>
+        <form class="need-composer need-composer--standalone" id="homeSearchForm" aria-labelledby="needTitle">
+          <div class="need-composer__head">
+            <div><small>创建真实需求单</small><h2 id="needTitle">我现在需要</h2></div>
+            <span id="heroContext">高三 · 普通高考 · 数学 · 河南</span>
+          </div>
+          <div class="need-types" id="needTypes" role="group" aria-label="选择学习需求类型">
+            <button class="is-active" type="button" data-need-type="paper_diagnosis"><span aria-hidden="true">卷</span>分析一张试卷</button>
+            <button type="button" data-need-type="knowledge_help"><span aria-hidden="true">知</span>讲懂一个知识点</button>
+            <button type="button" data-need-type="score_goal"><span aria-hidden="true">分</span>制定提分计划</button>
+            <button type="button" data-need-type="find_provider"><span aria-hidden="true">师</span>找老师或课程</button>
+            <button type="button" data-need-type="qiangji_preparation" data-track-only="qiangji" hidden><span aria-hidden="true">强</span>准备强基选拔</button>
+            <button type="button" data-need-type="competition_training" data-track-only="competition" hidden><span aria-hidden="true">竞</span>开始竞赛训练</button>
+          </div>
+          <label class="need-input" for="homeSearch">
+            <span>补充你的目标或问题（可选）</span>
+            <textarea id="homeSearch" maxlength="500" rows="3" placeholder="例如：最近三次函数题都在单调性讨论上丢分"></textarea>
+          </label>
+          <input id="needType" type="hidden" value="paper_diagnosis">
+          <button class="button button--primary button--wide" id="createNeedButton" type="submit">生成匹配结果</button>
+          <p class="form-note">试卷类需求会进入真实上传、人工确认和 LLM 分析流程；不会返回模拟诊断。</p>
+          <div class="need-result" id="needResult" hidden aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section class="content-section official-recommendations" aria-labelledby="recommendationTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">优先推荐 · 平台官方</span><h2 id="recommendationTitle">当前场景的自营服务</h2></div>
+          <button class="text-button" type="button" data-go-view="products">查看全部自营分类 <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="resource-grid resource-grid--featured" id="recommendationGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="service-market" aria-labelledby="serviceMarketTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">全部教育服务</span><h2 id="serviceMarketTitle">搜索与筛选</h2></div>
+          <span class="count-label">外部供给未入驻前保持真实空状态</span>
+        </div>
+
+        <form class="discover-search" id="discoverSearchForm" role="search">
+          <label class="sr-only" for="discoverSearch">搜索教育服务</label>
+          <input id="discoverSearch" name="q" type="search" maxlength="80" autocomplete="off" placeholder="搜索服务目标、知识点、训练或试卷分析">
+          <button class="button button--primary" type="submit">搜索服务</button>
+        </form>
+
+        <div class="track-filter" aria-label="选择赛道">
+          <button type="button" data-filter-track="all">全部</button>
+          <button type="button" data-filter-track="gaokao">普通高考</button>
+          <button type="button" data-filter-track="qiangji">强基计划</button>
+          <button type="button" data-filter-track="competition">学科竞赛</button>
+        </div>
+
+        <section class="filter-panel" aria-labelledby="filterTitle">
+          <div class="filter-panel__head"><h2 id="filterTitle">场景条件</h2><button class="text-button" id="resetFilters" type="button">清空</button></div>
+          <div class="filter-list filter-list--primary">
+            <label><span>年级</span><select id="filterGrade" data-filter-key="grade"></select></label>
+            <label><span>学科</span><select id="filterSubject" data-filter-key="subject"></select></label>
+            <label><span>地区 / 卷型</span><select id="filterRegion" data-filter-key="region"></select></label>
+          </div>
+          <details class="more-filters">
+            <summary>更多筛选</summary>
+            <div class="filter-list">
+              <label><span>赛道</span><select id="filterTrack" data-filter-key="track"></select></label>
+              <label><span>服务者来源</span><select id="filterSource" data-filter-key="source"></select></label>
+              <label><span>服务形式</span><select id="filterType" data-filter-key="type"></select></label>
+              <label><span>开放状态</span><select id="filterAvailability" data-filter-key="availability"></select></label>
+              <label><span>排序</span><select id="filterSort" data-filter-key="sort"></select></label>
+            </div>
+          </details>
+        </section>
+
+        <section class="results" aria-labelledby="resultsTitle">
+          <div class="results__head">
+            <div><h2 id="resultsTitle">匹配结果</h2><p id="resultsSummary" aria-live="polite">正在读取…</p></div>
+            <div class="active-filters" id="activeFilters" aria-label="当前筛选条件"></div>
+          </div>
+          <div class="resource-list" id="discoverResults" aria-live="polite"></div>
+        </section>
+      </section>
+
+      <section class="content-section provider-section" aria-labelledby="sourceTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">后续教育供给</span><h2 id="sourceTitle">服务者与平台治理</h2></div>
+          <span class="count-label">先统一服务标准，再开放外部入驻</span>
+        </div>
+        <div class="source-grid" id="sourceGrid"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-products" data-view-panel="products" aria-labelledby="productsTitle" hidden>
+      <div class="page-heading page-heading--inline">
+        <div><span class="section-kicker">平台官方产品中心</span><h1 id="productsTitle">平台自营三年级 × 三赛道</h1><p>高一、高二、高三分别组织普通高考、强基计划和学科竞赛产品，不用同一模板替代不同学习目标。</p></div>
+        <button class="button button--primary" type="button" data-go-view="discover">按需求找服务</button>
+      </div>
+
+      <section class="official-services" aria-labelledby="selfOwnedTitle">
+        <div class="section-heading">
+          <div><span class="section-kicker">按年级与赛道分类</span><h2 id="selfOwnedTitle">选择当前学习阶段</h2></div>
+          <span class="count-label" id="selfOwnedCount">读取中</span>
+        </div>
+        <p class="section-intro">先选择年级，再分别查看普通高考、强基计划、学科竞赛。当前只有真实开放切片可以创建服务单，其余明确标记为产品预览。</p>
+        <div class="self-owned-grade-tabs" role="group" aria-label="按年级查看平台自营服务">
+          <button type="button" data-self-owned-grade="g1">高一</button>
+          <button type="button" data-self-owned-grade="g2">高二</button>
+          <button class="is-active" type="button" data-self-owned-grade="g3">高三</button>
+        </div>
+        <div class="self-owned-groups" id="selfOwnedGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="track-showcase" id="trackShowcase" data-track-theme="gaokao" aria-labelledby="trackTitle">
+        <div class="channel-switch" aria-label="三赛道学习频道">
+          <button class="is-active" type="button" data-track-channel="gaokao"><span>01</span>普通高考</button>
+          <button type="button" data-track-channel="qiangji"><span>02</span>强基计划</button>
+          <button type="button" data-track-channel="competition"><span>03</span>学科竞赛</button>
+        </div>
+        <div class="track-showcase__main">
+          <div class="track-intro">
+            <span class="section-kicker" id="trackEyebrow">普通高考频道</span>
+            <h2 id="trackTitle">以考试证据为起点，把失分变成下一步任务</h2>
+            <p id="trackLead">高一从知识节点进入，高三从真实试卷进入；地区考纲、题型和评分证据分别管理。</p>
+            <div class="track-evidence" id="trackEvidence"></div>
+          </div>
+          <div class="track-route">
+            <div class="track-route__head"><small id="trackStageLabel">高三路径</small><span>结果导向流程</span></div>
+            <ol id="trackSteps"></ol>
+          </div>
+        </div>
+        <div class="channel-resource" id="channelResources" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-mine" data-view-panel="mine" aria-labelledby="mineTitle" hidden>
+      <div class="page-heading page-heading--inline">
+        <div><span class="section-kicker">服务履约中心</span><h1 id="mineTitle">我的学习</h1><p>需求单、已激活服务、学习计划、进度和收藏在一个地方管理。</p></div>
+        <button class="button button--primary" type="button" data-focus-need>创建新需求</button>
+      </div>
+
+      <div class="mine-layout">
+        <section class="workspace-card workspace-card--wide" aria-labelledby="ordersTitle">
+          <div class="workspace-card__head"><div><span class="section-kicker">正在履约</span><h2 id="ordersTitle">学习服务单</h2></div><span class="count-label" id="serviceOrderCount">0 项</span></div>
+          <div class="service-order-list" id="serviceOrders" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-card workspace-card--wide" aria-labelledby="needsTitle">
+          <div class="workspace-card__head"><div><span class="section-kicker">需求记录</span><h2 id="needsTitle">我的学习需求</h2></div><span class="count-label" id="needListCount">0 项</span></div>
+          <div class="need-list" id="needList" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-card workspace-card--wide" aria-labelledby="learningListTitle">
+          <div class="workspace-card__head"><div><span class="section-kicker">执行顺序</span><h2 id="learningListTitle">学习方案</h2></div><span class="count-label" id="learningListCount">0 项</span></div>
+          <div class="ordered-list" id="learningList" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-card" aria-labelledby="progressTitle">
+          <div class="workspace-card__head"><div><span class="section-kicker">真实记录</span><h2 id="progressTitle">最近学习</h2></div></div>
+          <div class="compact-list" id="progressList" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-card" aria-labelledby="bookmarksTitle">
+          <div class="workspace-card__head"><div><span class="section-kicker">待比较</span><h2 id="bookmarksTitle">收藏服务</h2></div></div>
+          <div class="compact-list" id="bookmarkList" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>智胜高中 AI · 教育服务平台测试入口</span>
+    <span>当前只开放平台自营真实切片；不虚构机构、教师、评价、销量或学习结果。</span>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="移动端主导航">
+    <button class="is-active" type="button" data-view="home"><span aria-hidden="true">⌂</span>首页</button>
+    <button type="button" data-view="discover"><span aria-hidden="true">⌕</span>找服务</button>
+    <button type="button" data-view="products"><span aria-hidden="true">自</span>自营</button>
+    <button type="button" data-view="mine"><span aria-hidden="true">◎</span>我的</button>
+  </nav>
+
+  <div class="modal-layer" id="resourceModal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalSummary" tabindex="-1">
+      <div class="modal__head">
+        <div><span class="section-kicker" id="modalKicker">服务详情</span><h2 id="modalTitle">正在读取</h2></div>
+        <button class="icon-button" type="button" data-close-modal aria-label="关闭服务详情">×</button>
+      </div>
+      <div class="modal__body" id="modalBody"><div class="loading-block">正在读取服务详情…</div></div>
+      <div class="modal__actions" id="modalActions"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/platform/platform.js" defer></script>
+</body>
+</html>

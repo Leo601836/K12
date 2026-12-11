@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "gaokao-2026-math-paper-official-evidence-v1",
+  "observedAt": "2026-08-28",
+  "scope": {
+    "examYear": 2026,
+    "subject": "math",
+    "coverage": "national_context_and_cross_subject_inference_boundaries",
+    "sourcePolicy": "Only Ministry of Education, provincial education/exam authorities and government portals are eligible as primary evidence. Search summaries and commercial mappings are discovery leads only."
+  },
+  "governance": {
+    "reviewStatus": "pending_review",
+    "productEligible": false,
+    "formalAssignmentAuthority": false,
+    "promotionRule": "A source may prove only the claim stated in its own text. National context, another subject's paper family, a question's geographic setting and historical continuity must not be converted into a province-level 2026 mathematics paper assignment."
+  },
+  "researchPass": {
+    "startedFromExactRegionCodes": [
+      "CN-11",
+      "CN-12",
+      "CN-33"
+    ],
+    "newExactRegionCodes": [],
+    "result": "no_new_exact_region_from_official_primary_public_pages",
+    "excludedLeadTypes": [
+      "commercial province-to-paper tables",
+      "search-result snippets not verified against an official page body",
+      "2025 or earlier paper-family continuity",
+      "official Chinese-language paper-family statements used to infer mathematics",
+      "a mathematics question using a province's landmark as its setting"
+    ]
+  },
+  "nationalOfficialSources": [
+    {
+      "id": "moe-2026-math-national-i-ii",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "数学",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260608_1439853.html",
+      "sourceTitle": "今年高考命题有何特点",
+      "publisher": "中华人民共和国教育部政府门户网站（采访教育部教育考试院）",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "高考数学全国一卷第7题；全国二卷第15题。",
+      "supportsClaims": [
+        "2026高考数学存在全国一卷",
+        "2026高考数学存在全国二卷"
+      ],
+      "doesNotSupportClaims": [
+        "全国一卷或全国二卷分别适用于哪些省级地区",
+        "任一省级地区的2026数学精确卷型"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_national_context_pending_review"
+    },
+    {
+      "id": "moe-2026-national-paper-analysis",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "数学及全国卷总体",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260610_1440059.html",
+      "sourceTitle": "铸魂育人 引领方向 科学选拔",
+      "publisher": "中华人民共和国教育部政府门户网站（采访教育部教育考试院专家）",
+      "publishedAt": "2026-06-10",
+      "evidenceExcerpt": "数学全国Ⅰ卷第14题、第19题；数学全国Ⅱ卷第18题。",
+      "supportsClaims": [
+        "教育部教育考试院专家分别评析2026数学全国I卷和II卷",
+        "2026文科综合、理科综合仅供西藏、新疆使用"
+      ],
+      "doesNotSupportClaims": [
+        "西藏、新疆或其他地区的数学卷编号",
+        "全国I卷和II卷的省级分配表"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_national_context_pending_review"
+    },
+    {
+      "id": "moe-2026-reform-mode-boundary",
+      "regionCode": "CN",
+      "regionName": "全国",
+      "subjectScope": "考试模式",
+      "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260608_1439867.html",
+      "sourceTitle": "二〇二六年高考命题保持试题总体难度稳定",
+      "publisher": "中华人民共和国教育部政府门户网站（来源：中国教育报）",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "29个省份已经实行新高考，西藏和新疆最后一年采用“3+1”模式。",
+      "supportsClaims": [
+        "2026年29个省份实行新高考",
+        "西藏和新疆在2026年仍使用文科综合或理科综合模式"
+      ],
+      "doesNotSupportClaims": [
+        "任一省级地区的2026数学全国I卷或II卷归属"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "candidate_mode_context_pending_review"
+    }
+  ],
+  "officialCrossSubjectClues": [
+    {
+      "id": "hunan-2026-chinese-national-i",
+      "regionCode": "CN-43",
+      "regionName": "湖南",
+      "subjectScope": "语文作文",
+      "sourceUrl": "https://www.hunan.gov.cn/hnszf/hnyw/sxsp/202606/t20260608_33995238.html",
+      "sourceTitle": "考题在变，关怀不变",
+      "publisher": "湖南省人民政府门户网站",
+      "publishedAt": "2026-06-08",
+      "evidenceExcerpt": "今年，湖南考生考的是全国I卷。",
+      "supportsClaims": [
+        "湖南2026语文作文来自全国I卷"
+      ],
+      "doesNotSupportClaims": [
+        "湖南2026数学使用全国I卷",
+        "湖南2026数学精确卷型"
+      ],
+      "mathAssignmentExactForRegion": false,
+      "status": "cross_subject_only_pending_review"
+    }
+  ]
+}

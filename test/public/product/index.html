@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; form-action 'self'; base-uri 'none'; img-src 'self' data: blob:; media-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'">
+  <title>智胜高中AI · 三赛道智能学习系统</title>
+  <link rel="stylesheet" href="/product/product-learning.css">
+  <style>
+    :root{
+      --primary:#4f46e5;--primary-light:#6366f1;--primary-dark:#3730a3;
+      --track:#4f46e5;--violet:#7c3aed;--amber:#d97706;--green:#059669;
+      --red:#dc2626;--blue:#2563eb;--bg:#f6f7fb;--card:#fff;
+      --ink:#1e293b;--ink-2:#475569;--ink-3:#64748b;--line:#e2e8f0;
+      --radius:16px;--shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.07);
+      --grad:linear-gradient(135deg,var(--track) 0%,color-mix(in srgb,var(--track) 72%,#8b5cf6) 100%);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:auto;min-width:320px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.6}
+    button,input,select,textarea{font:inherit;color:inherit}
+    button{border:0;cursor:pointer}
+    button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid color-mix(in srgb,var(--track) 35%,transparent);outline-offset:3px}
+    button:disabled,textarea:disabled{cursor:not-allowed;opacity:.55}
+    h1,h2,h3,p{margin-top:0}
+    .skip-link{position:fixed;left:12px;top:10px;z-index:300;background:#111827;color:#fff;padding:9px 13px;border-radius:8px;transform:translateY(-160%)}
+    .skip-link:focus{transform:translateY(0)}
+    .topbar{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line)}
+    .topbar-inner{max-width:1280px;height:64px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:24px}
+    .logo{display:flex;align-items:center;gap:10px;min-width:max-content;text-decoration:none;color:inherit}
+    .logo-mark{width:36px;height:36px;border-radius:11px;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:900}
+    .logo strong{font-size:18px;display:block;line-height:1.15}
+    .logo small{font-size:10px;color:var(--ink-3);display:block;line-height:1.3}
+    .nav{display:flex;align-items:center;gap:3px;flex:1;overflow-x:auto;scrollbar-width:none}
+    .nav::-webkit-scrollbar{display:none}
+    .nav button{background:transparent;color:var(--ink-2);padding:8px 11px;border-radius:10px;white-space:nowrap;font-size:13px;font-weight:600}
+    .nav button:hover{background:#eef2ff;color:var(--track)}
+    .nav button.active{background:color-mix(in srgb,var(--track) 10%,white);color:var(--track)}
+    .step-num{display:inline-grid;place-items:center;width:18px;height:18px;margin-right:5px;border-radius:50%;background:#e2e8f0;color:var(--ink-3);font-size:10px}
+    .nav button.active .step-num{background:var(--track);color:#fff}
+    .platform-return{min-width:max-content;padding:7px 11px;border:1px solid var(--line);border-radius:10px;color:var(--track);font-size:12px;font-weight:800;text-decoration:none;background:#fff}
+    .platform-return:hover{background:#eef2ff}
+    .user-chip{display:flex;align-items:center;gap:9px;min-width:max-content;padding:5px 11px 5px 6px;border:1px solid var(--line);border-radius:999px;background:#fff}
+    .avatar{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-weight:800;font-size:12px}
+    .user-chip strong,.user-chip small{display:block;line-height:1.25}.user-chip strong{font-size:12px}.user-chip small{font-size:10px;color:var(--track)}
+    .context-shell{background:#fff;border-bottom:1px solid var(--line)}
+    .context-inner{max-width:1280px;margin:0 auto;padding:13px 24px;display:grid;grid-template-columns:auto auto 1fr;gap:12px 18px;align-items:center}
+    .control-group{display:flex;align-items:center;gap:7px;min-width:0}
+    .control-label{font-size:10px;font-weight:800;color:var(--ink-3);letter-spacing:.08em;white-space:nowrap}
+    .segmented{display:flex;gap:3px;padding:3px;border-radius:11px;background:#f1f5f9}
+    .segmented button{min-height:32px;padding:0 12px;border-radius:8px;background:transparent;color:var(--ink-2);font-size:12px;font-weight:700;white-space:nowrap}
+    .segmented button.active{background:#fff;color:var(--track);box-shadow:0 2px 8px rgba(15,23,42,.08)}
+    .select-grid{display:grid;grid-template-columns:repeat(5,minmax(120px,1fr));gap:8px;grid-column:1/-1}
+    .select-field{display:grid;gap:4px}.select-field span{font-size:10px;color:var(--ink-3);font-weight:700}
+    .select-field select{width:100%;min-height:37px;padding:0 32px 0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;outline:none}
+    .select-field select:focus{border-color:var(--track)}
+    .truth-banner{max-width:1280px;margin:14px auto 0;padding:10px 15px;border:1px solid #bfdbfe;border-radius:12px;background:#eff6ff;color:#1e3a8a;font-size:12px}
+    .page{max-width:1280px;margin:0 auto;padding:26px 24px 92px}
+    .context-line{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+    .tag{display:inline-flex;align-items:center;min-height:24px;padding:2px 9px;border-radius:999px;background:#f1f5f9;color:var(--ink-2);font-size:10px;font-weight:700}
+    .tag-track{background:color-mix(in srgb,var(--track) 11%,white);color:var(--track)}
+    .tag-warning{background:#fffbeb;color:#a16207}.tag-success{background:#ecfdf5;color:#047857}
+    .hero{border-radius:24px;background:var(--grad);color:#fff;padding:clamp(26px,4vw,46px);box-shadow:0 18px 44px color-mix(in srgb,var(--track) 22%,transparent);position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:-85px;top:-130px;box-shadow:0 0 0 45px rgba(255,255,255,.05),0 0 0 90px rgba(255,255,255,.035)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.65fr);gap:36px;align-items:center;position:relative;z-index:1}
+    .hero h1{font-size:clamp(28px,4vw,43px);line-height:1.22;letter-spacing:-.02em;margin-bottom:12px}
+    .hero p{max-width:760px;color:rgba(255,255,255,.82);margin-bottom:22px}
+    .hero-task{padding:16px 18px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.11);border-radius:16px;backdrop-filter:blur(4px)}
+    .hero-task span{display:block;font-size:10px;opacity:.72;letter-spacing:.09em;font-weight:800}.hero-task strong{display:block;margin:7px 0 13px;font-size:18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:11px;font-size:13px;font-weight:800;transition:.16s}
+    .btn:hover:not(:disabled){transform:translateY(-1px)}
+    .btn-light{background:#fff;color:var(--track);box-shadow:0 6px 18px rgba(15,23,42,.16)}
+    .btn-primary{background:var(--grad);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--track) 28%,transparent)}
+    .btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+    .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .hero-secondary{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff}
+    .hero-side{border:1px solid rgba(255,255,255,.18);border-radius:18px;background:rgba(255,255,255,.11);padding:20px;position:relative;z-index:1}
+    .hero-side small{display:block;font-size:10px;opacity:.72}.hero-side strong{display:block;font-size:26px;margin:6px 0 4px}.hero-side p{font-size:11px;margin:0;color:rgba(255,255,255,.75)}
+    .section{margin-top:24px}.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:13px}
+    .section-heading h2{font-size:21px;margin:0}.section-heading p{font-size:12px;color:var(--ink-3);margin:0}
+    .grid{display:grid;gap:16px}.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:21px}
+    .card-kicker{color:var(--track);font-size:10px;font-weight:800;letter-spacing:.09em;margin-bottom:7px}.card h2{font-size:19px;margin-bottom:7px}.card h3{font-size:15px;margin-bottom:6px}.card p{font-size:12px;color:var(--ink-2);margin-bottom:0}
+    .card-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:17px;padding-top:14px;border-top:1px solid var(--line);font-size:10px;color:var(--ink-3)}
+    .knowledge-map{min-height:285px;position:relative;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at center,color-mix(in srgb,var(--track) 7%,white),#fff 60%);overflow:hidden}
+    .map-line{position:absolute;height:2px;background:#cbd5e1;transform-origin:left center}.map-line.l1{width:31%;left:22%;top:41%;transform:rotate(-23deg)}.map-line.l2{width:31%;left:48%;top:43%;transform:rotate(24deg)}.map-line.l3{width:28%;left:24%;top:62%;transform:rotate(19deg)}.map-line.l4{width:29%;left:49%;top:63%;transform:rotate(-20deg)}
+    .map-node{position:absolute;display:grid;place-items:center;text-align:center;width:112px;min-height:58px;padding:8px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow);font-size:11px;font-weight:700}.map-node.current{background:var(--grad);color:#fff;border-color:transparent}.map-node.n1{left:8%;top:18%}.map-node.n2{left:calc(50% - 56px);top:38%}.map-node.n3{right:8%;top:18%}.map-node.n4{left:13%;bottom:13%}.map-node.n5{right:13%;bottom:13%}
+    .flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+    .flow-step{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 12px;min-height:112px}
+    .flow-step.current{border-color:var(--track);box-shadow:0 0 0 3px color-mix(in srgb,var(--track) 8%,transparent)}
+    .flow-step b{display:block;font-size:12px;margin:9px 0 4px}.flow-step p{font-size:10px;color:var(--ink-3);margin:0;line-height:1.5}.flow-num{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:color-mix(in srgb,var(--track) 10%,white);color:var(--track);font-size:10px;font-weight:900}
+    .route-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .route-column{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.route-column.active{border-color:color-mix(in srgb,var(--track) 45%,var(--line));box-shadow:0 0 0 3px color-mix(in srgb,var(--track) 8%,transparent)}
+    .route-column small{color:var(--ink-3);font-size:10px}.route-column h3{margin:7px 0 10px;font-size:16px}.route-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}.route-list li{font-size:11px;color:var(--ink-2);padding:8px 9px;border-radius:9px;background:#f8fafc}
+    .track-workbench{display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:16px;align-items:stretch}
+    .workbench-intro{border-top:4px solid var(--track)}.workbench-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+    .workbench-item{min-height:132px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff}.workbench-item span{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:color-mix(in srgb,var(--track) 10%,white);color:var(--track);font-size:10px;font-weight:900}.workbench-item b{display:block;margin:11px 0 5px;font-size:12px}.workbench-item p{font-size:10px;color:var(--ink-3);margin:0}
+    .stage-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:16px}.stage-cell{padding:11px 12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(255,255,255,.08)}.stage-cell small,.stage-cell b{display:block}.stage-cell small{font-size:9px;opacity:.7}.stage-cell b{font-size:11px;margin-top:3px}
+    .paper-stack{display:grid;gap:10px}.paper-row{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:11px;border:1px solid var(--line);border-radius:13px;padding:12px;background:#fff}.paper-icon{width:42px;height:42px;border-radius:11px;background:color-mix(in srgb,var(--track) 10%,white);color:var(--track);display:grid;place-items:center;font-weight:900}.paper-row strong,.paper-row small{display:block}.paper-row strong{font-size:12px}.paper-row small{font-size:10px;color:var(--ink-3);margin-top:3px}
+    .evidence-list{list-style:none;padding:0;margin:0;display:grid;gap:9px}.evidence-list li{border-left:3px solid var(--track);padding:8px 0 8px 12px}.evidence-list b{display:block;font-size:12px}.evidence-list span{font-size:10px;color:var(--ink-3)}
+    .subject-notice{margin-bottom:16px;padding:14px 16px;border:1px solid #fde68a;border-radius:13px;background:#fffbeb;color:#92400e;font-size:12px}.subject-notice strong{display:block;margin-bottom:3px}
+    .step-view[hidden],.home-view[hidden]{display:none}.step-header{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:18px}.step-header h1{font-size:30px;margin:4px 0 6px}.step-header p{color:var(--ink-3);font-size:12px;margin:0}.step-actions{display:flex;gap:8px;flex-wrap:wrap}
+    .step-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.55fr);gap:17px}.step-main{display:grid;gap:16px}.step-task{border-top:4px solid var(--track)}
+    .check-list{list-style:none;margin:15px 0 0;padding:0;display:grid;gap:9px}.check-list li{display:grid;grid-template-columns:24px 1fr;gap:9px;align-items:start;font-size:12px;color:var(--ink-2)}.check-list span{width:22px;height:22px;border-radius:7px;background:color-mix(in srgb,var(--track) 10%,white);color:var(--track);display:grid;place-items:center;font-size:10px;font-weight:900}
+    .layer-card{position:relative;padding-left:58px}.layer-mark{position:absolute;left:18px;top:20px;width:29px;height:29px;border-radius:9px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:900}
+    .content-board{display:grid;gap:12px}.content-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:start;gap:11px;padding:13px;border:1px solid var(--line);border-radius:13px;background:#fff}.content-row .index{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:color-mix(in srgb,var(--track) 10%,white);color:var(--track);font-size:10px;font-weight:900}.content-row b,.content-row small{display:block}.content-row b{font-size:12px}.content-row small{margin-top:3px;color:var(--ink-3);font-size:10px}.content-row .state{font-size:9px;color:var(--ink-3);white-space:nowrap}
+    .metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.metric{padding:16px;border:1px solid var(--line);border-radius:14px;background:#f8fafc}.metric small,.metric b{display:block}.metric small{font-size:9px;color:var(--ink-3)}.metric b{margin-top:7px;font-size:13px}.metric p{margin-top:5px;font-size:10px;color:var(--ink-3)}
+    .placeholder-hero{border:1px dashed color-mix(in srgb,var(--track) 35%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--track) 7%,white),#fff);box-shadow:none;color:var(--ink)}.placeholder-hero:after{display:none}.placeholder-hero p{color:var(--ink-2)}.placeholder-hero .hero-side{border-color:var(--line);background:#fff}.placeholder-hero .hero-side p{color:var(--ink-3)}
+    .status-list{display:grid;gap:10px}.status-row{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:11px}.status-row:last-child{border-bottom:0;padding-bottom:0}.status-row span{color:var(--ink-3)}
+    .empty-content{padding:32px;text-align:center;border:1px dashed #cbd5e1;border-radius:15px;background:#f8fafc}.empty-content strong{display:block;margin-bottom:6px}.empty-content p{font-size:11px;color:var(--ink-3);margin:0}
+    .runtime-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:18px}.runtime-cell{padding:12px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.09)}.runtime-cell small,.runtime-cell b{display:block}.runtime-cell small{font-size:9px;opacity:.72}.runtime-cell b{margin-top:4px;font-size:11px}.runtime-cell .ok{color:#d1fae5}.runtime-cell .wait{color:#fef3c7}
+    .mvp-shell{display:grid;gap:16px}.mvp-status{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#f8fafc}.mvp-status span{font-size:11px;color:var(--ink-2)}.mvp-status b{font-size:11px}.mvp-status.error{border-color:#fecaca;background:#fef2f2;color:#991b1b}.mvp-status.notice{border-color:#bfdbfe;background:#eff6ff;color:#1e40af}.mvp-status.success{border-color:#bbf7d0;background:#f0fdf4;color:#166534}
+    .question-fieldset{margin:18px 0 0;padding:0;border:0}.question-fieldset legend{font-size:17px;font-weight:800;line-height:1.55;color:var(--ink);margin-bottom:12px}.option-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.option-choice{display:flex;align-items:flex-start;gap:9px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}.option-choice:has(input:checked){border-color:var(--track);box-shadow:0 0 0 2px color-mix(in srgb,var(--track) 14%,transparent)}.option-choice input{margin-top:3px}.option-choice span{font-size:12px;line-height:1.55;color:var(--ink-2)}
+    .paper-layout{display:grid;grid-template-columns:minmax(300px,.72fr) minmax(0,1.28fr);gap:16px;align-items:start}.paper-form{display:grid;gap:13px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.form-field{display:grid;gap:5px}.form-field.full{grid-column:1/-1}.form-field span{font-size:10px;color:var(--ink-3);font-weight:700}.form-field input,.form-field select,.form-field textarea{width:100%;min-height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:8px 10px;outline:none}.form-field textarea{min-height:82px;resize:vertical}.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--track);box-shadow:0 0 0 3px color-mix(in srgb,var(--track) 9%,transparent)}
+    .file-drop{padding:17px;border:1px dashed #94a3b8;border-radius:13px;background:#f8fafc}.file-drop input{width:100%;font-size:11px}.file-drop small{display:block;margin-top:7px;color:var(--ink-3);font-size:9px}.privacy-check{display:grid;grid-template-columns:18px 1fr;gap:8px;align-items:start;font-size:10px;color:var(--ink-2)}.privacy-check input{margin-top:3px}
+    .paper-list{display:grid;gap:9px}.paper-list-item{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:11px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:left}.paper-list-item:hover,.paper-list-item.active{border-color:var(--track);background:color-mix(in srgb,var(--track) 4%,white)}.paper-list-item strong,.paper-list-item small{display:block}.paper-list-item strong{font-size:11px}.paper-list-item small{font-size:9px;color:var(--ink-3);margin-top:2px}.paper-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.paper-actions .btn{min-height:36px;padding:0 13px;font-size:11px}
+    .asset-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.asset-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#f8fafc}.asset-card img{display:block;width:100%;height:180px;object-fit:contain;background:#fff}.asset-meta{padding:10px}.asset-meta strong,.asset-meta small{display:block}.asset-meta strong{font-size:10px}.asset-meta small{font-size:9px;color:var(--ink-3);margin-top:3px}.asset-link{display:flex;min-height:180px;align-items:center;justify-content:center;padding:20px;color:var(--track);font-size:11px;font-weight:800;text-decoration:none}
+    .parse-list{display:grid;gap:12px}.parse-item{padding:15px;border:1px solid var(--line);border-radius:14px;background:#fff}.parse-item-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.parse-item-head strong{font-size:12px}.score-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.evidence-ref{margin-top:8px;padding:9px 11px;border-left:3px solid var(--track);background:#f8fafc;border-radius:0 9px 9px 0;font-size:10px;color:var(--ink-2)}
+    .finding-list{display:grid;gap:10px}.finding{padding:14px;border:1px solid var(--line);border-radius:13px;background:#fff}.finding-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.finding h3{font-size:13px;margin:0}.finding p{margin-top:7px}.priority-critical,.priority-high{background:#fef2f2;color:#b91c1c}.priority-medium{background:#fffbeb;color:#a16207}.priority-low{background:#eff6ff;color:#1d4ed8}
+    .ai-transcript{max-height:240px;overflow:auto;display:grid;gap:8px;margin:10px 0}.ai-message{padding:9px 10px;border-radius:10px;background:#f8fafc;font-size:11px;color:var(--ink-2)}.ai-message small{display:block;margin-top:6px;color:var(--muted);overflow-wrap:anywhere}.ai-message.user{background:color-mix(in srgb,var(--track) 8%,white)}.ai-message.error{background:#fef2f2;color:#991b1b}
+    .footer{max-width:1280px;margin:0 auto;padding:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;color:var(--ink-3);font-size:10px}
+    .ai-fab{position:fixed;right:24px;bottom:24px;z-index:130;display:flex;align-items:center;gap:9px;min-height:48px;padding:0 16px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;box-shadow:0 12px 30px color-mix(in srgb,var(--track) 30%,transparent)}
+    .ai-dot{width:9px;height:9px;border-radius:50%;background:#fbbf24;box-shadow:0 0 0 4px rgba(251,191,36,.2)}
+    .ai-panel{position:fixed;right:24px;bottom:82px;z-index:140;width:min(380px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 70px rgba(15,23,42,.22);overflow:hidden}.ai-panel[hidden]{display:none}
+    .ai-head{padding:15px 16px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:space-between}.ai-head strong,.ai-head small{display:block}.ai-head small{font-size:10px;opacity:.78}.ai-close{width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.15);color:#fff;font-size:18px}
+    .ai-body{padding:16px}.ai-context{padding:10px 12px;background:#f8fafc;border:1px solid var(--line);border-radius:11px;font-size:10px;color:var(--ink-2);margin-bottom:12px}.ai-body p{font-size:12px;color:var(--ink-2)}.ai-body textarea{width:100%;min-height:82px;resize:none;border:1px solid var(--line);border-radius:11px;padding:10px;background:#f8fafc}.ai-body .btn{width:100%;margin-top:9px}
+    .toast{position:fixed;left:50%;bottom:25px;z-index:200;transform:translateX(-50%) translateY(120px);background:#172033;color:#fff;padding:11px 16px;border-radius:11px;font-size:12px;opacity:0;transition:.2s}.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+    @media(max-width:1050px){.topbar-inner{gap:14px}.user-chip{display:none}.context-inner{grid-template-columns:1fr}.select-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid,.step-layout,.track-workbench,.paper-layout{grid-template-columns:1fr}.flow{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:720px){.topbar-inner{height:auto;min-height:62px;padding:8px 15px;align-items:flex-start;flex-wrap:wrap}.logo strong{font-size:16px}.nav{order:3;width:100%;flex-basis:100%}.nav button{font-size:11px;padding:7px 9px}.context-inner{padding:11px 15px}.control-group{align-items:flex-start;flex-direction:column}.segmented{width:100%;overflow-x:auto}.segmented button{flex:1}.select-grid{grid-template-columns:1fr 1fr}.truth-banner{margin:10px 15px 0}.page{padding:20px 15px 92px}.hero{border-radius:18px;padding:24px 20px}.hero h1{font-size:27px}.grid-2,.grid-3,.route-board,.workbench-grid,.metric-grid,.runtime-strip,.asset-grid,.form-grid,.score-fields,.option-list{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.knowledge-map{min-height:340px}.map-node{width:96px}.step-header{align-items:flex-start;flex-direction:column}.footer{margin:0 15px;padding:20px 0;flex-direction:column}.ai-fab{right:16px;bottom:16px}.ai-panel{right:16px;bottom:74px}.ai-fab .ai-label{display:none}}
+    @media(max-width:460px){.select-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.hero-actions,.step-actions{display:grid}.btn{width:100%}.knowledge-map{min-height:380px}.map-node.n1{left:3%}.map-node.n3{right:3%}.map-node.n4{left:6%}.map-node.n5{right:6%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳到主要内容</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#" id="homeLink" aria-label="返回学习首页">
+        <span class="logo-mark">智</span>
+        <span><strong>智胜高中AI</strong><small>三赛道智能教与学</small></span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="当前学习路径"></nav>
+      <a class="platform-return" href="/platform/">资源平台</a>
+      <div class="user-chip" aria-label="当前学生身份">
+        <span class="avatar">学</span>
+        <span><strong id="userContext">学生 · 高三</strong><small id="userTrack">普通高考 · 数学</small></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="context-shell" aria-label="学习上下文选择">
+    <div class="context-inner">
+      <div class="control-group">
+        <span class="control-label">学习年级</span>
+        <div class="segmented" id="gradeSelector"></div>
+      </div>
+      <div class="control-group">
+        <span class="control-label">学习赛道</span>
+        <div class="segmented" id="trackSelector"></div>
+      </div>
+      <div></div>
+      <div class="select-grid">
+        <label class="select-field"><span>阶段</span><select id="stageSelect"></select></label>
+        <label class="select-field"><span>学科</span><select id="subjectSelect"></select></label>
+        <label class="select-field"><span>地区</span><select id="regionSelect"></select></label>
+        <label class="select-field"><span id="primaryLabel">考试年份</span><select id="primarySelect"></select></label>
+        <label class="select-field"><span id="secondaryLabel">卷型</span><select id="secondarySelect"></select></label>
+      </div>
+    </div>
+  </section>
+
+  <div class="truth-banner" id="truthBanner"><b>阶段 0.5 实施中：</b>当前界面仍不是阶段 0.5 成品。高三 · 普通高考 · 数学 · 河南切片正在接入真实上传与本地持久化；解析、LLM 分析、报告和计划只有真实服务成功后才显示。</div>
+
+  <main class="page" id="mainContent" tabindex="-1">
+    <section class="home-view" id="homeView" aria-live="polite"></section>
+    <section class="step-view" id="stepView" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="footer"><span>智胜高中AI · 阶段 0.5 本地学生 MVP 实施中</span><span>所有学习结果必须基于可追溯证据；模型、文件或数据库失败时不显示伪结果。</span></footer>
+
+  <button class="ai-fab" id="aiFab" aria-expanded="false" aria-controls="aiPanel"><span class="ai-dot" aria-hidden="true"></span><span class="ai-label">AI 助教</span></button>
+  <aside class="ai-panel" id="aiPanel" hidden role="dialog" aria-modal="true" aria-labelledby="aiTitle">
+    <div class="ai-head"><span><strong id="aiTitle">AI 学习助教</strong><small id="aiStatusLabel">正在检查模型</small></span><button class="ai-close" id="aiClose" aria-label="关闭 AI 助教">×</button></div>
+    <div class="ai-body">
+      <div class="ai-context" id="aiContext"></div>
+      <p id="aiHelp">只有服务端真实模型就绪后才能提问；失败会直接显示，不会生成模拟回答。</p>
+      <div class="ai-transcript" id="aiTranscript" hidden></div>
+      <textarea id="aiInput" maxlength="1200" disabled placeholder="模型就绪后可围绕当前试卷、报告或计划提问"></textarea>
+      <button class="btn btn-primary" id="aiSend" type="button" disabled>模型未连接</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/product/product-learning-core.js"></script>
+  <script>
+    const GRADES={
+      g1:{label:"高一",object:"知识节点"},
+      g2:{label:"高二",object:"专题与能力链"},
+      g3:{label:"高三",object:"试卷或选拔任务"}
+    };
+    const TRACKS={
+      gaokao:{label:"普通高考",color:"#4f46e5",primaryLabel:"考试年份",primaries:["2027（待核验）","2026（待核验）","年份待确认"],secondaryLabel:"卷型",secondaries:["卷型待确认","全国卷体系（待核验）","地方卷体系（待核验）"]},
+      qiangji:{label:"强基计划",color:"#7c3aed",primaryLabel:"目标方向",primaries:["目标方向暂未确定","数学与应用方向（占位）","理工交叉方向（占位）"],secondaryLabel:"院校要求",secondaries:["目标院校暂未选择","年度要求待核验","校测样例待审核"]},
+      competition:{label:"学科竞赛",color:"#d97706",primaryLabel:"赛事阶段",primaries:["基础准备阶段","省级阶段（规则待核验）","全国阶段（规则待核验）"],secondaryLabel:"训练组别",secondaries:["组别待确认","入门组（结构占位）","提高组（结构占位）"]}
+    };
+    const STAGES={
+      "g1:gaokao":["上学期基础","下学期进阶","暑期衔接"],
+      "g2:gaokao":["上学期专题","下学期综合","暑期衔接"],
+      "g3:gaokao":["一轮复习","二轮专题","冲刺阶段"],
+      "g1:qiangji":["课内筑基","能力启蒙","暑期探究"],
+      "g2:qiangji":["基线巩固","专题深化","校测先修"],
+      "g3:qiangji":["高考基线","报名准备","校测冲刺"],
+      "g1:competition":["入门先修","理论基础","方法训练"],
+      "g2:competition":["专题深化","套题训练","阶段复盘"],
+      "g3:competition":["赛事定位","决胜训练","赛前复盘"]
+    };
+    const STAGE_DETAILS={
+      "上学期基础":["建立概念根基","确认必备前置","完成单元基础验证"],"下学期进阶":["连接新旧章节","形成方法选择","完成跨章节迁移"],"暑期衔接":["修补关键断点","预习下一阶段","形成衔接清单"],
+      "上学期专题":["串联单章知识","建立专题方法","完成首次综合题"],"下学期综合":["处理跨模块问题","练习方法切换","完成阶段评估"],
+      "一轮复习":["覆盖核心知识","定位知识断点","完成章节再测"],"二轮专题":["聚焦高频专题","压缩解题路径","完成限时验证"],"冲刺阶段":["从试卷抓失分","优先处理评分点","用再测确认得分"],
+      "课内筑基":["守住课内底盘","辨析概念边界","记录推理起点"],"能力启蒙":["尝试多种表征","形成推理链条","完成小型探究"],"暑期探究":["连接先修知识","完成开放任务","留下能力证据"],
+      "基线巩固":["校准课内基础","识别能力缺口","建立能力基线"],"专题深化":["深化核心专题","训练证明表达","完成综合探究"],"校测先修":["了解校测结构","准备通用能力","等待年度要求核验"],
+      "高考基线":["稳住高考底盘","建立双线差距","决定训练优先级"],"报名准备":["核对年度要求","明确目标方向","形成准备清单"],"校测冲刺":["进入限时校测","修正表达缺口","完成冲刺复盘"],
+      "入门先修":["补齐语言与逻辑","理解基本定理","完成证明入门"],"理论基础":["建立理论框架","理解定理直觉","完成典型例题"],"方法训练":["形成方法树","完成分层作业","回到原题复盘"],
+      "套题训练":["整合专题方法","完成限时套题","复盘书写与选择"],"阶段复盘":["回看理论缺口","重做关键问题","更新方法档案"],
+      "赛事定位":["确认赛事阶段","选择对应套题","建立薄弱清单"],"决胜训练":["限时完成套题","修补方法缺口","训练完整书写"],"赛前复盘":["压缩方法清单","稳定作答节奏","确认最后风险"]
+    };
+    const SUBJECTS=["数学","语文","英语","物理","化学","生物","历史","地理","思想政治","信息学"];
+    const SUBJECT_CODES={"数学":"math","语文":"chinese","英语":"english","物理":"physics","化学":"chemistry","生物":"biology","历史":"history","地理":"geography","思想政治":"politics","信息学":"informatics"};
+    const PRODUCT_STAGE_IDS=ProductLearningCore.PRODUCT_WORKFLOW_STAGE_IDS;
+    const REGIONS=["河南","全国通用","北京","上海","浙江","山东","广东","江苏","四川","其他地区"];
+    const EXPERIENCE={
+      "g1:gaokao":{
+        home:"高一学习首页",title:"高一数学知识起步",lead:"从一个知识节点出发，把概念、例题、作业和未来考试方式连成完整学习链。",task:"理解当前章节，并知道它将来会怎样考",primary:"进入当前知识节点",focus:"集合与函数概念：定义、表示与关系",evidence:"当前仅展示学习证据框架；正式证据将来自作业和单元检测。",regional:"核心知识与地区考试适配分层展示，具体卷型与年份待官方核验。",recommend:"先补齐前置概念，再完成一组基础例题。",nav:["知识图谱","概念精讲","课后作业","迁移训练","单元检测"],flow:["知识节点","通俗讲解","基础例题","分层作业","地区迁移题","掌握验证"],nodes:["集合语言","映射关系","函数定义","定义域与值域","图像与性质"],kinds:["graph","lecture","practice","transfer","assessment"]
+      },
+      "g1:qiangji":{
+        home:"高一强基首页",title:"高一强基数学潜力养成",lead:"不把强基等同于更难的高考题；先守住课内基础，再建立概念深度、推理和探究能力。",task:"从课内核心概念向更深的推理能力迈出第一步",primary:"开始基础盘点",focus:"函数概念的多种表征与反例辨析",evidence:"能力记录将区分独立推理、提示后完成和表达完整度。",regional:"强基年度政策与院校要求需要逐年核验，当前不作入围判断。",recommend:"先完成课内前置检查，再进入概念推导。",nav:["基础盘点","拔高先修","多解研习","能力任务","阶段评估"],flow:["课内前置","概念推导","多解例题","阶梯题组","小型探究","能力记录"],nodes:["课内函数概念","多种表征","反例辨析","性质推导","探究表达"],kinds:["baseline","lecture","method","inquiry","assessment"]
+      },
+      "g1:competition":{
+        home:"高一竞赛首页",title:"高一竞赛数学基础营",lead:"竞赛学习从理论基础开始：先把定理讲懂、证明讲清，再通过作业回到题目和方法。",task:"建立第一个可复用的竞赛理论与方法闭环",primary:"查看先修图谱",focus:"集合语言、逻辑表达与证明入门",evidence:"竞赛证据将记录定理理解、证明完整度和方法迁移，不用难度代替掌握。",regional:"赛事组别、赛制和年度规则均需绑定来源与版本，当前仅作阶段选择。",recommend:"从前置知识检查开始，不直接跳到难题。",nav:["先修图谱","定理详解","典型例题","分层作业","方法复盘"],flow:["前置知识","定理直觉与证明","典型例题","分层作业","方法提炼","回归原题"],nodes:["集合语言","命题与量词","逻辑推理","证明结构","方法迁移"],kinds:["graph","theory","example","practice","review"]
+      },
+      "g2:gaokao":{
+        home:"高二专题首页",title:"高二数学专题进阶",lead:"高二不复制高一或高三：重点是把分散章节串成能力链，并开始处理综合题。",task:"串联函数、方程与不等式，形成综合解题能力",primary:"打开学期路径",focus:"函数性质 → 方程根 → 不等式解集的跨章节衔接",evidence:"阶段证据将来自专题练习、单元检测和错因矫正。",regional:"综合题的题型与评分关注点按地区考试档案叠加，当前待核验。",recommend:"先完成专题起点诊断，再确定要补的连接点。",nav:["学期路径","能力图谱","专题衔接","综合训练","阶段评估"],flow:["起点诊断","专题能力图","方法学习","综合题组","单元检测","错因矫正"],kinds:["route","graph","method","practice","assessment"]
+      },
+      "g2:qiangji":{
+        home:"高二强基首页",title:"高二强基能力桥",lead:"连接高考基础与强基选拔能力，重点训练推理、证明、综合应用与探究表达。",task:"完成一个从课内核心到综合探究的专题",primary:"查看能力桥",focus:"函数与方程专题：结构理解、证明和综合应用",evidence:"能力档案将记录推理链、方法选择和表达质量。",regional:"目标院校年度要求未核验前，不显示确定性校测结论。",recommend:"从课内核心检查进入深化专题。",nav:["能力桥","深化专题","推理证明","综合探究","阶段评估"],flow:["课内核心","深化专题","推理与证明","综合探究","限时测评","能力档案"],kinds:["ability","lecture","proof","inquiry","assessment"]
+      },
+      "g2:competition":{
+        home:"高二竞赛首页",title:"高二竞赛专题突破",lead:"围绕薄弱专题补理论、建方法树、做梯度题单，并用完整解答检验是否真正形成方法体系。",task:"建立当前薄弱专题的方法树和书写规范",primary:"进入专题树",focus:"数论基础专题：整除、同余与构造方法",evidence:"证据来自独立证明、限时题单和赛后复盘。",regional:"竞赛阶段与规则只作上下文，正式内容需绑定年份和权威来源。",recommend:"先补理论缺口，再进入分层题单。",nav:["专题树","理论补充","证明方法","分层题单","模拟训练"],flow:["薄弱专题","理论补充","方法树","梯度练习","限时套题","解答复盘"],kinds:["method","theory","proof","practice","paper"]
+      },
+      "g3:gaokao":{
+        home:"高三冲刺首页",title:"高三真题诊断中心",lead:"从最近一张试卷出发，只依据题目、作答和批注定位最值得处理的失分点。",task:"选择一张试卷，建立第一条可追溯诊断证据",primary:"进入试卷中心",focus:"最近试卷与下一张待完成试卷",evidence:"示例诊断只用于界面；正式结论必须引用具体题目、作答和教师批注。",regional:"地区评分与卷型规则独立成考试适配层，当前均待官方核验。",recommend:"先核对试卷信息，再进入诊断。",nav:["试卷中心","诊断报告","补弱计划","专项训练","再测验证"],flow:["选择或上传试卷","试卷分析","知识与方法失分","地区评分校准","补弱计划","再测"],kinds:["paper","diagnosis","plan","practice","retest"]
+      },
+      "g3:qiangji":{
+        home:"高三强基首页",title:"高三强基校测冲刺",lead:"同时守住高考基础，并围绕目标院校年度要求识别校测能力差距。",task:"确定目标方向，并建立高考基线与校测差距表",primary:"设置目标方向",focus:"高考基线、目标院校要求与校测专题",evidence:"入围和校测判断必须基于当年官方要求与真实测评，当前仅展示结构。",regional:"高考地区环境与院校校测要求分开管理，均需年度版本。",recommend:"目标未确定时先做通用学科能力基线。",nav:["目标方向","高考基线","差距诊断","校测训练","冲刺安排"],flow:["高考基线测试","年度要求","差距诊断","专题训练","限时校测","复盘"],kinds:["target","baseline","diagnosis","practice","schedule"]
+      },
+      "g3:competition":{
+        home:"高三竞赛首页",title:"高三竞赛决胜复盘",lead:"用限时竞赛试卷定位理论、方法和表达缺口，随后回到专题强化与完整书写。",task:"完成一套限时试卷并形成赛前复盘清单",primary:"设置目标赛事",focus:"目标赛事、薄弱专题、套题节奏与书写质量",evidence:"复盘引用每道题的思路、证明和得分证据，不用简单正确率代替能力。",regional:"赛事阶段和当年规则待权威来源核验，当前不作参赛资格判断。",recommend:"先确认赛事阶段，再选择对应套题。",nav:["目标赛事","限时套题","薄弱专题","专题强化","赛前复盘"],flow:["限时试卷","解答与得分分析","定理或方法缺口","专题强化","重做与书写","下一套试卷"],kinds:["target","paper","diagnosis","practice","review"]
+      }
+    };
+
+    const STORAGE_KEY="zsgk_platform_test_product_context_v1";
+    const platformServiceOrderId=(()=>{const value=new URLSearchParams(location.search).get("serviceOrder");return value&&/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(value)?value:null})();
+    const defaults={grade:"g3",track:"gaokao",stage:"冲刺阶段",subject:"数学",region:"河南",primary:"2027（待核验）",secondary:"卷型待确认"};
+    let state=loadState();
+    let activeStep=null;
+    const runtime={health:null,papers:[],paper:null,records:[],catalog:null,practiceResult:null,retestResult:null,practiceStartedAt:{},selectedPaperId:null,loading:false,busy:null,error:null,aiMessages:[],learningProgress:null,learningLoading:false,learningError:null,stageBusy:null};
+    const $=id=>document.getElementById(id);
+
+    function loadState(){
+      let next={...defaults};
+      try{
+        const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");
+        if(saved&&GRADES[saved.grade]&&TRACKS[saved.track]&&SUBJECTS.includes(saved.subject)&&REGIONS.includes(saved.region)) next={...defaults,...saved};
+      }catch(e){}
+      const params=new URLSearchParams(location.search);
+      const grade=params.get("grade"),track=params.get("track"),subject=params.get("subject"),region=params.get("region");
+      const subjectMap={math:"数学",chinese:"语文",english:"英语",physics:"物理",chemistry:"化学",biology:"生物",history:"历史",geography:"地理",politics:"思想政治",informatics:"信息学"};
+      if(grade&&GRADES[grade])next.grade=grade;
+      if(track&&TRACKS[track])next.track=track;
+      if(subject&&SUBJECTS.includes(subjectMap[subject]))next.subject=subjectMap[subject];
+      if(region&&REGIONS.includes(region))next.region=region;
+      return next;
+    }
+    function saveState(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(e){}}
+    function experience(){return EXPERIENCE[state.grade+":"+state.track]}
+    function stagesFor(){return STAGES[state.grade+":"+state.track]}
+    function stageDetail(){return STAGE_DETAILS[state.stage]||["明确当前目标","完成核心任务","形成下一步依据"]}
+    function contextText(){return [GRADES[state.grade].label,state.stage,TRACKS[state.track].label,state.subject,state.region,state.primary,state.secondary].join(" · ")}
+    function esc(text){return String(text).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]))}
+    function toast(message){const el=$("toast");el.textContent=message;el.classList.add("show");clearTimeout(el._timer);el._timer=setTimeout(()=>el.classList.remove("show"),2300)}
+    function isMvpSlice(){return state.grade==="g3"&&state.track==="gaokao"&&state.subject==="数学"&&state.region==="河南"}
+    function formatBytes(value){const bytes=Number(value)||0;if(bytes<1024)return bytes+" B";if(bytes<1024*1024)return (bytes/1024).toFixed(1)+" KB";return (bytes/1024/1024).toFixed(1)+" MB"}
+    function dateText(value){if(!value)return "";const date=new Date(value);return Number.isNaN(date.getTime())?"":date.toLocaleString("zh-CN",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}
+    function modelReady(){return runtime.health?.llm==="configured"}
+    function visionReady(){return runtime.health?.paperVision==="configured"}
+    function renderCurrent(){if(activeStep===null)renderHome();else if(activeStep==="archive")renderArchive();else renderStep(activeStep)}
+
+    async function apiRequest(path,options={}){
+      const response=await fetch(path,{...options,headers:{Accept:"application/json",...(options.headers||{})}});
+      const text=await response.text();let data={};
+      if(text){try{data=JSON.parse(text)}catch(e){data={error:"服务返回了无法识别的内容。"}}}
+      if(!response.ok){const error=new Error(data.error||`请求失败（${response.status}）`);error.status=response.status;error.code=data.code;throw error}
+      return data;
+    }
+
+    function productLearningContext(){
+      return {grade:state.grade,track:state.track,subject:SUBJECT_CODES[state.subject]||"unknown",region:state.region,programStage:Math.max(0,stagesFor().indexOf(state.stage))};
+    }
+    function learningProgressMatchesContext(){
+      const current=runtime.learningProgress?.context,next=productLearningContext();
+      return current&&current.grade===next.grade&&current.track===next.track&&current.subject===next.subject&&current.region===next.region&&Number(current.programStage)===next.programStage;
+    }
+    function stageProgressAt(index){
+      return ProductLearningCore.stageStateAt(learningProgressMatchesContext()?runtime.learningProgress:null,index);
+    }
+    function stageIsUnlocked(index){return stageProgressAt(index)!=="locked"}
+    function learningProgressUrl(){
+      const context=productLearningContext();
+      const params=new URLSearchParams(Object.entries(context).map(([key,value])=>[key,String(value)]));
+      if(isMvpSlice()&&runtime.selectedPaperId)params.set("paperId",runtime.selectedPaperId);
+      return "/api/learning-paths/progress?"+params.toString();
+    }
+    async function refreshLearningProgress(options={}){
+      runtime.learningLoading=true;runtime.learningError=null;if(options.render!==false)renderCurrent();
+      try{runtime.learningProgress=(await apiRequest(learningProgressUrl())).progress}
+      catch(error){runtime.learningProgress=null;runtime.learningError=error.message||"学习进度暂时无法读取。"}
+      finally{runtime.learningLoading=false;if(options.render!==false)renderCurrent()}
+    }
+    async function completeLearningStage(index,evidence){
+      const stageId=PRODUCT_STAGE_IDS[index];if(!stageId)return;
+      runtime.stageBusy=stageId;runtime.learningError=null;renderCurrent();
+      try{
+        const result=await apiRequest("/api/learning-paths/progress",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"complete_stage",...productLearningContext(),stageId,evidence})});
+        runtime.learningProgress=result.progress;toast(index<PRODUCT_STAGE_IDS.length-1?"当前阶段已完成，下一阶段已解锁":"当前学习路径已完成");
+        if(index<PRODUCT_STAGE_IDS.length-1&&stageIsUnlocked(index+1))renderStep(index+1);else renderCurrent();
+      }catch(error){runtime.learningError=error.message||"阶段完成记录失败。";renderCurrent()}
+      finally{runtime.stageBusy=null}
+    }
+
+    async function refreshRuntime(options={}){
+      if(!isMvpSlice())return;
+      runtime.loading=true;runtime.error=null;if(options.render!==false)renderCurrent();
+      try{
+        runtime.health=await apiRequest("/api/health");
+        const list=await apiRequest("/api/papers");
+        runtime.papers=Array.isArray(list.papers)?list.papers:[];
+        if(!runtime.papers.some(paper=>paper.id===runtime.selectedPaperId))runtime.selectedPaperId=runtime.papers[0]?.id||null;
+        const [detail,records,catalog]=await Promise.all([runtime.selectedPaperId?apiRequest(`/api/papers/${encodeURIComponent(runtime.selectedPaperId)}`):Promise.resolve({paper:null}),apiRequest("/api/learning-records"),apiRequest("/api/catalog?grade=%E9%AB%98%E4%B8%89&track=gaokao&subject=math")]);
+        runtime.paper=detail.paper;runtime.records=Array.isArray(records.records)?records.records:[];runtime.catalog=catalog;
+      }catch(error){runtime.error=error.message||"本地服务暂不可用。"}
+      finally{runtime.loading=false;await refreshLearningProgress({render:false});syncRuntimeChrome();if(options.render!==false)renderCurrent()}
+    }
+
+    async function selectPaper(id){
+      runtime.selectedPaperId=id;runtime.busy="select";runtime.error=null;renderCurrent();
+      try{runtime.paper=(await apiRequest(`/api/papers/${encodeURIComponent(id)}`)).paper}
+      catch(error){runtime.error=error.message}
+      finally{runtime.busy=null;await refreshLearningProgress({render:false});renderCurrent()}
+    }
+
+    function syncRuntimeChrome(){
+      const banner=$("truthBanner");
+      if(isMvpSlice()){
+        const storage=runtime.health?.storage==="configured"?"本地数据库与私有文件存储已连接":"正在检查本地数据服务";
+        const model=visionReady()?"真实视觉模型已配置":"真实视觉模型尚未配置";
+        const setup=visionReady()?"":" 请在项目根目录运行 scripts\\set-zhipu-api-key.ps1，随后重启本地服务；不要把 API Key 粘贴到网页或聊天。";
+        banner.innerHTML=`<b>阶段 0.5 实施中：</b>${esc(storage)}；${esc(model)}。${esc(setup)} 上传、解析、报告和计划只有真实服务成功后才显示，完整闭环验收通过前仍不算阶段 0.5 成品。`;
+      }else{
+        banner.innerHTML='<b>当前为扩展界面原型：</b>此年级、赛道、学科或地区尚未进入阶段 0.5 可用切片，只用于审查信息架构，不会生成模拟数据。';
+      }
+      syncAiPanel();
+    }
+
+    function syncChoiceButtons(containerId,entries,field){
+      const container=$(containerId);
+      if(!container.children.length){
+        container.innerHTML=entries.map(([id,item])=>`<button type="button" aria-pressed="false" data-${field}="${id}">${item.label}</button>`).join("");
+      }
+      container.querySelectorAll(`button[data-${field}]`).forEach(button=>{
+        const active=button.dataset[field]===state[field];
+        button.classList.toggle("active",active);
+        button.setAttribute("aria-pressed",String(active));
+      });
+    }
+    function syncSelectOptions(select,values,selected,labelFor=value=>value){
+      const signature=JSON.stringify(values.map(value=>[value,labelFor(value)]));
+      if(select.dataset.optionsKey!==signature){
+        select.innerHTML=values.map(value=>`<option value="${esc(value)}">${esc(labelFor(value))}</option>`).join("");
+        select.dataset.optionsKey=signature;
+      }
+      if(select.value!==selected) select.value=selected;
+    }
+    function renderSelectors(){
+      syncChoiceButtons("gradeSelector",Object.entries(GRADES),"grade");
+      syncChoiceButtons("trackSelector",Object.entries(TRACKS),"track");
+      const stages=stagesFor();if(!stages.includes(state.stage)) state.stage=stages[0];
+      syncSelectOptions($("stageSelect"),stages,state.stage);
+      syncSelectOptions($("subjectSelect"),SUBJECTS,state.subject,value=>value+(value==="数学"?" · 首批建设":" · 建设中"));
+      syncSelectOptions($("regionSelect"),REGIONS,state.region);
+      const track=TRACKS[state.track];
+      if(!track.primaries.includes(state.primary)) state.primary=track.primaries[0];
+      if(!track.secondaries.includes(state.secondary)) state.secondary=track.secondaries[0];
+      $("primaryLabel").textContent=track.primaryLabel;$("secondaryLabel").textContent=track.secondaryLabel;
+      syncSelectOptions($("primarySelect"),track.primaries,state.primary);
+      syncSelectOptions($("secondarySelect"),track.secondaries,state.secondary);
+    }
+
+    function renderNav(){
+      const ex=experience();
+      $("mainNav").innerHTML=`<button type="button" class="${activeStep===null?"active":""}" data-home="true">${ex.home}</button>`+ex.nav.map((n,i)=>{const status=stageProgressAt(i),locked=status==="locked",requirement=runtime.learningProgress?.stages?.[i]?.requirement||"完成前一阶段后解锁";return `<button type="button" class="${activeStep===i?"active":""}" data-step="${i}" data-stage-state="${status}" ${locked?"disabled":""} aria-disabled="${locked}" title="${esc(locked?requirement:status==="completed"?"已完成，可随时回看":"当前可学习")}"><span class="step-num">${status==="completed"?"✓":i+1}</span>${n}</button>`}).join("")+`<button type="button" class="${activeStep==="archive"?"active":""}" data-archive="true">学习档案</button>`;
+      $("userContext").textContent="学生 · "+GRADES[state.grade].label;
+      $("userTrack").textContent=TRACKS[state.track].label+" · "+state.subject;
+    }
+
+    function subjectNotice(){
+      if(state.subject==="数学") return "";
+      return `<div class="subject-notice"><strong>${esc(state.subject)}已建立独立入口，正式教研内容尚未开放</strong>当前只展示该年级与赛道的页面结构，不会串用数学知识点，也不会伪造课程、进度、测评或 AI 结果。</div>`;
+    }
+    function contextTags(){return `<div class="context-line"><span class="tag tag-track">${esc(TRACKS[state.track].label)}</span><span class="tag">${esc(GRADES[state.grade].label)} · ${esc(state.stage)}</span><span class="tag">${esc(state.subject)}</span><span class="tag">${esc(state.region)}</span><span class="tag">${esc(state.primary)}</span><span class="tag">${esc(state.secondary)}</span><span class="tag tag-warning">规则待核验</span></div>`}
+    function hero(ex,sideTitle,sideText){
+      const detail=stageDetail();
+      return `<section class="hero"><div class="hero-grid"><div>${contextTags()}<h1>${esc(ex.title)}</h1><p>${esc(ex.lead)}</p><div class="hero-actions"><button class="btn btn-light" type="button" data-open-step="0">${esc(ex.primary)}</button><button class="btn hero-secondary" type="button" data-scroll-flow>查看完整学习流程</button></div><div class="stage-strip"><div class="stage-cell"><small>本阶段重点</small><b>${esc(detail[0])}</b></div><div class="stage-cell"><small>当前动作</small><b>${esc(detail[1])}</b></div><div class="stage-cell"><small>验证节点</small><b>${esc(detail[2])}</b></div></div></div><aside class="hero-side"><small>今日唯一主任务</small><strong>${esc(ex.task)}</strong><p>${esc(sideTitle)} · ${esc(sideText)}</p></aside></div></section>`
+    }
+    function flowHtml(ex){
+      const current=typeof activeStep==="number"?Math.min(activeStep,ex.nav.length-1):0;
+      return `<section class="section" data-learning-flow><div class="section-heading"><div><h2>当前阶段路径</h2><p>完成记录来自 D1；导航完成不等于知识掌握，掌握仍需题目、作答或测评证据。</p></div></div><div class="flow">${ex.nav.map((v,i)=>{const status=stageProgressAt(i),isCurrent=i===current&&status!=="completed";return `<article class="flow-step ${status} ${isCurrent?"current":""}" data-flow-stage="${PRODUCT_STAGE_IDS[i]}" data-stage-state="${status}"><span class="flow-num">${status==="completed"?"✓":i+1}</span><b>${esc(v)}</b><p>${status==="completed"?"已完成并留有记录":status==="available"?(isCurrent?"当前学习阶段":"已解锁，可进入"):"完成前一阶段后解锁"}</p></article>`}).join("")}</div></section>`
+    }
+    function knowledgeGraphHtml(nodes){
+      return `<div class="knowledge-graph" data-knowledge-graph data-graph-scale="1"><div class="knowledge-graph__toolbar" role="group" aria-label="知识图谱缩放控件"><span class="graph-help">按钮、Ctrl/⌘ + 滚轮，或聚焦后按 + / − / 0</span><button class="graph-tool" type="button" data-graph-action="zoom-out" aria-label="缩小知识图谱">−</button><output class="graph-scale" data-graph-scale-label aria-live="polite">100%</output><button class="graph-tool" type="button" data-graph-action="zoom-in" aria-label="放大知识图谱">＋</button><button class="graph-tool" type="button" data-graph-action="reset" aria-label="复位知识图谱">复位</button></div><div class="knowledge-map-viewport" data-graph-viewport tabindex="0" aria-label="可缩放、可滚动的知识图谱"><div class="knowledge-map-space" data-graph-space><div class="knowledge-map knowledge-map-canvas" data-graph-canvas data-graph-width="720" data-graph-height="320"><span class="map-line l1"></span><span class="map-line l2"></span><span class="map-line l3"></span><span class="map-line l4"></span>${nodes.slice(0,5).map((v,i)=>`<span class="map-node n${i+1} ${i===2?"current":""}">${esc(v)}</span>`).join("")}</div></div></div></div>`;
+    }
+    function nextStepButton(index,ex){
+      if(index>=ex.nav.length-1)return "";
+      const unlocked=stageIsUnlocked(index+1);
+      return `<button class="btn ${unlocked?"btn-primary":"btn-ghost"}" type="button" data-open-step="${index+1}" ${unlocked?"":"disabled"} aria-disabled="${!unlocked}">${unlocked?"进入下一阶段":"完成当前阶段后解锁"}</button>`;
+    }
+    function stageGateHtml(index,ex){
+      if(runtime.learningLoading)return `<article class="card stage-gate"><div class="mvp-status notice"><span>正在从本地数据库核对阶段进度…</span><b>请稍候</b></div></article>`;
+      if(runtime.learningError)return `<article class="card stage-gate"><div class="mvp-status error"><span>${esc(runtime.learningError)}</span><button class="btn btn-ghost" type="button" data-refresh-learning>重试</button></div></article>`;
+      const progress=runtime.learningProgress,stage=progress?.stages?.[index],status=stage?.status||stageProgressAt(index),requirement=stage?.requirement||"完成本页学习";
+      if(status==="completed")return `<article class="card stage-gate"><div class="stage-gate__head"><div><div class="card-kicker">阶段已完成</div><h2>${esc(ex.nav[index])}已留下可追溯记录</h2><p>${progress?.completionPolicy==="derived_evidence"?"完成状态由试卷、分析、计划或作答证据自动确认。":"该记录用于恢复导航进度，不直接代表已经掌握知识。"}</p></div><span class="tag tag-success stage-gate__status">D1 已保存</span></div><div class="stage-gate__actions">${nextStepButton(index,ex)}<button class="btn btn-ghost" type="button" data-archive>查看学习档案</button></div></article>`;
+      if(progress?.completionPolicy==="derived_evidence")return `<article class="card stage-gate"><div class="stage-gate__head"><div><div class="card-kicker">真实证据门禁</div><h2>完成当前任务后自动解锁下一阶段</h2><p>${esc(requirement)}。系统会重新读取数据库证据，不需要手动勾选完成。</p></div><span class="tag tag-warning stage-gate__status">当前可学习</span></div><div class="stage-gate__note">不能通过直接点击后续导航越级；失败或不合格证据不会解锁。</div></article>`;
+      if(progress?.completionPolicy==="unavailable")return `<article class="card stage-gate"><div class="stage-gate__head"><div><div class="card-kicker">内容尚未开放</div><h2>当前学科不能记录完成</h2><p>待对应学科的教研内容、题目和评价标准审核完成后再开放，当前不会生成虚假进度。</p></div><span class="tag tag-warning stage-gate__status">建设中</span></div></article>`;
+      return `<article class="card stage-gate"><div class="stage-gate__head"><div><div class="card-kicker">完成当前阶段</div><h2>提交学习小结后解锁“${esc(ex.nav[index+1]||"路径完成")}”</h2><p>请说明本页完成了什么、仍有什么疑问。它只记录学习进度，不等于系统认定掌握。</p></div><span class="tag tag-track stage-gate__status">当前可学习</span></div><form class="stage-gate__form stageCompletionForm" data-stage-index="${index}"><label class="form-field"><span>本阶段学习小结 *</span><textarea name="evidence" minlength="8" maxlength="1000" required placeholder="例如：我完成了概念边界检查，能用正例与反例说明定义，但迁移题仍需加强。"></textarea></label><button class="btn btn-primary" type="submit" ${runtime.stageBusy===PRODUCT_STAGE_IDS[index]?"disabled":""}>${runtime.stageBusy===PRODUCT_STAGE_IDS[index]?"正在保存…":index<ex.nav.length-1?"完成并进入下一阶段":"完成当前学习路径"}</button></form><div class="stage-gate__note">请勿填写姓名、学校、手机号、学号等身份信息。</div></article>`;
+    }
+    function adaptation(ex){
+      if(state.track==="gaokao") return {kicker:"考试适配层",title:[state.region,state.primary,state.secondary].join(" · "),foot:"地区、年份、卷型分开管理"};
+      if(state.track==="qiangji") return {kicker:"高考与院校双层适配",title:[state.region,state.primary,state.secondary].join(" · "),foot:"高考环境与院校年度要求分开管理"};
+      return {kicker:"赛事适配层",title:[state.region,state.primary,state.secondary].join(" · "),foot:"赛事阶段、组别与规则版本分开管理"};
+    }
+    function commonCards(ex){const layer=adaptation(ex);return `<section class="section grid grid-3"><article class="card"><div class="card-kicker">当前对象</div><h2>${esc(GRADES[state.grade].object)}</h2><p>${esc(ex.focus)}</p><div class="card-footer"><span>核心知识层</span><span class="tag tag-track">数学先行</span></div></article><article class="card"><div class="card-kicker">${esc(layer.kicker)}</div><h2>${esc(layer.title)}</h2><p>${esc(ex.regional)}</p><div class="card-footer"><span>${esc(layer.foot)}</span><span class="tag tag-warning">待核验</span></div></article><article class="card"><div class="card-kicker">推荐与矫正</div><h2>下一步为什么是它</h2><p>${esc(ex.recommend)}</p><div class="card-footer"><span>学生可以调整推荐</span><button class="btn btn-ghost" type="button" data-open-step="0">查看</button></div></article></section>`}
+    function trackWorkbench(ex){
+      const content=state.track==="gaokao"?{kicker:"普通高考工作台",title:"知识最终回到题型、评分与再测",lead:"不只学会知识，还要明确在当前考试环境中如何设问、如何得分、如何验证。",items:[["知","核心知识","概念、方法和前置关系"],["题","典型设问","题型与条件变化"],["分","评分证据","步骤、表达与失分位置"],["测","再测验证","同目标陌生题确认"]]}:state.track==="qiangji"?{kicker:"强基能力工作台",title:"课内底盘与选拔能力双线推进",lead:"强基不是简单增加题目难度；每个任务都要说明课内基础、能力维度和年度目标。",items:[["基","课内底盘","先确认高考基础"],["表","表征转换","连接不同表达方式"],["推","推理探究","记录独立推导过程"],["校","目标差距","等待年度要求核验"]]}:{kicker:"竞赛方法工作台",title:"理论、证明、作业与迁移闭环",lead:"不直接堆难题；先建立理论与直觉，再完成证明、作业、方法提炼和回题复盘。",items:[["理","基础理论","定义、定理与先修"],["证","证明装配","引理与严谨表达"],["题","梯度作业","从典型题到变式"],["法","方法迁移","回到原题提炼方法"]]};
+      return `<section class="section track-workbench"><article class="card workbench-intro"><div class="card-kicker">${content.kicker}</div><h2>${content.title}</h2><p>${content.lead}</p><div class="card-footer"><span>${esc(ex.home)}</span><span class="tag tag-track">结构独立</span></div></article><div class="workbench-grid">${content.items.map(item=>`<article class="workbench-item"><span>${item[0]}</span><b>${item[1]}</b><p>${item[2]}</p></article>`).join("")}</div></section>`
+    }
+    function renderSubjectPlaceholder(ex){
+      const framework=state.track==="gaokao"?["知识与能力目标","基础讲解","典型题型","分层练习","地区适配","阶段验证"]:state.track==="qiangji"?["课内基础","能力深化","推理探究","综合任务","目标适配","能力档案"]:["前置基础","核心理论","典型方法","分层作业","方法复盘","赛事迁移"];
+      const generic={...ex,flow:framework};
+      return subjectNotice()+`<section class="hero placeholder-hero"><div class="hero-grid"><div>${contextTags()}<h1>${esc(state.subject)} · ${esc(ex.home)}</h1><p>已经按“${esc(GRADES[state.grade].label)} × ${esc(TRACKS[state.track].label)}”建立独立入口。正式课程需完成该学科教研、题目审核与地区规则核验后开放。</p><div class="hero-actions"><button class="btn btn-ghost" type="button" data-open-step="0">查看页面结构</button></div></div><aside class="hero-side"><small>当前状态</small><strong>建设中 · 暂未开放</strong><p>不串用数学内容，不生成虚构进度</p></aside></div></section><section class="section grid grid-3"><article class="card"><div class="card-kicker">已建立</div><h2>年级与赛道框架</h2><p>导航、学习阶段和证据类型将保持该赛道的独立结构。</p></article><article class="card"><div class="card-kicker">开放前需要</div><h2>学科教研与题目审核</h2><p>知识结构、示例、练习和评价标准必须由对应学科团队审核。</p></article><article class="card"><div class="card-kicker">当前不会做</div><h2>不借用数学内容填充</h2><p>页面不会显示函数、数论等无关知识，也不会模拟测评或 AI 结果。</p></article></section>`+flowHtml(generic);
+    }
+
+    function renderG1(ex){
+      return subjectNotice()+hero(ex,"知识起点",ex.focus)+`<section class="section grid grid-2"><article class="card"><div class="section-heading"><div><h2>重点知识节点</h2><p>这里只展示知识依赖；讲解、作业和验证属于下方学习流程。</p></div></div>${knowledgeGraphHtml(ex.nodes)}</article><article class="card"><div class="card-kicker">知识如何走向结果</div><h2>${state.track==="competition"?"先懂理论，再证明，再迁移":state.track==="qiangji"?"守住课内，再深化能力":"先理解，再练习，再适配考试"}</h2><ul class="evidence-list"><li><b>前置知识</b><span>${esc(ex.nodes[0])}：确认进入当前节点所需基础</span></li><li><b>当前重点</b><span>${esc(ex.focus)}</span></li><li><b>目标适配</b><span>${esc(ex.regional)}</span></li><li><b>掌握证据</b><span>${esc(ex.evidence)}</span></li></ul></article></section>`+trackWorkbench(ex)+commonCards(ex)+flowHtml(ex);
+    }
+    function renderG2(ex){
+      return subjectNotice()+hero(ex,"能力串联",ex.focus)+`<section class="section"><div class="section-heading"><div><h2>高二学期能力路线</h2><p>结构独立于高一知识课和高三试卷诊断。</p></div></div><div class="route-board"><article class="route-column"><small>已经形成</small><h3>${state.track==="competition"?"理论基础":state.track==="qiangji"?"课内基线":"单章基础"}</h3><ul class="route-list"><li>概念与基础方法</li><li>${state.track==="competition"?"定理与证明表达":"单元任务表达"}</li><li>前置节点证据</li></ul></article><article class="route-column active"><small>当前重点</small><h3>${state.track==="competition"?"专题方法树":state.track==="qiangji"?"能力深化桥":"跨模块串联"}</h3><ul class="route-list"><li>${esc(ex.focus)}</li><li>方法选择与切换</li><li>${state.track==="competition"?"完整证明书写":"综合问题表达"}</li></ul></article><article class="route-column"><small>下一阶段</small><h3>${state.track==="competition"?"套题与复盘":state.track==="qiangji"?"校测能力验证":"阶段能力验证"}</h3><ul class="route-list"><li>${esc(ex.flow[4])}</li><li>${state.track==="competition"?"方法缺口修补":"错因矫正"}</li><li>形成能力档案</li></ul></article></div></section>`+trackWorkbench(ex)+commonCards(ex)+flowHtml(ex);
+    }
+    function renderG3(ex){
+      if(isMvpSlice())return renderMvpHome(ex);
+      const rows=state.track==="gaokao"?["最近试卷 · 示例占位","下一张待完成试卷","地区卷型档案 · 待核验"]:state.track==="qiangji"?["高考基线 · 待测","目标院校 · 暂未确定","校测专题 · 待配置"]:["目标赛事 · 待选择","最近套题 · 待完成","薄弱专题 · 待诊断"];
+      return subjectNotice()+hero(ex,rows[0],ex.focus)+`<section class="section grid grid-2"><article class="card"><div class="section-heading"><div><h2>${state.track==="gaokao"?"试卷中心":state.track==="qiangji"?"目标与测评中心":"赛事与套题中心"}</h2><p>高三从真实任务和证据出发。</p></div></div><div class="paper-stack">${rows.map((r,i)=>`<div class="paper-row"><span class="paper-icon">${i+1}</span><span><strong>${esc(r)}</strong><small>${i===0?"当前首要对象":"等待学生选择或正式数据"}</small></span><span class="tag ${i===0?"tag-track":""}">${i===0?"当前":"待建立"}</span></div>`).join("")}</div></article><article class="card"><div class="card-kicker">证据边界</div><h2>只依据可追溯材料下结论</h2><ul class="evidence-list"><li><b>直接证据</b><span>${state.track==="gaokao"?"题目、作答、批注与评分":state.track==="qiangji"?"高考基线、能力任务与年度要求":"套题解答、证明书写与赛事规则"}</span></li><li><b>待确认判断</b><span>${esc(ex.evidence)}</span></li><li><b>地区或年度规则</b><span>${esc(ex.regional)}</span></li><li><b>下一步</b><span>${esc(ex.recommend)}</span></li></ul></article></section>`+trackWorkbench(ex)+commonCards(ex)+flowHtml(ex);
+    }
+
+    function paperStatusLabel(status){return {uploaded:"已安全保存",extracting:"解析中",extracted:"待人工校正",parse_confirmed:"解析已确认",analyzing:"分析中",analyzed:"分析完成",failed:"处理失败",deleting:"删除中"}[status]||status||"未知状态"}
+    function runtimeCell(label,value,ready){return `<div class="runtime-cell"><small>${esc(label)}</small><b class="${ready?"ok":"wait"}">${esc(value)}</b></div>`}
+    function mvpRuntimeStrip(){
+      const health=runtime.health;
+      return `<div class="runtime-strip">${runtimeCell("数据库",health?.database==="ready"?"已连接":"未就绪",health?.database==="ready")}${runtimeCell("私有文件",health?.storage==="configured"?"已连接":"未就绪",health?.storage==="configured")}${runtimeCell("试卷视觉模型",visionReady()?"已配置":"未配置",visionReady())}${runtimeCell("AI 助教",modelReady()?"已配置":"未配置",modelReady())}</div>`;
+    }
+    function runtimeNotice(){
+      if(runtime.error)return `<div class="mvp-status error"><span>${esc(runtime.error)}</span><button class="btn btn-ghost" type="button" data-refresh-runtime>重试</button></div>`;
+      if(runtime.loading)return `<div class="mvp-status notice"><span>正在读取本地数据库和私有文件状态…</span><b>请稍候</b></div>`;
+      return "";
+    }
+    function paperListHtml(compact=false){
+      if(!runtime.papers.length)return `<div class="empty-content"><strong>还没有试卷</strong><p>上传一份已经去除身份信息的 JPG、PNG 或 PDF，建立第一条真实学习证据。</p></div>`;
+      return `<div class="paper-list">${runtime.papers.map((paper,index)=>`<button class="paper-list-item ${paper.id===runtime.selectedPaperId?"active":""}" type="button" data-select-paper="${esc(paper.id)}"><span class="paper-icon">${index+1}</span><span><strong>${esc(paper.title)}</strong><small>${esc([paper.examYear,paper.paperType,dateText(paper.createdAt)].filter(Boolean).join(" · "))}</small></span><span class="tag ${paper.status==="analyzed"?"tag-success":"tag-track"}">${esc(paperStatusLabel(paper.status))}</span></button>`).join("")}</div>${compact?"":`<div class="card-footer"><span>当前会话共 ${runtime.papers.length} 份；刷新或重启后仍可恢复</span><button class="btn btn-ghost" type="button" data-refresh-runtime>刷新</button></div>`}`;
+    }
+    function renderMvpHome(ex){
+      const current=runtime.paper||runtime.papers.find(paper=>paper.id===runtime.selectedPaperId)||runtime.papers[0];
+      return `${runtimeNotice()}<section class="hero"><div class="hero-grid"><div>${contextTags()}<h1>把一张真实试卷变成下一步行动</h1><p>先安全上传去标识化试卷，再由真实视觉模型提取题目与作答。你确认解析内容后，系统才会生成有题号和原文证据的分析与补弱计划。</p><div class="hero-actions"><button class="btn btn-light" type="button" data-open-step="0">${current?"打开试卷中心":"上传第一份试卷"}</button>${current?'<button class="btn hero-secondary" type="button" data-open-step="1">查看诊断进度</button>':""}</div>${mvpRuntimeStrip()}</div><aside class="hero-side"><small>当前真实状态</small><strong>${current?esc(current.title):"尚无试卷"}</strong><p>${current?esc(paperStatusLabel(current.status))+" · "+esc(dateText(current.updatedAt||current.createdAt)):"文件只进入本地私有存储"}</p></aside></div></section><section class="section grid grid-2"><article class="card"><div class="section-heading"><div><h2>我的试卷</h2><p>只显示当前匿名会话真实保存的数据</p></div></div>${paperListHtml(true)}<div class="paper-actions"><button class="btn btn-primary" type="button" data-open-step="0">管理与上传</button></div></article><article class="card"><div class="card-kicker">阶段 0.5 最小闭环</div><h2>每一步都有真实出口</h2><div class="content-board"><div class="content-row"><span class="index">1</span><span><b>上传与私有保存</b><small>文件校验、D1 元数据、R2 私有对象</small></span><span class="state">${runtime.papers.length?"已有数据":"等待上传"}</span></div><div class="content-row"><span class="index">2</span><span><b>解析与人工确认</b><small>模型提取不是事实，必须由学生确认</small></span><span class="state">${runtime.paper?.currentParseVersion?"已有版本":"等待模型"}</span></div><div class="content-row"><span class="index">3</span><span><b>证据分析与补弱</b><small>结论回到题号、作答或批注</small></span><span class="state">${runtime.paper?.analyses?.some(item=>item.status==="succeeded")?"已有报告":"尚未生成"}</span></div></div></article></section>${flowHtml(ex)}`;
+    }
+
+    function assetPreviewHtml(asset){
+      const meta=`${formatBytes(asset.byteSize)}${asset.pageCount?` · ${asset.pageCount} 页`:""}`;
+      if(String(asset.contentType).startsWith("image/"))return `<article class="asset-card"><a href="${esc(asset.url)}" target="_blank" rel="noopener"><img src="${esc(asset.url)}" alt="${esc(asset.displayName)}" loading="lazy"></a><div class="asset-meta"><strong>${esc(asset.displayName)}</strong><small>${esc(meta)}</small></div></article>`;
+      return `<article class="asset-card"><a class="asset-link" href="${esc(asset.url)}" target="_blank" rel="noopener">打开 PDF 原文件</a><div class="asset-meta"><strong>${esc(asset.displayName)}</strong><small>${esc(meta)}</small></div></article>`;
+    }
+    function selectedPaperHtml(){
+      const paper=runtime.paper;
+      if(!paper)return `<article class="card"><div class="empty-content"><strong>选择或上传试卷</strong><p>右侧会显示原文件、处理状态和后续动作。</p></div></article>`;
+      return `<article class="card"><div class="section-heading"><div><div class="card-kicker">当前试卷</div><h2>${esc(paper.title)}</h2><p>${esc([paper.examYear,paper.paperType,`总分 ${paper.totalScore??"未填写"}`,paper.region].filter(Boolean).join(" · "))}</p></div><span class="tag tag-track">${esc(paperStatusLabel(paper.status))}</span></div><div class="asset-grid">${paper.assets.map(assetPreviewHtml).join("")}</div><div class="paper-actions"><button class="btn btn-primary" type="button" data-open-step="1">进入解析与诊断</button><button class="btn btn-ghost" type="button" data-delete-paper="${esc(paper.id)}">删除试卷及派生数据</button></div><div class="card-footer"><span>创建于 ${esc(dateText(paper.createdAt))}</span><span>解析版本 ${paper.currentParseVersion||0}</span></div></article>`;
+    }
+    function renderPaperCenter(){
+      return `<div class="mvp-shell">${runtimeNotice()}<div class="paper-layout"><div class="step-main"><article class="card"><div class="card-kicker">上传去标识化试卷</div><h2>文件先进入本地私有存储</h2><p>当前 MVP 只开放高三 · 普通高考 · 数学 · 河南。请先遮盖姓名、学校、班级、学号、二维码和联系方式。</p><form class="paper-form" id="paperUploadForm"><div class="form-grid"><label class="form-field full"><span>试卷标题 *</span><input name="title" maxlength="100" required placeholder="例如：2026 年 3 月数学阶段测试"></label><label class="form-field"><span>考试年份</span><input name="examYear" inputmode="numeric" pattern="20[0-9]{2}" maxlength="4" value="2026"></label><label class="form-field"><span>卷型或来源</span><input name="paperType" maxlength="80" placeholder="例如：校内月考 / 全国卷模拟"></label><label class="form-field"><span>考试日期</span><input type="date" name="examDate"></label><label class="form-field"><span>试卷总分</span><input type="number" name="totalScore" min="1" max="1000" step="0.5" value="150"></label></div><label class="file-drop"><input type="file" name="files" accept="image/jpeg,image/png,application/pdf" multiple required><small>支持 JPG、PNG、PDF；原始文件名不会发送给模型，单文件与总量限制由服务端再次校验。</small></label><label class="privacy-check"><input type="checkbox" name="privacyAccepted" value="true" required><span>我已检查试卷内容与标题，并移除姓名、学校、班级、学号、联系方式、二维码等可识别个人身份的信息。</span></label><button class="btn btn-primary" type="submit" ${runtime.busy==="upload"?"disabled":""}>${runtime.busy==="upload"?"正在安全保存…":"上传并保存"}</button></form></article><article class="card"><div class="section-heading"><div><h2>已保存试卷</h2><p>刷新或重启服务后仍可恢复</p></div></div>${paperListHtml()}</article></div>${selectedPaperHtml()}</div></div>`;
+    }
+
+    function parseItemHtml(item){return `<article class="parse-item" data-parse-item="${esc(item.id)}"><div class="parse-item-head"><strong>第 ${esc(item.questionNumber)} 题</strong><span class="tag ${item.reviewStatus==="confirmed"?"tag-success":"tag-warning"}">${item.reviewStatus==="confirmed"?"已确认":item.reviewStatus==="human_corrected"?"已校正":"待校正"}</span></div><div class="form-grid"><label class="form-field full"><span>题目文字</span><textarea name="promptText">${esc(item.promptText||"")}</textarea></label><label class="form-field full"><span>学生作答</span><textarea name="studentAnswer">${esc(item.studentAnswer||"")}</textarea></label><label class="form-field full"><span>教师批注或评分痕迹</span><textarea name="teacherMark">${esc(item.teacherMark||"")}</textarea></label></div><div class="score-fields"><label class="form-field"><span>题号</span><input name="questionNumber" value="${esc(item.questionNumber)}"></label><label class="form-field"><span>得分</span><input name="awardedScore" type="number" step="0.5" min="0" value="${item.awardedScore??""}"></label><label class="form-field"><span>满分</span><input name="maxScore" type="number" step="0.5" min="0" value="${item.maxScore??""}"></label></div><input name="pageNumber" type="hidden" value="${item.pageNumber??""}"></article>`}
+    function latestAnalysis(){return runtime.paper?.analyses?.find(item=>item.status==="succeeded"&&item.result)||null}
+    function renderAnalysisResult(analysis){
+      const result=analysis?.result;if(!result)return "";
+      const findings=Array.isArray(result.findings)?result.findings:[];
+      return `<article class="card"><div class="section-heading"><div><div class="card-kicker">真实模型分析 · ${esc(analysis.provider)} / ${esc(analysis.model)}</div><h2>${esc(result.summary?.headline||"试卷诊断报告")}</h2><p>${esc(result.summary?.overallAssessment||"")}</p></div><span class="tag tag-success">证据已校验</span></div>${result.summary?.limitations?.length?`<div class="mvp-status notice"><span>${esc(result.summary.limitations.join("；"))}</span><b>局限说明</b></div>`:""}<div class="finding-list" style="margin-top:14px">${findings.map(finding=>`<section class="finding"><div class="finding-head"><h3>${esc(finding.title)}</h3><span class="tag priority-${esc(finding.priority)}">${esc(finding.priority)}</span></div><p>${esc(finding.explanation)}</p>${(finding.evidenceRefs||[]).map(ref=>`<div class="evidence-ref"><b>第 ${esc(ref.questionNumber)} 题 · ${esc(ref.field)}</b><br>${esc(ref.quote)}</div>`).join("")}<div class="card-footer"><span>${esc(finding.type)}</span><span>${esc(finding.recommendedAction)}</span></div></section>`).join("")}</div></article>`;
+    }
+    function renderDiagnosisWorkspace(){
+      const paper=runtime.paper;
+      if(!paper)return `<div class="mvp-shell">${runtimeNotice()}<article class="card"><div class="empty-content"><strong>请先选择一份试卷</strong><p>解析和分析只能基于已经安全保存的真实文件。</p><button class="btn btn-primary" type="button" data-open-step="0" style="margin-top:14px">返回试卷中心</button></div></article></div>`;
+      const items=paper.items||[];const confirmed=items.length>0&&items.every(item=>item.reviewStatus==="confirmed");const analysis=latestAnalysis();
+      return `<div class="mvp-shell">${runtimeNotice()}<article class="card"><div class="section-heading"><div><div class="card-kicker">解析状态 · 版本 ${paper.currentParseVersion||0}</div><h2>${esc(paper.title)}</h2><p>模型提取结果必须人工核对；只有确认版本才能进入分析。</p></div><span class="tag ${confirmed?"tag-success":"tag-warning"}">${confirmed?"解析已确认":esc(paperStatusLabel(paper.status))}</span></div>${!visionReady()?'<div class="mvp-status error"><span>真实试卷视觉模型尚未配置。请在项目根目录运行 scripts\\set-zhipu-api-key.ps1，完成后重启本地服务；API Key 不要粘贴到网页或聊天。</span><b>需要本机配置</b></div>':""}${items.length?`<form id="parseReviewForm" class="parse-list" style="margin-top:14px" data-parse-version="${paper.currentParseVersion}">${items.map(parseItemHtml).join("")}<div class="paper-actions"><button class="btn btn-ghost" type="submit" data-parse-action="save" ${runtime.busy?"disabled":""}>保存人工校正</button><button class="btn btn-primary" type="submit" data-parse-action="confirm" ${runtime.busy?"disabled":""}>确认此解析版本</button></div></form>`:`<div class="empty-content" style="margin-top:14px"><strong>尚无解析结果</strong><p>${visionReady()?"继续后，去标识化试卷图片、PDF 或 OCR 文本将发送给智谱 BigModel 处理；标题和原始文件名不会发送。":"配置真实视觉模型后才能开始。"}</p><button class="btn btn-primary" type="button" data-extract-paper="${esc(paper.id)}" ${!visionReady()||runtime.busy?"disabled":""} style="margin-top:14px">${runtime.busy==="extract"?"真实模型解析中…":"确认并开始智谱解析"}</button></div>`}</article>${confirmed&&!analysis?`<article class="card"><div class="card-kicker">下一步</div><h2>基于确认版本生成证据分析</h2><p>分析只把上面确认的题目、作答、批注与得分发送给智谱，不会读取标题或未确认的模型草稿。</p><div class="paper-actions"><button class="btn btn-primary" type="button" data-analyze-paper="${esc(paper.id)}" ${!modelReady()||runtime.busy?"disabled":""}>${runtime.busy==="analysis"?"真实模型分析中…":modelReady()?"生成真实诊断报告":"通用 LLM 尚未配置"}</button></div></article>`:""}${analysis?renderAnalysisResult(analysis):""}</div>`;
+    }
+    function renderPlanWorkspace(){
+      const paper=runtime.paper,analysis=latestAnalysis();const plans=paper?.plans||[];const plan=plans[0];
+      if(!paper||!analysis)return `<article class="card"><div class="empty-content"><strong>还不能生成补弱计划</strong><p>请先完成试卷解析人工确认，并取得一份有证据回链的真实分析报告。</p><button class="btn btn-primary" type="button" data-open-step="1" style="margin-top:14px">查看诊断进度</button></div></article>`;
+      if(!plan)return `<article class="card"><div class="card-kicker">由真实分析生成</div><h2>把诊断结论变成可编辑行动</h2><p>计划项将来自报告中的 nextSteps，并保留对应失分结论键；不会凭空补写学习任务。</p><div class="paper-actions"><button class="btn btn-primary" type="button" data-create-plan="${esc(analysis.id)}" ${runtime.busy?"disabled":""}>${runtime.busy==="plan"?"正在建立计划…":"生成计划草稿"}</button></div></article>`;
+      if(plan.status==="draft")return `<article class="card"><div class="section-heading"><div><div class="card-kicker">计划草稿 · 版本 ${plan.version}</div><h2>确认前可以修改任务表达</h2><p>任务来源仍绑定分析结论；这里调整的是标题、行动说明和验证证据。</p></div><span class="tag tag-warning">待确认</span></div><form id="planEditForm" data-plan-id="${esc(plan.id)}"><label class="form-field"><span>计划标题</span><input name="title" maxlength="160" value="${esc(plan.title)}" required></label><div class="parse-list" style="margin-top:14px">${plan.items.map((item,index)=>`<article class="parse-item" data-plan-edit-item="${esc(item.id)}"><div class="parse-item-head"><strong>行动 ${index+1}</strong><span class="tag">来源 ${esc(item.sourceFindingKey||"报告")}</span></div><div class="form-grid"><label class="form-field full"><span>任务标题</span><input name="title" maxlength="160" value="${esc(item.title)}" required></label><label class="form-field full"><span>行动说明</span><textarea name="instructions" maxlength="2000" required>${esc(item.instructions)}</textarea></label><label class="form-field full"><span>完成验证</span><textarea name="evidenceRequirement" maxlength="1000" required>${esc(item.evidenceRequirement)}</textarea></label></div></article>`).join("")}</div><div class="paper-actions"><button class="btn btn-ghost" type="submit">保存修改</button><button class="btn btn-primary" type="button" data-activate-plan="${esc(plan.id)}">确认并启动计划</button></div></form></article>`;
+      return `<article class="card"><div class="section-heading"><div><div class="card-kicker">${esc(plan.status)} · 版本 ${plan.version}</div><h2>${esc(plan.title)}</h2><p>完成任务时必须留下符合要求的学习证据。</p></div><span class="tag tag-success">${esc(plan.status)}</span></div><div class="content-board">${plan.items.map((item,index)=>`<div class="content-row"><span class="index">${index+1}</span><span><b>${esc(item.title)}</b><small>${esc(item.instructions)} · 验证：${esc(item.evidenceRequirement)}</small>${plan.status==="active"&&item.status!=="completed"?`<form class="planEvidenceForm" data-plan-id="${esc(plan.id)}" data-item-id="${esc(item.id)}" style="margin-top:9px"><label class="form-field"><span>完成证据</span><textarea name="evidence" maxlength="1000" required placeholder="说明完成了什么、哪里能验证，不要填写个人身份信息"></textarea></label><button class="btn btn-primary" type="submit" style="margin-top:7px">提交真实完成记录</button></form>`:""}</span><span class="state">${item.status==="completed"?"已完成":esc(item.status)}</span></div>`).join("")}</div><div class="paper-actions">${plan.status==="completed"?'<button class="btn btn-primary" type="button" data-open-step="4">进入再测验证</button>':'<button class="btn btn-ghost" type="button" data-archive>查看学习记录</button>'}</div></article>`;
+    }
+    function catalogQuestions(){return Array.isArray(runtime.catalog?.questions)?runtime.catalog.questions:[]}
+    function questionOptions(question){
+      try{const options=JSON.parse(question?.optionsJson||"[]");return Array.isArray(options)?options.filter(option=>option&&typeof option.id==="string"&&typeof option.text==="string"):[]}
+      catch(error){return []}
+    }
+    function latestPlan(){return runtime.paper?.plans?.[0]||null}
+    function hasPracticeAttempt(questionId){return runtime.records.some(record=>record.type==="practice.attempt"&&record.resourceId===questionId)}
+    function practiceResultHtml(result){
+      if(!result)return "";
+      return `<div class="mvp-status ${result.isCorrect?"success":"error"}" style="margin-top:14px"><span><b>${result.isCorrect?"作答正确":"需要订正"}</b><br>${esc(result.explanation||"")}<br>${esc(result.nextAction||"")}</span><b>${esc(result.completionMode||"")}</b></div>`;
+    }
+    function renderPracticeWorkspace(mode){
+      const plan=latestPlan();const questions=catalogQuestions();const practice=questions.find(question=>question.id==="q-gaokao-monotonicity-v1")||questions[0];const retest=questions.find(question=>question.id==="q-gaokao-monotonicity-retest-v1")||questions.find(question=>question.id!==practice?.id);const isRetest=mode==="retest";const question=isRetest?retest:practice;const result=isRetest?runtime.retestResult:runtime.practiceResult;
+      if(!plan||!["active","completed"].includes(plan.status))return `<article class="card"><div class="empty-content"><strong>请先确认并启动真实补弱计划</strong><p>专项练习必须有诊断和计划来源，不能脱离试卷证据直接伪装成个性化推荐。</p><button class="btn btn-primary" type="button" data-open-step="2" style="margin-top:14px">返回补弱计划</button></div></article>`;
+      if(isRetest&&(!practice||!hasPracticeAttempt(practice.id)))return `<article class="card"><div class="empty-content"><strong>完成专项练习后再进入再测</strong><p>再测使用同一能力目标下的不同审核题，只有数据库中存在前一题作答记录才会开放。</p><button class="btn btn-primary" type="button" data-open-step="3" style="margin-top:14px">进入专项练习</button></div></article>`;
+      if(!question)return `<article class="card"><div class="empty-content"><strong>审核题目尚未就绪</strong><p>本页不会临时生成或伪造题目；请检查本地内容迁移是否已经完成。</p><button class="btn btn-ghost" type="button" data-refresh-runtime style="margin-top:14px">重新读取题库</button></div></article>`;
+      const options=questionOptions(question);if(!runtime.practiceStartedAt[question.id])runtime.practiceStartedAt[question.id]=Date.now();
+      return `<article class="card"><div class="section-heading"><div><div class="card-kicker">${isRetest?"同目标新题再测":"审核题库专项练习"}</div><h2>${isRetest?"用陌生题验证是否真正迁移":"完成一次可追溯作答"}</h2><p>${isRetest?"这不是原题重做；当前首批使用函数单调性同目标新题。":"题目来自本地审核题库，结果由服务端规则判定并写入 D1。"}</p></div><span class="tag tag-success">内容版本 ${esc(question.version)}</span></div><form class="practiceForm" data-practice-mode="${mode}" data-question-id="${esc(question.id)}"><fieldset class="question-fieldset"><legend>${esc(question.prompt)}</legend><div class="option-list">${options.map(option=>`<label class="option-choice"><input type="radio" name="answer" value="${esc(option.id)}" required><span><b>${esc(option.id.toUpperCase())}</b> ${esc(option.text)}</span></label>`).join("")}</div></fieldset><label class="form-field" style="margin-top:14px"><span>你的判断过程（可选，但建议填写）</span><textarea name="reasoning" maxlength="1200" placeholder="写下对称轴、区间位置或判断依据；不要填写个人身份信息"></textarea></label><div class="paper-actions"><button class="btn btn-primary" type="submit" ${runtime.busy==="practice"||runtime.busy==="retest"?"disabled":""}>${runtime.busy===mode?"正在保存并判定…":isRetest?"提交再测":"提交专项练习"}</button><button class="btn btn-ghost" type="button" data-archive>查看学习记录</button></div></form>${practiceResultHtml(result)}</article><article class="card"><div class="card-kicker">真实性边界</div><h2>${isRetest?"再测只证明本题表现":"练习记录不等于正式掌握"}</h2><p>平台保存题目版本、学生答案、判断过程、用时和服务端判定。单次正确不会自动生成成绩预测；后续全面版本需要更多不同表征证据。</p></article>`;
+    }
+    function renderMvpStep(index,ex){
+      const label=ex.nav[index];const content=index===0?renderPaperCenter():index===1?renderDiagnosisWorkspace():index===2?renderPlanWorkspace():index===3?renderPracticeWorkspace("practice"):renderPracticeWorkspace("retest");
+      return `${contextTags()}<header class="step-header"><div><div class="card-kicker">阶段 0.5 本地真实 MVP · 第 ${index+1} 步</div><h1>${esc(label)}</h1><p>${index===0?"上传、恢复和删除均由本地 D1/R2 提供。":index===1?"解析先人工确认，分析结论必须引用题目证据。":index===2?"计划从真实分析生成，并由学生确认。":"只记录真实完成结果。"}</p></div><div class="step-actions"><button class="btn btn-ghost" type="button" data-go-home>返回首页</button>${index>0?`<button class="btn btn-ghost" type="button" data-open-step="${index-1}">上一步</button>`:""}${nextStepButton(index,ex)}</div></header>${content}${stageGateHtml(index,ex)}${flowHtml(ex)}`;
+    }
+
+    function renderHome(){
+      activeStep=null;const ex=experience();
+      $("stepView").hidden=true;$("homeView").hidden=false;
+      $("homeView").innerHTML=state.subject!=="数学"?renderSubjectPlaceholder(ex):state.grade==="g1"?renderG1(ex):state.grade==="g2"?renderG2(ex):renderG3(ex);
+      renderNav();updateAiContext();syncRuntimeChrome();window.scrollTo(0,0);
+    }
+    function contentRows(rows){return `<div class="content-board">${rows.map((row,i)=>`<div class="content-row"><span class="index">${i+1}</span><span><b>${esc(row[0])}</b><small>${esc(row[1])}</small></span><span class="state">${esc(row[2]||"结构已建立")}</span></div>`).join("")}</div>`}
+    function stepVisual(kind,ex,label,core){
+      const nodes=ex.nodes||[ex.flow[0],ex.flow[1],ex.focus,ex.flow[3],ex.flow[4]];
+      if(kind==="graph") return `<article class="card"><div class="card-kicker">知识与先修关系</div><h2>${esc(label)}不是学习步骤列表</h2><p>节点表示知识依赖；当前只突出本轮需要看到的重点。</p>${knowledgeGraphHtml(nodes)}</article>`;
+      if(["paper","diagnosis","baseline","target"].includes(kind)){
+        const data=kind==="paper"?[["材料入口","选择试卷、套题或正式任务"],["上下文核对","年份、卷型、赛事或院校要求"],["证据完整性","题目、作答、批注或评分"]]:kind==="diagnosis"?[["知识缺口","等待具体题目或测评证据"],["方法缺口","等待解题过程与选择依据"],["表达缺口","等待步骤、证明或书写证据"]]:kind==="target"?[["目标对象",state.primary],["适用要求",state.secondary],["当前差距","等待正式测评与年度来源"]]:[["基础底盘","课内知识与基本方法"],["能力维度","推理、探究与表达"],["判断依据","等待正式任务形成证据"]];
+        return `<article class="card"><div class="card-kicker">${kind==="paper"?"材料与任务中心":kind==="diagnosis"?"证据诊断框架":kind==="target"?"目标配置":"能力基线"}</div><h2>${esc(label)}：先建立可靠输入</h2><p>没有正式材料时保持空状态，不生成分数、掌握度或结论。</p><div class="metric-grid" style="margin-top:16px">${data.map(item=>`<div class="metric"><small>${esc(item[0])}</small><b>${esc(item[1])}</b><p>当前状态：等待真实或经标识的合成材料</p></div>`).join("")}</div><div class="empty-content" style="margin-top:14px"><strong>尚无可分析材料</strong><p>当前只是原型；真实数据录入、分析与持久化是阶段 0.5 的必做能力。</p></div></article>`;
+      }
+      if(["route","ability","method","plan","schedule"].includes(kind)){
+        const titles=kind==="plan"?["优先处理","本轮行动","验证出口"]:kind==="schedule"?["时间节点","训练安排","风险检查"]:kind==="method"?["理论入口","方法主干","迁移出口"]:kind==="ability"?["课内基线","能力深化","目标适配"]:["已有基础","当前连接","阶段检查"];
+        return `<article class="card"><div class="card-kicker">${esc(label)}工作台</div><h2>把“${esc(core)}”拆成可检查的三段</h2><div class="route-board" style="margin-top:16px">${titles.map((title,i)=>`<div class="route-column ${i===1?"active":""}"><small>${i===0?"起点":i===1?"当前":"下一步"}</small><h3>${esc(title)}</h3><ul class="route-list"><li>${i===0?esc(ex.focus):i===1?esc(ex.task):esc(ex.recommend)}</li><li>${i===1?"完成后必须留下证据":"正式规则与内容待审核"}</li></ul></div>`).join("")}</div></article>`;
+      }
+      if(["lecture","theory","example","proof","inquiry"].includes(kind)){
+        const rows=kind==="theory"?[["定义与边界","先说清对象、条件和反例"],["直觉解释","用图形、类比或小例子建立理解"],["定理与证明","区分已知、引理、推导与结论"],["回到题目","识别定理在题目中的使用条件"]]:kind==="proof"?[["命题拆解","明确已知、目标和量词"],["引理选择","说明为什么需要该工具"],["证明装配","保持每一步可追溯"],["严谨性检查","检查遗漏、循环与边界"]]:kind==="inquiry"?[["提出问题","从课内概念产生可验证问题"],["形成猜想","说明观察与反例"],["尝试论证","记录成功和失败路径"],["表达结论","区分结论、条件和未知"]]:kind==="example"?[["识别对象","把题目条件对应到理论"],["选择方法","说明为何选择当前路径"],["完整解答","保留关键推导与表达"],["变式回看","改变条件后重新判断"]]:[["概念原话","明确对象、条件与符号"],["通俗解释","用直观语言建立第一层理解"],["典型例子","从正例与反例确认边界"],["理解检查","不用背诵替代理解"]];
+        return `<article class="card"><div class="card-kicker">${esc(label)}内容结构</div><h2>${esc(ex.focus)}</h2><p>正式内容将按以下结构逐项审核后发布。</p><div style="margin-top:16px">${contentRows(rows)}</div></article>`;
+      }
+      if(["practice","transfer","retest","assessment","review"].includes(kind)){
+        const rows=kind==="transfer"?[["同概念变式","改变表示方式，不改变核心目标"],["地区适配题","绑定地区、年份和卷型后开放"],["陌生情境题","检验是否能够独立迁移"]]:kind==="retest"?[["同目标新题","避免原题记忆冒充掌握"],["独立完成","不使用上一轮提示"],["证据对照","与原失分点逐项比较"]]:kind==="assessment"?[["任务证据","作业、测评或完整解答"],["标准对照","按赛道目标分别判断"],["下一轮决策","继续、回补或进入迁移"]]:kind==="review"?[["回到原题","再次说明关键断点"],["提炼方法","记录适用条件和常见误用"],["安排迁移","选择下一道陌生问题"]]:[["基础层","确认概念、定义和基本方法"],["方法层","识别条件并选择解题路径"],["迁移层","在变化情境中独立完成"]];
+        return `<article class="card"><div class="card-kicker">${esc(label)}任务结构</div><h2>不以刷题数量代替学习结果</h2><p>每一层都要明确目标、提交物和判断证据。</p><div style="margin-top:16px">${contentRows(rows.map(row=>[...row,"等待内容审核"]))}</div></article>`;
+      }
+      return `<article class="card"><div class="card-kicker">当前页面框架</div><h2>${esc(label)}</h2><p>${esc(ex.task)}</p>${contentRows([["理解当前对象",ex.focus],["完成对应活动",core],["形成下一步依据",ex.recommend]])}</article>`;
+    }
+    function statusAside(){return `<aside class="card"><div class="card-kicker">当前页面状态</div><h2>内容与能力边界</h2><div class="status-list"><div class="status-row"><span>页面原型</span><b class="tag tag-success">已建立</b></div><div class="status-row"><span>数学内容</span><b class="tag tag-warning">首批建设</b></div><div class="status-row"><span>地区/年度规则</span><b class="tag tag-warning">待核验</b></div><div class="status-row"><span>真实 LLM</span><b class="tag">0.5 必做</b></div></div><div class="empty-content" style="margin-top:17px"><strong>不模拟成功</strong><p>课程、测评、推荐和 AI 未接入时保持真实空状态。</p></div></aside>`}
+    function renderStep(index){
+      index=Number(index);if(!Number.isInteger(index)||index<0||index>=experience().nav.length)return;
+      if(!stageIsUnlocked(index)){toast("请先完成当前阶段，后续学习尚未解锁");return}
+      activeStep=index;const ex=experience(),label=ex.nav[index],core=ex.flow[Math.min(index,ex.flow.length-1)],next=ex.flow[Math.min(index+1,ex.flow.length-1)];
+      $("homeView").hidden=true;$("stepView").hidden=false;
+      if(isMvpSlice()){
+        $("stepView").innerHTML=renderMvpStep(index,ex);
+        renderNav();updateAiContext();syncRuntimeChrome();window.scrollTo(0,0);return;
+      }
+      const unavailable=state.subject!=="数学";
+      if(unavailable){
+        const genericFlow=state.track==="gaokao"?["知识目标","基础讲解","典型题型","分层练习","地区适配","阶段验证"]:state.track==="qiangji"?["课内基础","能力深化","推理探究","综合任务","目标适配","能力档案"]:["前置基础","核心理论","典型方法","分层作业","方法复盘","赛事迁移"];
+        $("stepView").innerHTML=`${contextTags()}<header class="step-header"><div><div class="card-kicker">${esc(ex.home)} · 页面结构</div><h1>${esc(label)}</h1><p>${esc(contextText())}</p></div><div class="step-actions"><button class="btn btn-ghost" type="button" data-go-home>返回首页</button>${index>0?'<button class="btn btn-ghost" type="button" data-open-step="'+(index-1)+'">上一步</button>':''}${nextStepButton(index,ex)}</div></header>${subjectNotice()}<div class="step-layout"><article class="card"><div class="card-kicker">${esc(state.subject)} · 建设中</div><h2>本页只保留“${esc(label)}”的功能位置</h2><p>正式内容待该学科教研完成。此处不会显示数学知识、题目、进度或分析结果。</p><div style="margin-top:16px">${contentRows([["页面目标",genericFlow[Math.min(index,genericFlow.length-1)],"结构已建立"],["内容来源","对应学科教研审核","尚未开放"],["评价证据","对应赛道的独立标准","尚未开放"]])}</div></article><aside class="card"><div class="card-kicker">开放条件</div><h2>内容审核完成后开放</h2><p>需补齐知识结构、题目、解析、评价标准和地区/年度来源。</p></aside></div>${stageGateHtml(index,ex)}${flowHtml({...ex,flow:genericFlow})}`;
+      }else{
+        $("stepView").innerHTML=`${contextTags()}<header class="step-header"><div><div class="card-kicker">${esc(ex.home)} · 第 ${index+1} 步</div><h1>${esc(label)}</h1><p>${esc(contextText())}</p></div><div class="step-actions"><button class="btn btn-ghost" type="button" data-go-home>返回首页</button>${index>0?'<button class="btn btn-ghost" type="button" data-open-step="'+(index-1)+'">上一步</button>':''}${nextStepButton(index,ex)}</div></header><div class="step-layout"><div class="step-main"><article class="card step-task"><div class="card-kicker">本页核心任务</div><h2>${esc(label)}：围绕“${esc(core)}”形成可核验证据</h2><p>${esc(ex.task)}</p><ul class="check-list"><li><span>1</span><div><b>明确输入</b><br>知识、题目、目标或正式任务必须有来源。</div></li><li><span>2</span><div><b>完成本页活动</b><br>${esc(ex.focus)}</div></li><li><span>3</span><div><b>决定下一步</b><br>进入“${esc(next)}”前说明推荐原因。</div></li></ul></article>${stepVisual(ex.kinds[index],ex,label,core)}</div>${statusAside()}</div>${stageGateHtml(index,ex)}${flowHtml(ex)}`;
+      }
+      renderNav();updateAiContext();syncRuntimeChrome();window.scrollTo(0,0);
+    }
+    function renderArchive(){
+      activeStep="archive";const ex=experience();
+      $("homeView").hidden=true;$("stepView").hidden=false;
+      if(isMvpSlice()){
+        const records=runtime.records||[];
+        $("stepView").innerHTML=`${contextTags()}<header class="step-header"><div><div class="card-kicker">本地真实学习时间线</div><h1>学习档案</h1><p>这里只显示由数据库记录的上传、解析、分析、计划和练习事件。</p></div><div class="step-actions"><button class="btn btn-ghost" type="button" data-go-home>返回首页</button><button class="btn btn-ghost" type="button" data-refresh-runtime>刷新</button></div></header>${runtimeNotice()}<div class="step-layout"><div class="step-main"><article class="card"><div class="section-heading"><div><h2>真实学习记录</h2><p>刷新或重启服务后仍可恢复</p></div><span class="tag tag-success">D1 持久化</span></div>${records.length?`<div class="content-board">${records.map((record,index)=>`<div class="content-row"><span class="index">${index+1}</span><span><b>${esc(record.title)}</b><small>${esc([record.paperTitle,record.detail,dateText(record.createdAt)].filter(Boolean).join(" · "))}</small>${record.evidence?`<div class="evidence-ref"><b>提交证据</b><br>${esc(record.evidence)}</div>`:""}</span><span class="state">${esc(record.type)}</span></div>`).join("")}</div>`:'<div class="empty-content"><strong>尚无学习记录</strong><p>完成真实上传、解析、分析或计划任务后，事件会写入这里。</p></div>'}</article></div><aside class="card"><div class="card-kicker">数据边界</div><h2>记录事件，不伪造掌握率</h2><p>时间线说明做过什么、证据在哪里；不根据少量行为自动生成提分预测或正式成绩。</p><div class="paper-actions"><button class="btn btn-primary" type="button" data-open-step="0">进入试卷中心</button></div></aside></div>`;
+        renderNav();updateAiContext();syncRuntimeChrome();window.scrollTo(0,0);return;
+      }
+      const records=state.track==="gaokao"?[["知识与题型证据","作业、试卷题目与再测结果"],["失分与评分证据","作答步骤、批注与评分位置"],["地区适配记录","地区、年份、卷型与来源版本"]]:state.track==="qiangji"?[["课内基线证据","高考基础与基本方法"],["能力发展证据","推理、探究和表达过程"],["目标差距记录","院校年度要求与校测任务"]]:[["理论理解证据","定义、定理与适用条件"],["证明与书写证据","完整推导、引理和严谨性"],["方法迁移证据","题单、套题与回题复盘"]];
+      const subjectOpen=state.subject==="数学";
+      $("stepView").innerHTML=`${contextTags()}<header class="step-header"><div><div class="card-kicker">跨页面稳定入口</div><h1>学习档案</h1><p>${esc(contextText())}</p></div><div class="step-actions"><button class="btn btn-ghost" type="button" data-go-home>返回首页</button></div></header>${subjectOpen?"":subjectNotice()}<div class="step-layout"><div class="step-main"><article class="card"><div class="card-kicker">${esc(TRACKS[state.track].label)} · 证据结构</div><h2>档案记录“为什么这样判断”，不只显示百分比</h2><p>${subjectOpen?"当前仅建立档案结构；正式记录必须来自作业、试卷、测评或经审核任务。":"该学科尚未开放，因此不会生成任何掌握记录。"}</p><div style="margin-top:16px">${contentRows(records.map(row=>[...row,subjectOpen?"等待真实证据":"学科未开放"]))}</div></article><article class="card"><div class="card-kicker">学生控制</div><h2>查看来源、调整推荐、区分学习场景</h2><ul class="evidence-list"><li><b>证据来源</b><span>每条判断都应能回到具体题目、作答、任务或教师反馈。</span></li><li><b>推荐说明</b><span>说明推荐原因，并允许学生返回修改目标与上下文。</span></li><li><b>数据边界</b><span>个人自主学习与学校课堂学习分开授权，不默认互相开放。</span></li></ul></article></div><aside class="card"><div class="card-kicker">当前状态</div><h2>尚未形成正式学习记录</h2><div class="empty-content"><strong>等待阶段 0.5 接入</strong><p>当前原型不用 localStorage 伪造进度、掌握度或学习成效。</p></div></aside></div>`;
+      renderNav();updateAiContext();syncRuntimeChrome();window.scrollTo(0,0);
+    }
+
+    function applyContext(field,value){
+      if(state[field]===value) return;
+      state[field]=value;
+      if(field==="grade"||field==="track") state.stage=stagesFor()[0];
+      if(field==="track"){state.primary=TRACKS[value].primaries[0];state.secondary=TRACKS[value].secondaries[0]}
+      runtime.learningProgress=null;runtime.learningError=null;
+      document.documentElement.style.setProperty("--track",TRACKS[state.track].color);
+      renderSelectors();saveState();renderHome();if(isMvpSlice())refreshRuntime();else refreshLearningProgress();
+    }
+    function updateAiContext(){$("aiContext").textContent=contextText()+" · "+(activeStep===null?experience().home:activeStep==="archive"?"学习档案":experience().nav[activeStep])}
+    function tutorSection(){return activeStep===1?"report":activeStep===2?"roadmap":activeStep===3||activeStep===4?"practice":"ai"}
+    function tutorQuestionId(){const questions=catalogQuestions();return activeStep===4?(questions.find(question=>question.id==="q-gaokao-monotonicity-retest-v1")?.id):activeStep===3?(questions.find(question=>question.id==="q-gaokao-monotonicity-v1")?.id):undefined}
+
+    function parseReviewPayload(form){
+      return [...form.querySelectorAll("[data-parse-item]")].map(container=>{
+        const value=name=>container.querySelector(`[name="${name}"]`)?.value?.trim()||null;
+        const number=name=>{const raw=value(name);return raw===null?null:Number(raw)};
+        return {id:container.dataset.parseItem,questionNumber:value("questionNumber")||"",promptText:value("promptText")||"",studentAnswer:value("studentAnswer"),teacherMark:value("teacherMark"),awardedScore:number("awardedScore"),maxScore:number("maxScore"),pageNumber:number("pageNumber")};
+      });
+    }
+
+    async function runPaperAction(kind,operation,successMessage){
+      runtime.busy=kind;runtime.error=null;renderCurrent();
+      try{await operation();if(successMessage)toast(successMessage)}
+      catch(error){runtime.error=error.message||"操作失败。"}
+      finally{runtime.busy=null;await refreshRuntime()}
+    }
+
+    document.addEventListener("click",async event=>{
+      const target=event.target instanceof Element?event.target:null;if(!target) return;
+      if(target.closest("[data-refresh-learning]")){await refreshLearningProgress();return}
+      const refresh=target.closest("[data-refresh-runtime]");if(refresh){await refreshRuntime();return}
+      const paperSelect=target.closest("[data-select-paper]");if(paperSelect){await selectPaper(paperSelect.dataset.selectPaper);return}
+      const paperDelete=target.closest("[data-delete-paper]");if(paperDelete){if(!confirm("确认删除这份试卷、原文件、解析、报告和计划吗？此操作不能撤销。"))return;await runPaperAction("delete",()=>apiRequest(`/api/papers/${encodeURIComponent(paperDelete.dataset.deletePaper)}`,{method:"DELETE"}),"试卷及派生数据已删除");return}
+      const extract=target.closest("[data-extract-paper]");if(extract){if(!confirm("去标识化试卷图片、PDF 或 OCR 文本将发送给智谱 BigModel 处理。请确认材料不含姓名、学校、班级、学号、联系方式或二维码后继续。"))return;await runPaperAction("extract",()=>apiRequest(`/api/papers/${encodeURIComponent(extract.dataset.extractPaper)}/extract`,{method:"POST"}),"真实模型解析完成，请人工核对");return}
+      const analyze=target.closest("[data-analyze-paper]");if(analyze){await runPaperAction("analysis",()=>apiRequest(`/api/papers/${encodeURIComponent(analyze.dataset.analyzePaper)}/analysis`,{method:"POST"}),"真实试卷分析已完成");return}
+      const createPlan=target.closest("[data-create-plan]");if(createPlan){await runPaperAction("plan",()=>apiRequest("/api/study-plans",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({paperId:runtime.paper?.id,analysisId:createPlan.dataset.createPlan})}),"补弱计划草稿已生成");return}
+      const activatePlan=target.closest("[data-activate-plan]");if(activatePlan){await runPaperAction("plan",()=>apiRequest(`/api/study-plans/${encodeURIComponent(activatePlan.dataset.activatePlan)}`,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"activate"})}),"补弱计划已启动");return}
+      const grade=target.closest("#gradeSelector button[data-grade]");if(grade){applyContext("grade",grade.dataset.grade);return}
+      const track=target.closest("#trackSelector button[data-track]");if(track){applyContext("track",track.dataset.track);return}
+      const step=target.closest("[data-step],[data-open-step]");if(step){const index=Number(step.dataset.step??step.dataset.openStep);if(!stageIsUnlocked(index)){toast("请先完成当前阶段，后续学习尚未解锁");return}renderStep(index);return}
+      if(target.closest("[data-archive]")){renderArchive();return}
+      if(target.closest("[data-home],[data-go-home]")){renderHome();return}
+      if(target.closest("[data-scroll-flow]")){document.querySelector("#homeView:not([hidden]) [data-learning-flow],#stepView:not([hidden]) [data-learning-flow]")?.scrollIntoView({behavior:"auto",block:"start"});return}
+    });
+    document.addEventListener("submit",async event=>{
+      const form=event.target;if(!(form instanceof HTMLFormElement))return;
+      if(form.classList.contains("stageCompletionForm")){
+        event.preventDefault();const data=new FormData(form);await completeLearningStage(Number(form.dataset.stageIndex),String(data.get("evidence")||"").trim());return;
+      }
+      if(form.id==="paperUploadForm"){
+        event.preventDefault();const data=new FormData(form);data.set("grade","高三");data.set("track","gaokao");data.set("subject","math");data.set("region","河南");
+        if(platformServiceOrderId)data.set("platformServiceOrderId",platformServiceOrderId);
+        await runPaperAction("upload",async()=>{const result=await apiRequest("/api/papers",{method:"POST",body:data});runtime.selectedPaperId=result.paper.id},"试卷已保存到本地私有存储");return;
+      }
+      if(form.id==="parseReviewForm"){
+        event.preventDefault();const action=event.submitter?.dataset.parseAction||"save";const payload={parseVersion:Number(form.dataset.parseVersion),action,items:parseReviewPayload(form)};
+        await runPaperAction("review",()=>apiRequest(`/api/papers/${encodeURIComponent(runtime.paper.id)}/extract`,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)}),action==="confirm"?"解析版本已确认":"人工校正已保存");
+        return;
+      }
+      if(form.classList.contains("planEvidenceForm")){
+        event.preventDefault();const evidence=new FormData(form).get("evidence");
+        await runPaperAction("plan",()=>apiRequest(`/api/study-plans/${encodeURIComponent(form.dataset.planId)}/items/${encodeURIComponent(form.dataset.itemId)}/complete`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({evidence})}),"计划任务已写入学习记录");
+        return;
+      }
+      if(form.id==="planEditForm"){
+        event.preventDefault();const itemValues=[...form.querySelectorAll("[data-plan-edit-item]")].map(item=>({id:item.dataset.planEditItem,title:item.querySelector('[name="title"]').value.trim(),instructions:item.querySelector('[name="instructions"]').value.trim(),evidenceRequirement:item.querySelector('[name="evidenceRequirement"]').value.trim()}));
+        const title=form.querySelector(':scope > .form-field [name="title"]').value.trim();
+        await runPaperAction("plan",()=>apiRequest(`/api/study-plans/${encodeURIComponent(form.dataset.planId)}`,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"update",title,items:itemValues})}),"计划草稿已保存");
+        return;
+      }
+      if(form.classList.contains("practiceForm")){
+        event.preventDefault();const formData=new FormData(form);const mode=form.dataset.practiceMode==="retest"?"retest":"practice";const questionId=form.dataset.questionId;const startedAt=runtime.practiceStartedAt[questionId]||Date.now();
+        const payload={questionId,pathKey:"高三:gaokao:math",paperId:runtime.paper?.id,studyPlanId:latestPlan()?.id,answer:String(formData.get("answer")||""),reasoning:String(formData.get("reasoning")||"").trim(),hintLevel:0,durationSeconds:Math.max(0,Math.min(7200,Math.round((Date.now()-startedAt)/1000))),...(platformServiceOrderId?{platformServiceOrderId}:{})};
+        runtime.busy=mode;runtime.error=null;renderCurrent();
+        try{const response=await apiRequest("/api/practice/attempts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});if(mode==="retest")runtime.retestResult=response.result;else runtime.practiceResult=response.result;runtime.practiceStartedAt[questionId]=Date.now();toast(mode==="retest"?"再测结果已写入学习记录":"专项练习结果已写入学习记录")}
+        catch(error){runtime.error=error.message||"作答提交失败。"}
+        finally{runtime.busy=null;await refreshRuntime({render:false});renderCurrent()}
+        return;
+      }
+    });
+    $("homeLink").addEventListener("click",event=>{event.preventDefault();renderHome()});
+    $("stageSelect").addEventListener("change",event=>applyContext("stage",event.target.value));
+    $("subjectSelect").addEventListener("change",event=>applyContext("subject",event.target.value));
+    $("regionSelect").addEventListener("change",event=>applyContext("region",event.target.value));
+    $("primarySelect").addEventListener("change",event=>applyContext("primary",event.target.value));
+    $("secondarySelect").addEventListener("change",event=>applyContext("secondary",event.target.value));
+
+    const aiFab=$("aiFab"),aiPanel=$("aiPanel"),aiClose=$("aiClose"),aiInput=$("aiInput"),aiSend=$("aiSend");
+    const aiBackground=[...document.body.children].filter(element=>element!==aiPanel&&element.tagName!=="SCRIPT");
+    function setAi(open){
+      aiPanel.hidden=!open;aiFab.setAttribute("aria-expanded",String(open));
+      aiBackground.forEach(element=>open?element.setAttribute("inert",""):element.removeAttribute("inert"));
+      if(open)(aiInput.disabled?aiClose:aiInput).focus();else aiFab.focus();
+    }
+    function syncAiPanel(){
+      const ready=isMvpSlice()&&modelReady();const checking=isMvpSlice()&&!runtime.health;
+      $("aiStatusLabel").textContent=ready?"真实模型已配置":checking?"正在检查模型":"模型尚未配置";
+      aiInput.disabled=!ready||runtime.busy==="ai";aiSend.disabled=!ready||runtime.busy==="ai";aiSend.textContent=runtime.busy==="ai"?"真实模型思考中…":ready?"发送给智谱模型":"模型未配置";
+      $("aiHelp").textContent=ready?"问题和所选已确认学习材料会发送给智谱并保留运行记录；请勿输入姓名、学校、电话等身份信息。":"请在 test 目录运行 scripts\\set-zhipu-api-key.ps1 并重启测试服务；不要把 API Key 粘贴到网页或聊天。失败会直接显示，不会生成模拟回答。";
+      const transcript=$("aiTranscript");transcript.hidden=runtime.aiMessages.length===0;transcript.innerHTML=runtime.aiMessages.map(message=>`<div class="ai-message ${esc(message.role)}">${esc(message.text)}${message.sources?.length?`<small>依据：${esc(message.sources.map(source=>`${source.type} ${source.id}`).join(" · "))}</small>`:""}</div>`).join("");
+    }
+    async function sendAiQuestion(){
+      const message=aiInput.value.trim();if(!message||runtime.busy)return;
+      runtime.aiMessages.push({role:"user",text:message});runtime.busy="ai";aiInput.value="";syncAiPanel();
+      try{
+        const analysis=latestAnalysis(),plan=latestPlan();
+        const result=await apiRequest("/api/ai/tutor",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message,mode:"socratic",context:{grade:"高三",track:"gaokao",subject:"math",region:"河南",section:tutorSection(),stageId:typeof activeStep==="number"?String(activeStep+1):undefined,questionId:tutorQuestionId(),paperId:runtime.paper?.id,analysisId:analysis?.id,planId:plan?.id}})});
+        const feedback=result.feedback;const parts=[...(feedback.strengths||[]),...(feedback.gaps||[]).map(gap=>gap.explanation),feedback.nextAction?.text].filter(Boolean);runtime.aiMessages.push({role:"assistant",text:parts.join("；")||"模型已返回，但没有可展示的反馈。",sources:result.provenance?.sourceRefs||[]});
+      }catch(error){runtime.aiMessages.push({role:"error",text:error.message||"真实模型调用失败。"})}
+      finally{runtime.busy=null;syncAiPanel()}
+    }
+    aiFab.addEventListener("click",()=>setAi(aiPanel.hidden));aiClose.addEventListener("click",()=>setAi(false));aiSend.addEventListener("click",sendAiQuestion);aiInput.addEventListener("keydown",event=>{if(event.key==="Enter"&&!event.shiftKey){event.preventDefault();sendAiQuestion()}});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!aiPanel.hidden)setAi(false);if(event.key==="Tab"&&!aiPanel.hidden){const focusable=[aiClose,aiInput,aiSend].filter(element=>!element.disabled);const current=focusable.indexOf(document.activeElement);const next=event.shiftKey?(current<=0?focusable.length-1:current-1):(current===focusable.length-1?0:current+1);event.preventDefault();focusable[next].focus()}});
+
+    document.documentElement.style.setProperty("--track",TRACKS[state.track].color);
+    renderSelectors();saveState();renderHome();if(isMvpSlice())refreshRuntime();else refreshLearningProgress();
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+.knowledge-graph{margin-top:16px;border:1px solid var(--line);border-radius:18px;background:#f8fafc;overflow:hidden}
+.knowledge-graph__toolbar{display:flex;align-items:center;justify-content:flex-end;gap:7px;padding:9px 10px;border-bottom:1px solid var(--line);background:#fff}
+.graph-tool{display:grid;place-items:center;min-width:34px;height:32px;padding:0 9px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink-2);font-size:16px;font-weight:800}
+.graph-tool:hover{border-color:var(--track);color:var(--track);background:color-mix(in srgb,var(--track) 5%,white)}
+.graph-scale{min-width:48px;text-align:center;color:var(--ink-3);font-size:10px;font-weight:800}
+.graph-help{margin-right:auto;color:var(--ink-3);font-size:9px}
+.knowledge-map-viewport{max-width:100%;min-height:322px;overflow:auto;background:radial-gradient(circle at center,color-mix(in srgb,var(--track) 7%,white),#fff 60%);overscroll-behavior:contain}
+.knowledge-map-viewport:focus-visible{outline:3px solid color-mix(in srgb,var(--track) 25%,transparent);outline-offset:-3px}
+.knowledge-map-space{width:720px;height:320px}
+.knowledge-map-canvas.knowledge-map{width:720px;height:320px;min-height:320px;border:0;border-radius:0;transform:scale(1);transform-origin:top left;transition:transform .14s ease}
+.nav button[data-stage-state="locked"]{color:#94a3b8;background:transparent}
+.nav button[data-stage-state="completed"]{color:#047857}
+.nav button[data-stage-state="completed"] .step-num{background:#d1fae5;color:#047857}
+.flow-step.completed{border-color:#a7f3d0;background:#f0fdf4}
+.flow-step.completed .flow-num{background:#d1fae5;color:#047857}
+.flow-step.locked{background:#f8fafc;color:#94a3b8}
+.flow-step.locked .flow-num{background:#e2e8f0;color:#94a3b8}
+.stage-gate{margin-top:18px;border-top:4px solid var(--track)}
+.stage-gate__head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.stage-gate__status{white-space:nowrap}
+.stage-gate__form{display:grid;gap:10px;margin-top:14px}
+.stage-gate__actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.stage-gate__note{margin-top:9px;padding:10px 12px;border-radius:10px;background:#f8fafc;color:var(--ink-3);font-size:10px}
+@media(max-width:720px){.knowledge-map-space{width:680px}.knowledge-map-canvas.knowledge-map{width:680px}.graph-help{display:none}.stage-gate__head{display:block}.stage-gate__status{display:inline-flex;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.knowledge-map-canvas.knowledge-map{transition:none}}
+

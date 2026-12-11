@@ -1,0 +1,108 @@
+{
+  "evidenceVersion": "production-readiness-local-synthetic-v2",
+  "runId": "1304dc27-0c68-4618-9afe-d6bd88ba8459",
+  "generatedAt": "2026-08-28T12:48:42.154Z",
+  "startedAt": "2026-08-28T12:47:25.900Z",
+  "finishedAt": "2026-08-28T12:48:42.154Z",
+  "evidenceScope": "local_synthetic_single_process_sqlite",
+  "productionDeploymentStatus": "pending_external_environment_acceptance",
+  "reproductionCommand": "cd apps/web && npm.cmd run production:verify:100k",
+  "targetDistinctUsers": 100000,
+  "migrationCount": 69,
+  "lastMigration": "0065_grading_auxiliary_expansion.sql",
+  "migrationSetSha256": "65c13dc5f07273a8825e6073d979fc67b318113b0605f52c2a1c8f375095964f",
+  "harnessSha256": "f355751d5ad6503128308c16d0efafa72b69da3ca674fa747d00b8dda840f7cf",
+  "schemaSha256": "eafcbb1b30409fb5847a37c2c60eb19c4a2fe27ded15c26ff70cd544124fd54a",
+  "machine": {
+    "osPlatform": "win32",
+    "osRelease": "10.0.26200",
+    "architecture": "x64",
+    "nodeVersion": "v25.8.2",
+    "sqliteVersion": "3.52.0",
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics         ",
+    "logicalCpuCount": 12,
+    "totalMemoryBytes": 16468996096,
+    "freeMemoryBytesAtReport": 6342795264,
+    "homeDirectoryRecorded": "present_not_disclosed"
+  },
+  "disclaimer": "通过仅表示此机器上的合成 SQLite/D1 兼容模式验证；不代表 Cloudflare D1、真实身份供应商、真实流量、法规审核、云端 SLO 或公网生产已经验收。",
+  "status": "passed",
+  "workload": {
+    "distinctSyntheticSubjects": 100000,
+    "insertBatchSize": 1000,
+    "ownedQuerySamples": 2000,
+    "crossSubjectSamples": 1000,
+    "deletionSamples": 100,
+    "rowsPerSubject": 10
+  },
+  "timingsMs": {
+    "migrations": 647.774,
+    "inserts": 46631.505,
+    "deletion": 15299.94,
+    "total": 76254
+  },
+  "throughput": {
+    "subjectBundlesInsertedPerSecond": 2144.47,
+    "rowsInsertedPerSecond": 21444.73,
+    "subjectBundlesDeletedPerSecond": 6.54
+  },
+  "queryLatencyMs": {
+    "ownedSessionLookup": {
+      "samples": 2000,
+      "returnedRows": 2000,
+      "totalMs": 144.031,
+      "queriesPerSecond": 13885.94,
+      "p50": 0.062,
+      "p95": 0.106,
+      "max": 4.426
+    },
+    "latestLearningRounds": {
+      "samples": 2000,
+      "returnedRows": 2000,
+      "totalMs": 103.549,
+      "queriesPerSecond": 19314.58,
+      "p50": 0.047,
+      "p95": 0.074,
+      "max": 0.383
+    },
+    "growthProfileLookup": {
+      "samples": 2000,
+      "returnedRows": 2000,
+      "totalMs": 86.534,
+      "queriesPerSecond": 23112.41,
+      "p50": 0.04,
+      "p95": 0.06,
+      "max": 0.308
+    }
+  },
+  "countsBeforeDeletion": {
+    "productionSubjects": 100000,
+    "distinctProviderHashes": 100000,
+    "sessions": 100000,
+    "sessionLinks": 100000,
+    "profiles": 100000,
+    "spaces": 100000,
+    "spaceMembers": 100000,
+    "learningRounds": 100000,
+    "learningRoundEvents": 100000,
+    "growthProfiles": 100000,
+    "lifecycleEvents": 100000
+  },
+  "localDatabaseBytesBeforeDeletion": 288018432,
+  "localDatabaseBytesAfterDeletion": 288038912,
+  "integrity": {
+    "sqliteIntegrityCheck": "ok",
+    "foreignKeyViolationCount": 0,
+    "identityIntegrity": {
+      "expectedSubjects": 100000,
+      "duplicateSessionOwners": 0,
+      "plaintextLikeSyntheticIds": 0,
+      "activeWithoutSession": 0,
+      "passed": true
+    },
+    "isolationPassed": true,
+    "deletionPassed": true,
+    "recoveryPassed": true
+  },
+  "noSloClaim": "本测试只有完整性通过条件，没有用本机延迟制定公网 SLO；云端并发和尾延迟仍待部署环境验收。"
+}

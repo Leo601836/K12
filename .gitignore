@@ -1,0 +1,34 @@
+# Private acquisition cache. Manifests and audit reports remain versionable.
+# Local export workspaces contain private sources, unlock files and test state.
+/work/
+/tmp/
+/.codex_tmp/
+/.docx-work/
+**/.env*
+!**/.env.example
+**/.dev.vars*
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+*.inspect.ndjson
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/.wrangler/
+**/.runtime/
+**/work/
+**/tmp/
+**/backups/
+**/.codex/
+**/.agents/
+/data/foundation/raw/**
+!/data/foundation/raw/.gitkeep
+/data/foundation/extracted/**
+!/data/foundation/extracted/.gitkeep

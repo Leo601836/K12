@@ -1,0 +1,2 @@
+ALTER TABLE `exam_source_documents` ADD `program_id` text REFERENCES exam_programs(id);--> statement-breakpoint
+CREATE INDEX `exam_source_documents_program_type_idx` ON `exam_source_documents` (`program_id`,`document_type`,`review_status`);

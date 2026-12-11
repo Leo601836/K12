@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "run_id": "20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757",
+  "status": "succeeded",
+  "started_at": "2026-07-22T12:42:16.557Z",
+  "completed_at": "2026-07-22T12:45:08.261Z",
+  "archive_window": [
+    2012,
+    2026
+  ],
+  "policy": {
+    "append_only": true,
+    "fixed_start_year": 2012,
+    "future_years_extend_without_eviction": true,
+    "physical_deletes_allowed": false,
+    "downgrades_allowed": false,
+    "same_url_content_changes": "new_sha_version",
+    "qiangji_before_2020": "not_applicable_only"
+  },
+  "baseline": {
+    "captured_at": "2026-07-22T12:42:16.644Z",
+    "total_records": 8667,
+    "manifests": [
+      {
+        "name": "competition.official.jsonl",
+        "sha256": "359c5488b3034a1f97a4769373e08fc59d3b4458e3d5fdc6a7f23a9bbb653bb6",
+        "byte_size": 603851,
+        "records": 527,
+        "statuses": {
+          "verified_link": 161,
+          "unavailable": 195,
+          "downloaded": 141,
+          "not_applicable": 30
+        }
+      },
+      {
+        "name": "gaokao.official.jsonl",
+        "sha256": "3be4d9b1e3b635384d35ee3b273cffce714c53ca81d1c38e4473cea39cd72ffe",
+        "byte_size": 2507317,
+        "records": 2510,
+        "statuses": {
+          "unavailable": 2397,
+          "verified_link": 49,
+          "downloaded": 57,
+          "not_applicable": 7
+        }
+      },
+      {
+        "name": "gaokao.secondary-verified.jsonl",
+        "sha256": "fe3191a285e67a915d88aae00e7b490685e51c3283b4b8f2ca71c6bee8b1862f",
+        "byte_size": 668920,
+        "records": 326,
+        "statuses": {
+          "verified_link": 326
+        }
+      },
+      {
+        "name": "qiangji.official.jsonl",
+        "sha256": "04a05996ab3e34542bbbb7b82ba081199769aae51dd7d27c109f8189db6a90dd",
+        "byte_size": 5330839,
+        "records": 5304,
+        "statuses": {
+          "not_applicable": 2862,
+          "verified_link": 1563,
+          "unavailable": 849,
+          "downloaded": 30
+        }
+      }
+    ]
+  },
+  "final": {
+    "captured_at": "2026-07-22T12:45:08.259Z",
+    "total_records": 8667,
+    "manifests": [
+      {
+        "name": "competition.official.jsonl",
+        "sha256": "359c5488b3034a1f97a4769373e08fc59d3b4458e3d5fdc6a7f23a9bbb653bb6",
+        "byte_size": 603851,
+        "records": 527,
+        "statuses": {
+          "verified_link": 161,
+          "unavailable": 195,
+          "downloaded": 141,
+          "not_applicable": 30
+        }
+      },
+      {
+        "name": "gaokao.official.jsonl",
+        "sha256": "3be4d9b1e3b635384d35ee3b273cffce714c53ca81d1c38e4473cea39cd72ffe",
+        "byte_size": 2507317,
+        "records": 2510,
+        "statuses": {
+          "unavailable": 2397,
+          "verified_link": 49,
+          "downloaded": 57,
+          "not_applicable": 7
+        }
+      },
+      {
+        "name": "gaokao.secondary-verified.jsonl",
+        "sha256": "fe3191a285e67a915d88aae00e7b490685e51c3283b4b8f2ca71c6bee8b1862f",
+        "byte_size": 668920,
+        "records": 326,
+        "statuses": {
+          "verified_link": 326
+        }
+      },
+      {
+        "name": "qiangji.official.jsonl",
+        "sha256": "04a05996ab3e34542bbbb7b82ba081199769aae51dd7d27c109f8189db6a90dd",
+        "byte_size": 5330839,
+        "records": 5304,
+        "statuses": {
+          "not_applicable": 2862,
+          "verified_link": 1563,
+          "unavailable": 849,
+          "downloaded": 30
+        }
+      }
+    ]
+  },
+  "delta_records": 0,
+  "merge": {
+    "completed_at": "2026-07-22T12:42:28.738Z",
+    "candidate_inputs": [],
+    "run_id": "20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757",
+    "candidate_files": 0,
+    "candidate_records": 0,
+    "added": 0,
+    "updated": 0,
+    "versioned": 0,
+    "duplicates": 0,
+    "unchanged": 0,
+    "manifests": {
+      "competition.official.jsonl": {
+        "before": 527,
+        "after": 527,
+        "changed": false
+      },
+      "gaokao.official.jsonl": {
+        "before": 2510,
+        "after": 2510,
+        "changed": false
+      },
+      "gaokao.secondary-verified.jsonl": {
+        "before": 326,
+        "after": 326,
+        "changed": false
+      },
+      "qiangji.official.jsonl": {
+        "before": 5304,
+        "after": 5304,
+        "changed": false
+      }
+    }
+  },
+  "steps": [
+    {
+      "name": "extract",
+      "status": "succeeded",
+      "started_at": "2026-07-22T12:42:40.388Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/foundation-extract.mjs"
+      ],
+      "cwd": "D:\\PhD\\AI教育",
+      "log_path": "apps/web/work/foundation-daily/runs/20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757/logs/01-extract.log",
+      "completed_at": "2026-07-22T12:43:18.933Z",
+      "duration_ms": 38545,
+      "exit_code": 0,
+      "signal": null,
+      "output_tail": "Ignoring wrong pointing object 9 0 (offset 0)\r\nIgnoring wrong pointing object 11 0 (offset 0)\r\nIgnoring wrong pointing object 13 0 (offset 0)\r\nIgnoring wrong pointing object 15 0 (offset 0)\r\nIgnoring wrong pointing object 17 0 (offset 0)\r\nIgnoring wrong pointing object 19 0 (offset 0)\r\nIgnoring wrong pointing object 21 0 (offset 0)\r\nIgnoring wrong pointing object 23 0 (offset 0)\r\nIgnoring wrong pointing object 25 0 (offset 0)\r\nIgnoring wrong pointing object 27 0 (offset 0)\r\nIgnoring wrong pointing object 35 0 (offset 0)\r\nIgnoring wrong pointing object 37 0 (offset 0)\r\nIgnoring wrong pointing object 45 0 (offset 0)\r\nIgnoring wrong pointing object 55 0 (offset 0)\r\nIgnoring wrong pointing object 74 0 (offset 0)\r\nIgnoring wrong pointing object 93 0 (offset 0)\r\nIgnoring wrong pointing object 104 0 (offset 0)\r\nIgnoring wrong pointing object 108 0 (offset 0)\r\nIgnoring wrong pointing object 110 0 (offset 0)\r\nIgnoring wrong pointing object 123 0 (offset 0)\r\nIgnoring wrong pointing object 9 0 (offset 0)\r\nIgnoring wrong pointing object 11 0 (offset 0)\r\nIgnoring wrong pointing object 13 0 (offset 0)\r\nIgnoring wrong pointing object 15 0 (offset 0)\r\nIgnoring wrong pointing object 17 0 (offset 0)\r\nIgnoring wrong pointing object 19 0 (offset 0)\r\nIgnoring wrong pointing object 21 0 (offset 0)\r\nIgnoring wrong pointing object 23 0 (offset 0)\r\nIgnoring wrong pointing object 25 0 (offset 0)\r\nIgnoring wrong pointing object 27 0 (offset 0)\r\nIgnoring wrong pointing object 35 0 (offset 0)\r\nIgnoring wrong pointing object 37 0 (offset 0)\r\nIgnoring wrong pointing object 45 0 (offset 0)\r\nIgnoring wrong pointing object 55 0 (offset 0)\r\nIgnoring wrong pointing object 74 0 (offset 0)\r\nIgnoring wrong pointing object 93 0 (offset 0)\r\nIgnoring wrong pointing object 104 0 (offset 0)\r\nIgnoring wrong pointing object 108 0 (offset 0)\r\nIgnoring wrong pointing object 110 0 (offset 0)\r\nIgnoring wrong pointing object 123 0 (offset 0)\r\nMultiple definitions in dictionary at byte 0x129885 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x151ae0 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x1172f9 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x182a8c for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x15b1f8 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0xfa6ca for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x1798b4 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x168d24 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x18b91a for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x126838 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x1203b3 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x12cdc5 for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x13612f for key /MediaBox\r\nMultiple definitions in dictionary at byte 0x12c8b0 for key /MediaBox\r\n{\r\n  \"generated_at\": \"2026-07-22T12:43:18.866331+00:00\",\r\n  \"records\": 8667,\r\n  \"downloaded_records\": 228,\r\n  \"extraction_statuses\": {\r\n    \"archive_validated\": 20,\r\n    \"ocr_required\": 114,\r\n    \"text_extracted\": 94\r\n  },\r\n  \"errors\": []\r\n}\r\n"
+    },
+    {
+      "name": "audit",
+      "status": "succeeded",
+      "started_at": "2026-07-22T12:43:19.105Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/foundation-audit.mjs"
+      ],
+      "cwd": "D:\\PhD\\AI教育",
+      "log_path": "apps/web/work/foundation-daily/runs/20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757/logs/02-audit.log",
+      "completed_at": "2026-07-22T12:43:20.523Z",
+      "duration_ms": 1418,
+      "exit_code": 0,
+      "signal": null,
+      "output_tail": "75,\n        \"unresolved\": 0\n      },\n      \"paper\": {\n        \"slots\": 77,\n        \"matched\": 77,\n        \"unresolved\": 0\n      },\n      \"answer\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      },\n      \"scoring_standard\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      }\n    },\n    \"by_program\": {\n      \"cmo\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      },\n      \"cpho\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      },\n      \"ccho\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      },\n      \"cbo\": {\n        \"slots\": 75,\n        \"matched\": 75,\n        \"unresolved\": 0\n      },\n      \"noi\": {\n        \"slots\": 77,\n        \"matched\": 77,\n        \"unresolved\": 0\n      }\n    },\n    \"noi_2026_paper_stages\": {\n      \"winter_camp\": \"matched\",\n      \"NOI\": \"matched\",\n      \"NOIP\": \"matched\"\n    },\n    \"unresolved_slot_ids\": []\n  },\n  \"competition_page_groups\": {\n    \"material_groups\": 10,\n    \"page_assets\": 98,\n    \"complete_groups\": 10,\n    \"invalid_groups\": 0\n  },\n  \"qiangji_pre_program\": {\n    \"years\": [\n      2012,\n      2019\n    ],\n    \"institutions\": 39,\n    \"artifact_types\": 9,\n    \"records\": 2808,\n    \"expected_records\": 2808\n  },\n  \"paper_assignments\": {\n    \"records\": 597,\n    \"verified\": 441,\n    \"unresolved\": 156,\n    \"years\": {\n      \"2012\": 31,\n      \"2013\": 31,\n      \"2014\": 31,\n      \"2015\": 31,\n      \"2016\": 31,\n      \"2017\": 31,\n      \"2018\": 31,\n      \"2019\": 31,\n      \"2020\": 31,\n      \"2021\": 31,\n      \"2022\": 31,\n      \"2023\": 31,\n      \"2024\": 31,\n      \"2025\": 31,\n      \"2026\": 31\n    }\n  },\n  \"errors\": [],\n  \"warnings\": [\n    \"competition.official.jsonl:169 内容状态=ocr_required\",\n    \"competition.official.jsonl:170 内容状态=ocr_required\",\n    \"competition.official.jsonl:171 内容状态=ocr_required\",\n    \"competition.official.jsonl:172 内容状态=ocr_required\",\n    \"competition.official.jsonl:173 内容状态=ocr_required\",\n    \"competition.official.jsonl:174 内容状态=ocr_required\",\n    \"competition.official.jsonl:175 内容状态=ocr_required\",\n    \"competition.official.jsonl:176 内容状态=ocr_required\",\n    \"competition.official.jsonl:177 内容状态=ocr_required\",\n    \"competition.official.jsonl:178 内容状态=ocr_required\",\n    \"competition.official.jsonl:179 内容状态=ocr_required\",\n    \"competition.official.jsonl:180 内容状态=ocr_required\",\n    \"competition.official.jsonl:181 内容状态=ocr_required\",\n    \"competition.official.jsonl:182 内容状态=ocr_required\",\n    \"competition.official.jsonl:183 内容状态=ocr_required\",\n    \"competition.official.jsonl:184 内容状态=ocr_required\",\n    \"competition.official.jsonl:185 内容状态=ocr_required\",\n    \"competition.official.jsonl:186 内容状态=ocr_required\",\n    \"competition.official.jsonl:187 内容状态=ocr_required\",\n    \"competition.official.jsonl:188 内容状态=ocr_required\",\n    \"competition.official.jsonl:189 内容状态=ocr_required\",\n    \"competition.official.jsonl:190 内容状态=ocr_required\",\n    \"competition.official.jsonl:191 内容状态=ocr_required\",\n    \"competition.official.jsonl:192 内容状态=ocr_required\",\n    \"competition.official.jsonl:193 内容状态=ocr_required\",\n    \"competition.official.jsonl:194 内容状态=ocr_required\",\n    \"competition.official.jsonl:195 内容状态=ocr_required\",\n    \"competition.official.jsonl:196 内容状态=ocr_required\",\n    \"competition.official.jsonl:197 内容状态=ocr_required\",\n    \"competition.official.jsonl:198 内容状态=ocr_required\",\n    \"competition.official.jsonl:199 内容状态=ocr_required\",\n    \"competition.official.jsonl:200 内容状态=ocr_required\",\n    \"competition.official.jsonl:201 内容状态=ocr_required\",\n    \"competition.official.jsonl:202 内容状态=ocr_required\",\n    \"competition.official.jsonl:203 内容状态=ocr_required\",\n    \"competition.official.jsonl:204 内容状态=ocr_required\",\n    \"competition.official.jsonl:205 内容状态=ocr_required\",\n    \"competition.official.jsonl:206 内容状态=ocr_required\",\n    \"competition.official.jsonl:207 内容状态=ocr_required\",\n    \"competition.official.jsonl:208 内容状态=ocr_required\",\n    \"competition.official.jsonl:209 内容状态=ocr_required\",\n    \"competition.official.jsonl:210 内容状态=ocr_required\",\n    \"competition.official.jsonl:211 内容状态=ocr_required\",\n    \"competition.official.jsonl:212 内容状态=ocr_required\",\n    \"competition.official.jsonl:213 内容状态=ocr_required\",\n    \"competition.official.jsonl:214 内容状态=ocr_required\",\n    \"competition.official.jsonl:215 内容状态=ocr_required\",\n    \"competition.official.jsonl:216 内容状态=ocr_required\",\n    \"competition.official.jsonl:217 内容状态=ocr_required\",\n    \"competition.official.jsonl:218 内容状态=ocr_required\",\n    \"competition.official.jsonl:219 内容状态=ocr_required\",\n    \"competition.official.jsonl:220 内容状态=ocr_required\",\n    \"competition.official.jsonl:221 内容状态=ocr_required\",\n    \"competition.official.jsonl:222 内容状态=ocr_required\",\n    \"competition.official.jsonl:223 内容状态=ocr_required\",\n    \"competition.official.jsonl:224 内容状态=ocr_required\",\n    \"competition.official.jsonl:225 内容状态=ocr_required\",\n    \"competition.official.jsonl:226 内容状态=ocr_required\",\n    \"competition.official.jsonl:227 内容状态=ocr_required\",\n    \"competition.official.jsonl:228 内容状态=ocr_required\",\n    \"competition.official.jsonl:229 内容状态=ocr_required\",\n    \"competition.official.jsonl:230 内容状态=ocr_required\",\n    \"competition.official.jsonl:231 内容状态=ocr_required\",\n    \"competition.official.jsonl:232 内容状态=ocr_required\",\n    \"competition.official.jsonl:233 内容状态=ocr_required\",\n    \"competition.official.jsonl:234 内容状态=ocr_required\",\n    \"competition.official.jsonl:235 内容状态=ocr_required\",\n    \"competition.official.jsonl:236 内容状态=ocr_required\",\n    \"competition.official.jsonl:237 内容状态=ocr_required\",\n    \"competition.official.jsonl:238 内容状态=ocr_required\",\n    \"competition.official.jsonl:239 内容状态=ocr_required\",\n    \"competition.official.jsonl:240 内容状态=ocr_required\",\n    \"competition.official.jsonl:241 内容状态=ocr_required\",\n    \"competition.official.jsonl:242 内容状态=ocr_required\",\n    \"competition.official.jsonl:243 内容状态=ocr_required\",\n    \"competition.official.jsonl:244 内容状态=ocr_required\",\n    \"competition.official.jsonl:245 内容状态=ocr_required\",\n    \"competition.official.jsonl:246 内容状态=ocr_required\",\n    \"competition.official.jsonl:247 内容状态=ocr_required\",\n    \"competition.official.jsonl:248 内容状态=ocr_required\",\n    \"competition.official.jsonl:249 内容状态=ocr_required\",\n    \"competition.official.jsonl:250 内容状态=ocr_required\",\n    \"competition.official.jsonl:251 内容状态=ocr_required\",\n    \"competition.official.jsonl:252 内容状态=ocr_required\",\n    \"competition.official.jsonl:253 内容状态=ocr_required\",\n    \"competition.official.jsonl:254 内容状态=ocr_required\",\n    \"competition.official.jsonl:255 内容状态=ocr_required\",\n    \"competition.official.jsonl:256 内容状态=ocr_required\",\n    \"competition.official.jsonl:257 内容状态=ocr_required\",\n    \"competition.official.jsonl:258 内容状态=ocr_required\",\n    \"competition.official.jsonl:259 内容状态=ocr_required\",\n    \"competition.official.jsonl:260 内容状态=ocr_required\",\n    \"competition.official.jsonl:261 内容状态=ocr_required\",\n    \"competition.official.jsonl:262 内容状态=ocr_required\",\n    \"competition.official.jsonl:263 内容状态=ocr_required\",\n    \"competition.official.jsonl:264 内容状态=ocr_required\",\n    \"competition.official.jsonl:265 内容状态=ocr_required\",\n    \"competition.official.jsonl:266 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:25 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:26 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:27 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:28 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:29 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:30 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:31 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:32 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:45 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:46 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:47 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:48 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:49 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:50 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:51 内容状态=ocr_required\",\n    \"gaokao.official.jsonl:52 内容状态=ocr_required\"\n  ]\n}\n"
+    },
+    {
+      "name": "import-append-only-plan",
+      "status": "succeeded",
+      "started_at": "2026-07-22T12:43:20.727Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/foundation-import.mjs",
+        "--append-only"
+      ],
+      "cwd": "D:\\PhD\\AI教育",
+      "log_path": "apps/web/work/foundation-daily/runs/20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757/logs/03-import-append-only-plan.log",
+      "completed_at": "2026-07-22T12:43:21.719Z",
+      "duration_ms": 992,
+      "exit_code": 0,
+      "signal": null,
+      "output_tail": "{\n  \"mode\": \"append-only\",\n  \"explicitAppendOnly\": true,\n  \"manifests\": 8667,\n  \"acquisitionRecords\": 8667,\n  \"sourceDocuments\": 465,\n  \"sourceAssets\": 223,\n  \"sourceAssetLinks\": 228,\n  \"paperAssignments\": 597,\n  \"paperDocumentRegionLinks\": 1389,\n  \"qiangjiProvinceStandardRows\": 8364,\n  \"qiangjiProvincePlaceholderSlots\": 8153,\n  \"qiangjiProvinceValueRows\": 211,\n  \"qiangjiProvincePdfValueRows\": 143,\n  \"qiangjiProvinceOfficialPageValueRows\": 68,\n  \"qiangjiProvinceValueGroups\": 91,\n  \"competitionExpectedSlots\": 377,\n  \"artifactUpdates\": 8196,\n  \"sqlPath\": \"D:\\\\PhD\\\\AI教育\\\\tmp\\\\foundation-import.sql\"\n}\n"
+    },
+    {
+      "name": "import-append-only-apply",
+      "status": "succeeded",
+      "started_at": "2026-07-22T12:43:22.254Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/foundation-import.mjs",
+        "--append-only",
+        "--apply"
+      ],
+      "cwd": "D:\\PhD\\AI教育",
+      "log_path": "apps/web/work/foundation-daily/runs/20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757/logs/04-import-append-only-apply.log",
+      "completed_at": "2026-07-22T12:45:05.716Z",
+      "duration_ms": 103462,
+      "exit_code": 0,
+      "signal": null,
+      "output_tail": "   \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 1\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 0\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 6\n    }\n  },\n  {\n    \"results\": [],\n    \"success\": true,\n    \"meta\": {\n      \"duration\": 5\n    }\n  }\n]\n🪵  Logs were written to \"C:\\Users\\liyang2\\AppData\\Roaming\\xdg.config\\.wrangler\\logs\\wrangler-2026-07-22_12-43-28_174.log\"\n"
+    },
+    {
+      "name": "stats",
+      "status": "succeeded",
+      "started_at": "2026-07-22T12:45:05.719Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "apps/web/scripts/foundation-stats.mjs"
+      ],
+      "cwd": "apps/web",
+      "log_path": "apps/web/work/foundation-daily/runs/20260722T124216Z-4a839621-799f-4681-9681-b4b0db129757/logs/05-stats.log",
+      "completed_at": "2026-07-22T12:45:08.044Z",
+      "duration_ms": 2325,
+      "exit_code": 0,
+      "signal": null,
+      "output_tail": "  },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-15\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标II卷\",\n      \"region_code\": \"CN-21\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-22\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-23\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"上海卷\",\n      \"region_code\": \"CN-31\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-32\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-33\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-34\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-35\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-36\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-37\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-41\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-42\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-43\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标I卷\",\n      \"region_code\": \"CN-44\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国甲卷\",\n      \"region_code\": \"CN-45\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标II卷\",\n      \"region_code\": \"CN-46\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"新课标II卷\",\n      \"region_code\": \"CN-50\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国甲卷\",\n      \"region_code\": \"CN-51\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国甲卷\",\n      \"region_code\": \"CN-52\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国甲卷\",\n      \"region_code\": \"CN-53\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"未知\",\n      \"region_code\": \"CN-54\",\n      \"exam_year\": 2023,\n      \"subject\": \"all_exam_subjects\",\n      \"verification_status\": \"unknown_source_conflict\"\n    },\n    {\n      \"official_name\": \"全国甲卷\",\n      \"region_code\": \"CN-54\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-61\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-62\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-63\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-64\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    },\n    {\n      \"official_name\": \"全国乙卷\",\n      \"region_code\": \"CN-65\",\n      \"exam_year\": 2023,\n      \"subject\": \"chinese_math_foreign_language\",\n      \"verification_status\": \"verified_official_snapshot\"\n    }\n  ],\n  \"qiangjiProvinceStandards\": [\n    {\n      \"review_status\": \"official_page_verified\",\n      \"n\": 68\n    },\n    {\n      \"review_status\": \"registry_verified_values_unavailable\",\n      \"n\": 8153\n    },\n    {\n      \"review_status\": \"source_text_verified\",\n      \"n\": 143\n    }\n  ],\n  \"qiangjiProvinceEvidence\": [\n    {\n      \"evidence_kind\": \"official_page_extracted\",\n      \"n\": 68\n    },\n    {\n      \"evidence_kind\": \"official_pdf_extracted\",\n      \"n\": 143\n    },\n    {\n      \"evidence_kind\": \"official_registry_value_unavailable\",\n      \"n\": 8153\n    }\n  ],\n  \"qiangjiProvince\": [\n    {\n      \"name\": \"北京市基础资料库\",\n      \"region_code\": \"CN-11\",\n      \"n\": 8\n    },\n    {\n      \"name\": \"上海市基础资料库\",\n      \"region_code\": \"CN-31\",\n      \"n\": 4\n    },\n    {\n      \"name\": \"湖南省基础资料库\",\n      \"region_code\": \"CN-43\",\n      \"n\": 3\n    },\n    {\n      \"name\": \"陕西省基础资料库\",\n      \"region_code\": \"CN-61\",\n      \"n\": 3\n    },\n    {\n      \"name\": \"天津市基础资料库\",\n      \"region_code\": \"CN-12\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"辽宁省基础资料库\",\n      \"region_code\": \"CN-21\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"江苏省基础资料库\",\n      \"region_code\": \"CN-32\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"山东省基础资料库\",\n      \"region_code\": \"CN-37\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"湖北省基础资料库\",\n      \"region_code\": \"CN-42\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"广东省基础资料库\",\n      \"region_code\": \"CN-44\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"四川省基础资料库\",\n      \"region_code\": \"CN-51\",\n      \"n\": 2\n    },\n    {\n      \"name\": \"吉林省基础资料库\",\n      \"region_code\": \"CN-22\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"黑龙江省基础资料库\",\n      \"region_code\": \"CN-23\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"浙江省基础资料库\",\n      \"region_code\": \"CN-33\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"安徽省基础资料库\",\n      \"region_code\": \"CN-34\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"福建省基础资料库\",\n      \"region_code\": \"CN-35\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"重庆市基础资料库\",\n      \"region_code\": \"CN-50\",\n      \"n\": 1\n    },\n    {\n      \"name\": \"甘肃省基础资料库\",\n      \"region_code\": \"CN-62\",\n      \"n\": 1\n    }\n  ],\n  \"quality\": [\n    {\n      \"total\": 478,\n      \"missing_url\": 0,\n      \"missing_title\": 0,\n      \"missing_publish_date\": 117\n    }\n  ]\n}\n"
+    }
+  ],
+  "append_only_sql_sha256": "b8001d17d182d9365c90108bbc3c2f1a545d9f7571bced15e60f97173ac90828",
+  "recovery": null,
+  "candidate_archive": [],
+  "warnings": [],
+  "error": null
+}
